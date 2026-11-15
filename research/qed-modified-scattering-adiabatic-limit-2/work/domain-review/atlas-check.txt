@@ -1,0 +1,7 @@
+INFO local-only reference (not portability-checked): /Users/chang/Library/CloudStorage/Dropbox/projects/CFT/modular-bootstrap/output/pdf/modular-spectrum-paper.pdf
+INFO local-only reference (not portability-checked): /Users/chang/Library/CloudStorage/Dropbox/projects/CFT/modular-bootstrap/paper/abstract.tex
+INFO local-only reference (not portability-checked): /Users/chang/Library/CloudStorage/Dropbox/projects/CFT/modular-bootstrap/paper/paper.tex
+INFO local-only reference (not portability-checked): /Users/chang/Library/CloudStorage/Dropbox/projects/CFT/modular-bootstrap/paper/sections/01-introduction.tex
+INFO local-only reference (not portability-checked): /Users/chang/Library/CloudStorage/Dropbox/projects/CFT/modular-bootstrap/paper/sections/02-setup.tex
+INFO local-only reference (not portability-checked): /Users/chang/Library/CloudStorage/Dropbox/projects/CFT/modular-bootstrap/paper/sections/08-discussion.tex
+OK: 128 main-table entries, 4 active subproblems, 8 pending entries, 250 Markdown files, 2761 local links; IDs, grades, ratings, review statuses, navigation, and live counts agree.

@@ -1,0 +1,361 @@
+From 9e3b44f7046941966f7587c0e3e19dd6d1a0706d Mon Sep 17 00:00:00 2001
+From: Yurie <104705457+yuriever@users.noreply.github.com>
+Date: Sun, 15 Nov 2026 13:44:43 -0800
+Subject: [PATCH] Repair problem 109 test domain and preserve domain
+ obstruction review
+
+---
+ README.md                                     |   2 +-
+ ...h-open-problems-significance-2026-09-28.md |   6 +-
+ ...qed-modified-scattering-adiabatic-limit.md |  53 +++++---
+ research/problems/README.md                   |   9 +-
+ ...09-qed-profile-domain-review-2026-11-15.md | 116 ++++++++++++++++++
+ 5 files changed, 161 insertions(+), 25 deletions(-)
+ create mode 100644 research/records/109-qed-profile-domain-review-2026-11-15.md
+
+diff --git a/README.md b/README.md
+index deefd96..95edcc1 100644
+--- a/README.md
++++ b/README.md
+@@ -17,7 +17,7 @@ Research targets, precise conjectures, and assessments of theoretical physics re
+ 
+ ## Research and review records
+ 
+-- [QED profile-intertwiner sign revision and negative-result review](research/records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md): #109 now states a [self-contained proposition](research/problems/109-qed-modified-scattering-adiabatic-limit.md) with corrected profile-intertwiner signs at A / Supported open. The superseded proposition and its reviewed order-e² refutation remain in the dated record. Stable IDs, placements and total counts are unchanged.
++* [QED domain revision and negative-result review](research/records/109-qed-profile-domain-review-2026-11-15.md): #109 now specifies a massive zero neighbourhood uniform over all massless momenta, full angular Schwartz regularity and an explicit intertwiner-domain conclusion, at A / Status uncertain. The [earlier sign correction](research/records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md) is retained; both superseded versions and their distinct reviewed obstructions remain recorded. Stable IDs, placements and category totals are unchanged.
+ 
+ - [Remaining quantum-gravity questions: second admission and audits](research/records/quantum-gravity-second-admission-audit-2026-11-01.md): all 15 remaining cards reviewed; 13 main targets and one independently rated child admitted as #127–140. W3 and two framework agendas stay unnumbered. The atlas now has 128 main targets, four active subproblems and eight pending claims, covering 140 stable IDs.
+ 
+diff --git a/research/hep-th-open-problems-significance-2026-09-28.md b/research/hep-th-open-problems-significance-2026-09-28.md
+index 9556fce..a9b9758 100644
+--- a/research/hep-th-open-problems-significance-2026-09-28.md
++++ b/research/hep-th-open-problems-significance-2026-09-28.md
+@@ -150,7 +150,7 @@ Problem IDs are stable identifiers, **not significance ranks**. Entries are grou
+ | <a id="problem-104"></a>[104](problems/104-complexity-geometry-long-distance-universality.md) | Exact long-distance universality of complexity geometry | **B** | Tier 2, lower† | Tier 2, upper† | Candidate formalization / subproblem; version unspecified | Open in source; formulation incomplete |
+ | <a id="problem-105"></a>[105](problems/105-python-lunch-clean-decoding.md) | Python’s Lunch and optimal clean decoding | **B** | Tier 2, lower† | Tier 2, lower† | Candidate formalization / subproblem; version unspecified | Open in source; formulation incomplete |
+ | <a id="problem-108"></a>[108](problems/108-higher-point-cft-reflection-positivity.md) | All-point reflection positivity from the specified weak Euclidean CFT axioms | **A** | Tier 2, lower | Tier 2, lower | Candidate affirmative answer / reconstruction subproblem | Supported open |
+-| <a id="problem-109"></a>[109](problems/109-qed-modified-scattering-adiabatic-limit.md) | All-order modified QED scattering-form adiabatic limit with profile and BRST compatibility | **A** | Tier 2, lower | Tier 2, upper | Original conjecture / scattering-clause subproblem; formal perturbation theory; corrected profile-intertwiner signs | Supported open |
++| <a id="problem-109"></a>[109](problems/109-qed-modified-scattering-adiabatic-limit.md) | All-order modified QED scattering-form adiabatic limit with profile and BRST compatibility | **A** | Tier 2, lower | Tier 2, upper | Candidate domain formulation of scattering clauses; uniform massive neighbourhood; corrected profile-intertwiner signs | Status uncertain |
+ | <a id="problem-110"></a>[110](problems/110-quintic-primitive-d4-msw-modularity.md) | All-coefficient primitive-D4 MSW modularity for the polarized quintic | **A** | Tier 2, lower | Tier 2, upper | Original conjecture / fixed primitive-D4 version; proof-announcement scope unresolved | Status uncertain |
+ | <a id="problem-111"></a>[111](problems/111-topological-mpo-fusion-splitting-compatibility.md) | Simultaneous fusion/splitting compatibility for topological injective MPOs | **A** | Tier 2, lower | Tier 2, lower | Candidate affirmative answer; specified microscopic tensor class | Supported open |
+ | <a id="problem-112"></a>[112](problems/112-haar-network-von-neumann-reflected-entropy.md) | Von Neumann reflected-entropy limit in fixed-graph Haar tensor networks | **A** | Tier 2, lower | Tier 2, lower | Candidate formalization / restricted ensemble; unique outer cut | Supported open |
+@@ -181,7 +181,7 @@ Problem IDs are stable identifiers, **not significance ranks**. Entries are grou
+ | <a id="problem-114"></a>[114](problems/114-ds4-canonical-edge-factor.md) | Fixed Gaussian tube-splitting test of the dS4 edge factor | **A** | Tier 3, upper | Tier 3, upper | Candidate formalization / specified Euclidean Gaussian split; strict finite-convention comparison | Status uncertain |
+ 
+ <!-- atlas-summary -->
+-Current totals: **128 entries; 85 A; 22 B; 21 C; 62 supported open; 26 uncertain; 32 source-open / formulation-incomplete; 8 unchecked.**
++Current totals: **128 entries; 85 A; 22 B; 21 C; 61 supported open; 27 uncertain; 32 source-open / formulation-incomplete; 8 unchecked.**
+ 
+ These totals count main-table rows. The [subproblem register](subproblems.md) adds four active propositions, giving **132 active propositions and 88 active A statements** across both views. Each subproblem retains its own precision, ratings and audit status. Their main-table anchors point to their parent rows above.
+ 
+@@ -229,7 +229,7 @@ The [October 7 release review](records/openai-mathematics-release-review-2026-10
+ 
+ ## 3. Review coverage and provenance
+ 
+-The [November 15 QED revision](records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md) keeps #109 in the main table with a self-contained statement, A precision and Supported open status. Its profile intertwiners carry the two phase signs fixed by the Dollard modifier and the cutoff product. The old proposition, which took its definitions from the printed source, and its reviewed order-e² refutation are preserved as history. Physics Tier 2 lower and mathematics Tier 2 upper continue to assess affirmative completion and do not rate that refutation. No stable ID, placement or total count changes.
++The [November 15 QED domain revision](records/109-qed-profile-domain-review-2026-11-15.md) keeps #109 in the main table at A with a massive zero neighbourhood uniform over all massless variables, full angular Schwartz regularity and an explicit coefficient-realization conclusion. The earlier joint-domain formulation fails at order e, and the source has the same gap under that reading. The [previous sign correction](records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md) and its separate order-e² refutation remain recorded. The exact revised candidate is Status uncertain; physics Tier 2 lower and mathematics Tier 2 upper still assess affirmative all-order completion. Stable IDs, placements and category totals are unchanged.
+ 
+ The [second November 1 admission](records/quantum-gravity-second-admission-audit-2026-11-01.md) reviews all 15 remaining map questions, admits 13 main targets and the independently rated child #134 under #121, and retains W3 plus the two framework agendas without new IDs. No A-grade promotion or formulation pass is claimed. The three operational-testing mains and the child retain Status uncertain; the other ten new mains are source-open/formulation-incomplete.
+ 
+diff --git a/research/problems/109-qed-modified-scattering-adiabatic-limit.md b/research/problems/109-qed-modified-scattering-adiabatic-limit.md
+index 7cddb04..df9275a 100644
+--- a/research/problems/109-qed-modified-scattering-adiabatic-limit.md
++++ b/research/problems/109-qed-modified-scattering-adiabatic-limit.md
+@@ -1,14 +1,14 @@
+ # 109. All-order modified scattering forms in massive-electron QED
+ 
+-[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-109) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Admission audit](../records/broad-expansion-third-admission-audit-2026-10-26.md) · [Initial screening, S03](../records/hep-th-broad-expansion-screening-2026-10-23.md) · [Revision and review](../records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md)
++[Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-109) · [Evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) · [Admission audit](../records/broad-expansion-third-admission-audit-2026-10-26.md) · [Initial screening, S03](../records/hep-th-broad-expansion-screening-2026-10-23.md) · [Sign review](../records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md) · [Domain review](../records/109-qed-profile-domain-review-2026-11-15.md)
+ 
+-Stable problem ID: 109. Admitted 2026-10-26; revised 2026-11-15. **Well-posedness: Pass for the specified revised version. Precision: A. Open status: Supported open.**
++Stable problem ID: 109. Admitted 2026-10-26; revised 2026-11-15. **Well-posedness: Pass for the specified revised version. Precision: A. Open status: Status uncertain.**
+ 
+ The question is whether perturbative QED has an infrared-finite scattering series once the adiabatically switched Bogoliubov series is dressed with Dollard modifiers. At every order the modified scattering forms must have a limit as the switching is removed, independent of the switching function. The limits for different photon-cloud profiles must be related by explicit intertwiners, and they must be compatible with the BRST quotient. One renormalization scheme has to achieve all of this.
+ 
+ ## Specified proposition
+ 
+-The construction is the QED scattering part of [Duch, 1906.00940v3, Section 5](https://arxiv.org/html/1906.00940v3#S5). Every object is defined below.
++The construction is a candidate formulation of the QED scattering part of [Duch, 1906.00940v3, Section 5](https://arxiv.org/html/1906.00940v3#S5), on the test domain defined below. Every object is defined below.
+ 
+ ### Convention
+ 
+@@ -134,13 +134,28 @@ h(p_1,\ldots,p_n,k_1,\ldots,k_l)=F(\vec p_1,\ldots,\vec p_n,k_1^0,\hat k_1,\ldot
+ \hat k=\vec k/|\vec k|.
+ \]
+ 
+-Here \(F\) is a smooth function on \(\mathbb R^{3n}\times(\mathbb R\times S^2)^l\) whose Schwartz seminorms in \((\vec p_1,\ldots,\vec p_n,k_1^0,\ldots,k_l^0)\) are bounded uniformly in \((\hat k_1,\ldots,\hat k_l)\). The **test domain** \(\mathcal D_2\subset\mathcal D_1\) is the span of those vectors whose wave function vanishes on a neighbourhood of the coincidence set
++Write \(P=(\vec p_1,\ldots,\vec p_n)\), \(r=(k_1^0,\ldots,k_l^0)\) and \(\omega=(\hat k_1,\ldots,\hat k_l)\). The function \(F\) is smooth on \(\mathbb R^{3n}\times(\mathbb R\times S^2)^l\) and belongs to the Schwartz class including angular derivatives: for every integer \(N\geq0\), multi-index \(\alpha\) and finite product \(D_\omega\) of smooth tangent vector fields on \((S^2)^l\), including the identity,
+ 
+ \[
+-\{(p_1,\ldots,p_n,k_1,\ldots,k_l):\ p_i=p_j\text{ for some }i\neq j\}.
++\sup_{P,r,\omega}(1+|P|+|r|)^N
++\left|\partial_{P,r}^{\alpha}D_\omega F(P,r,\omega)\right|<\infty.
+ \]
+ 
+-The condition applies to every pair of massive particles: two electrons, two positrons, or one of each. Photon and ghost momenta are unrestricted; a wave function need not vanish at \(k=0\) and may depend on the direction \(\hat k\) there. Both domains are invariant under \(Q_{\rm BRST}\) and \(Q_{\rm gh}\), so \(\mathcal D_2^{\rm phys}\) is defined.
++Define the massive coincidence set
++
++\[
++\Delta_n^M=\{P\in\mathbb R^{3n}:\vec p_i=\vec p_j\text{ for some }i\neq j\}.
++\]
++
++The **test domain** \(\mathcal D_2\subset\mathcal D_1\) is the finite linear span of those vectors for which there exists an open set \(U_M\subset\mathbb R^{3n}\), containing \(\Delta_n^M\), such that
++
++\[
++F(P,r,\omega)=0
++\quad\text{for every }P\in U_M
++\text{ and every }(r,\omega)\in(\mathbb R\times S^2)^l.
++\]
++
++The neighbourhood \(U_M\) may depend on the wave function, but is independent of every photon and ghost momentum. It need not have a fixed positive width at massive infinity. For \(n<2\) the condition is vacuous. It applies to every pair of massive particles: two electrons, two positrons, or one of each. No infrared cutoff on massless momenta is imposed; a wave function need not vanish at \(k=0\) and may depend on \(\hat k\) there. Both domains are invariant under \(Q_{\rm BRST}\) and \(Q_{\rm gh}\), which leave the massive momenta unchanged and act through massless species changes and polynomial momentum factors. Thus \(\mathcal D_2^{\rm phys}\) is defined.
+ 
+ ### Renormalization scheme and Bogoliubov series
+ 
+@@ -278,7 +293,7 @@ V_{\rm out/in}(\eta',\eta)
+ \Phi_{\rm out/in}(\eta'-\eta,\eta'+\eta,p_1,p_2)\Bigr),
+ \]
+ 
+-with the upper sign for out and the lower sign for in. The density product is Wick ordered in the Coulomb factor and is the ordinary operator product in \(V\). Both kernels are finite, because \(\widetilde\eta'(k)-\widetilde\eta(k)\) and \(\widetilde\eta'(k)\,\widetilde\eta(-k)-\widetilde\eta'(-k)\,\widetilde\eta(k)\) vanish at \(k=0\). Each intertwiner is a formal power series in \(e\) whose coefficients map \(\mathcal D_2\) into itself. For \(s\) either out or in,
++with the upper sign for out and the lower sign for in. The density product is Wick ordered in the Coulomb factor and is the ordinary operator product in \(V\). The zero of \(\widetilde\eta'-\widetilde\eta\) at the origin removes the radial singularity of \(v^\mu\), and the corresponding zero in the numerator of \(v\) makes its photon integral finite. Expand the exponentials coefficient by coefficient and use the displayed commutation relations to normal order each coefficient. Its action is specified by those Fock creation, annihilation and multiplication formulas, with the stated mass-shell measures. Their realization as maps on \(\mathcal D_2\) is a conclusion required in (0) below. On that realization, for \(s\) either out or in,
+ 
+ \[
+ V_s(\eta,\eta)=1,
+@@ -299,11 +314,13 @@ S^T_{\rm mod}(\eta,g)\;
+ \bigl[R(\eta,g)\,S^{\rm as}_{\rm in}(\eta,g)^{-1}S^{\rm as}_{\rm in}(\eta',g)\,R(\eta',g)^{-1}\bigr].
+ \]
+ 
+-For \(g=g_\epsilon\), the two brackets tend to \(V_{\rm out}(\eta',\eta)\) and \(V_{\rm in}(\eta,\eta')\) coefficient by coefficient on \(\mathcal D_2\) as \(\epsilon\downarrow0\). The convergence is the content of the source's Theorem 5.10, proved there for the scalar model without sector measure; the [dated record](../records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md#source-inconsistency) explains the phases. The conjecture uses only the explicit formulas above.
++The two brackets motivate \(V_{\rm out}(\eta',\eta)\) and \(V_{\rm in}(\eta,\eta')\). The conjecture uses the explicit coefficient formulas above; it does not assume that a limit of the brackets can be passed through an arbitrary limiting form.
+ 
+ ### Conjecture
+ 
+-For every \(m>0\) and every sector input \((\varrho_0,\varrho_1)\), there exists a scheme \(T\) with the following three properties.
++For every \(m>0\) and every sector input \((\varrho_0,\varrho_1)\), there exists a scheme \(T\) with all four properties below. Property (0) is independent of the scheme and is part of the conjunction, not a hypothesis under which the other properties are asserted.
++
++**(0) Intertwiner domain.** For every pair of profiles \(\eta,\eta'\), every \(s\in\{\mathrm{out},\mathrm{in}\}\), every integer \(n\geq0\) and every \(\Psi\in\mathcal D_2\), the prescribed Fock formula for \([e^n]V_s(\eta',\eta)\Psi\) exists and belongs to \(\mathcal D_2\). In particular, all momentum integrations defining that coefficient yield wave functions with the full Schwartz seminorms and the massive neighbourhood condition specified above. Failure of this realization makes the proposition false. Properties (1)–(3) use these coefficient maps without any extension of a form beyond \(\mathcal D_2\).
+ 
+ **(1) Adiabatic limit.** For every profile \(\eta\), every switching function \(g\), every integer \(n\geq0\) and all \(\Psi,\Psi'\in\mathcal D_2\), the limit
+ 
+@@ -335,11 +352,11 @@ S_{\rm mod}(\eta')=V_{\rm out}(\eta',\eta)\,S_{\rm mod}(\eta)\,V_{\rm in}(\eta,\
+ 
+ Property (3) says that \(S_{\rm mod}(\eta)\) commutes with \(Q_{\rm BRST}\) as a form. It implies BRST descent: on \(\mathcal D_2\cap\operatorname{Ker}Q_{\rm BRST}\cap\operatorname{Ker}Q_{\rm gh}\), the value \(B^{[n]}_\eta(\Psi,\Psi')\) depends only on the classes of \(\Psi\) and \(\Psi'\) in \(\mathcal D_2^{\rm phys}\).
+ 
+-The scheme is chosen **before** the profile, the switching function, the order and the test vectors. It is one consistent family of time-ordered products at all orders. It may depend on \(m\) and on the sector input, but it cannot be adjusted for each cutoff or matrix element. No scheme common to all sector inputs is asserted. The limit is taken separately for each coefficient and each pair of test vectors, after the modified series has been formed. All three properties are conclusions; none is assumed in order to prove another.
++The scheme is chosen **before** the profile, the switching function, the order and the test vectors. It is one consistent family of time-ordered products at all orders. It may depend on \(m\) and on the sector input, but it cannot be adjusted for each cutoff or matrix element. No scheme common to all sector inputs is asserted. The limit is taken separately for each coefficient and each pair of test vectors, after the modified series has been formed. All four properties are conclusions to establish.
+ 
+-**Precision A.** The state space, pairing, test domain, class of schemes, cutoff series, limit, intertwiners and order of quantifiers are fixed. Existence of the limits, their independence of the switching function, profile covariance and BRST compatibility are conclusions to prove.
++**Precision A.** The state space, pairing, test domain, class of schemes, cutoff series, limit, intertwiners and order of quantifiers are fixed. Intertwiner realization on that domain, existence of the limits, their independence of the switching function, profile covariance and BRST compatibility are conclusions to prove.
+ 
+-**Scope: scattering clauses of an original conjecture.** The proposition is the QED scattering part of [Duch, 1906.00940v3, Conjecture 5.12](https://arxiv.org/html/1906.00940v3#S5.SS5), with the intertwiners fixed by the formulas above. The interacting-field clauses of that conjecture and its scalar model are excluded. The statement concerns formal perturbation theory in Feynman gauge.
++**Scope: candidate domain formulation of the scattering clauses of an original conjecture.** The proposition concerns the QED scattering task of [Duch, 1906.00940v3, Conjecture 5.12](https://arxiv.org/html/1906.00940v3#S5.SS5), with the test domain and intertwiners fixed above. Equivalence to a formulation on a larger test space is not assumed. The interacting-field clauses of that conjecture and its scalar model are excluded. The statement concerns formal perturbation theory in Feynman gauge.
+ 
+ ## Existing baseline and remaining advance
+ 
+@@ -352,7 +369,9 @@ The [Duch–Dybalski review, 2307.06114v1, Sections 4.3 and 5](https://arxiv.org
+ - [Wawrzycki's Hida-operator interacting-field result](https://doi.org/10.4213/tmf10176) addresses a different field and domain formulation. It does not assert convergence of these Dollard-modified scattering forms on \(\mathcal D_2\), and no equivalence theorem supplying the missing implication was located.
+ - The restrictions on Faddeev–Kulish constructions in [Prabhu–Satishchandran–Wald, 2203.14334](https://arxiv.org/abs/2203.14334) concern, in particular, massless charged matter and gravity. They do not directly refute the massive-electron statement above.
+ 
+-The remaining advance is the all-order statement: one scheme for which every coefficient has a switching-independent limit on \(\mathcal D_2\), with profile covariance and BRST compatibility at every order. The normalization conditions proposed in the source's comments, equations (5.102)–(5.106), may supply a proof strategy. They are not added here as a uniqueness conjecture or as a stronger fixed prescription.
++The domain condition immediately preserves the massive zero set under photon creation and annihilation, because neither changes a massive momentum. This support argument is only part of property (0). One must also control all Schwartz seminorms under photon integrations and multiplication by the finite Coulomb phase, including derivatives near massive coincidence and at large massive momentum. The source's Theorem 5.3(A) supplies a two-massive-variable Schwartz multiplier statement; its extension to all joint wave functions and finite coefficient products on the domain specified here must be justified. Pointwise finiteness of the kernels alone is insufficient.
++
++The scattering advance remains the all-order statement: one scheme for which every coefficient has a switching-independent limit on \(\mathcal D_2\), with profile covariance and BRST compatibility at every order. The normalization conditions proposed in the source's comments, equations (5.102)–(5.106), may supply a proof strategy. They are not added here as a uniqueness conjecture or as a stronger fixed prescription.
+ 
+ ## Current significance
+ 
+@@ -366,9 +385,9 @@ These assess affirmative completion of the present proposition. A negative answe
+ 
+ The cutoff series is built from the free fields, an arbitrary allowed scheme and explicit operators, and it is defined before the limit. No infrared-finite answer is inserted into its definition. Each property in the conjecture can be tested without choosing a further dynamics, dressing prescription or asymptotic identification.
+ 
+-The order of quantifiers closes a loophole. Repairing each finite list of tests with a different normalization does not produce a single scheme that works for all tests. Conversely, divergence in one poorly normalized scheme is not a counterexample. A disproof must exhibit one mass and one sector input for which **every** scheme fails at least one of the three properties.
++The order of quantifiers closes a loophole. Repairing each finite list of tests with a different normalization does not produce a single scheme that works for all tests. Conversely, divergence in one poorly normalized scheme is not a counterexample. A disproof must exhibit one mass and one sector input for which **every** scheme fails at least one required property. Failure of the scheme-independent property (0) already suffices.
+ 
+-The limit is taken coefficient by coefficient. It is not a sum over perturbative orders, and it is not a strong or weak operator limit on Hilbert space: the proposition asks for the displayed values on pairs of test vectors and for their identities. No continuity topology on \(\mathcal D_2\) is imposed. The test domain excludes neighbourhoods of coincident massive momenta, where the Coulomb phase is singular. Replacing it by arbitrary Fock vectors would change the assertion.
++The limit is taken coefficient by coefficient. It is not a sum over perturbative orders, and it is not a strong or weak operator limit on Hilbert space: the proposition asks for the displayed values on pairs of test vectors and for their identities. No continuity topology for the limiting forms on \(\mathcal D_2\) is imposed. The test domain excludes a neighbourhood of massive coincidence uniformly over all massless variables. Density of this domain in Fock space would not by itself extend these forms to another test domain.
+ 
+ Profile covariance differs from independence of the switching function. Two profiles label different realizations related by the intertwiners, and their forms need not be equal; the switching function must disappear from the limit at fixed profile and sector. The asymptotic states keep the charged-sector interpretation of the construction, so the auxiliary Fock space does not impose a Wigner mass-shell interpretation of the electron.
+ 
+@@ -376,9 +395,9 @@ BRST compatibility is a separate requirement. Existence of the scalar limits doe
+ 
+ An affirmative result would not establish summability in \(e\), a nonperturbative unitary scattering operator, asymptotic completeness, or the interacting-field part of the source's conjecture. Equality with a particular prescription for inclusive cross sections is also a distinct comparison.
+ 
+-**Supported open.** The source states the scattering assertion as a conjecture, and the Duch–Dybalski review leaves the all-order task for future work. The literature check of 2026-10-26 covered the source identifier and title, the author, Dollard and modified-scattering terms, all-order QED adiabatic limits and recent infrared-finite scattering claims. It located no matching all-order proof or counterexample. The check compares statement scope and does not verify the complete proofs of the alternatives listed above. On 2026-11-15 arXiv still listed 1906.00940v3 and 2307.06114v1 as the latest versions, and a bounded search located no erratum. Supported open is a literature assessment through these dates, not a guarantee against unpublished work. The November 15 review was not a new exhaustive literature search.
++**Status uncertain.** The source and the Duch–Dybalski review support an unresolved all-order scattering task. The [domain review](../records/109-qed-profile-domain-review-2026-11-15.md) confirms a first-order failure of the joint-neighbourhood domain used in the previous Atlas version. The present proposition fixes a stronger domain and explicitly requires its analytic realization. The source's ambiguous support wording and its stated endomorphism theorem do not establish equivalence of this precise candidate to the source conjecture, and density supplies no such implication without continuity. Source-supported openness of the broader task is therefore not automatically transferred to this exact version. The earlier literature checks remain recorded in the sign review; this formulation review is not a new exhaustive literature search.
+ 
+-The definitions above are self-contained. The corresponding passages of the source are Section 2.2 for the scheme, Section 3.2 for the free fields and the BRST charge, Section 5.4 for the domains, Definitions 5.1–5.7 for the profile, Coulomb phase, modifiers, sector and cutoff series, Definition 5.9 for the intertwiners, and Conjecture 5.12. The earlier statement of this entry fixed these objects by reference to the printed source. That statement, its reviewed order-\(e^2\) refutation and the printed formulas that the definitions above do not follow are retained in the [dated record](../records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md).
++The definitions above are self-contained. The corresponding passages of the source are Section 2.2 for the scheme, Section 3.2 for the free fields and the BRST charge, Section 5.4 for the domains, Definitions 5.1–5.7 for the profile, Coulomb phase, modifiers, sector and cutoff series, Definition 5.9 for the intertwiners, and Conjecture 5.12. The original statement, its reviewed order-\(e^2\) sign refutation and the convention changes are retained in the [sign record](../records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md). The subsequent joint-domain wording, its reviewed order-\(e\) obstruction and the present domain choice are retained separately in the [domain record](../records/109-qed-profile-domain-review-2026-11-15.md).
+ 
+ ## Relation to existing targets
+ 
+diff --git a/research/problems/README.md b/research/problems/README.md
+index a2cdfe9..026a44d 100644
+--- a/research/problems/README.md
++++ b/research/problems/README.md
+@@ -2,7 +2,7 @@
+ 
+ The [main comparison table](../hep-th-open-problems-significance-2026-09-28.md) groups the targets by pure theoretical physics significance. This index keeps all 140 stable IDs and adds topic navigation: 128 ranked main-table targets, four independently numbered [active subproblems](../subproblems.md), and eight [resolution claims awaiting verification](../announced-resolutions.md). The first two groups together contain 132 active statements. Topic lists include all three placements; the placement and status columns distinguish them. Read the [evaluation criteria](../evaluation-criteria-v2-2026-09-28.md) for precision and significance; a precision grade describes the formulation, not evidence that the conjecture is true.
+ 
+-The [November 15 QED revision](../records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md) restates #109 as a self-contained proposition under the existing entry, at A / Supported open. Every object is now defined in the dossier, with the profile-intertwiner signs fixed by the cutoff construction. The superseded proposition, which took its definitions from the printed source, and its reviewed order-e² refutation remain in the dated record. The main-table placement and all total counts are unchanged.
++The [November 15 QED domain revision](../records/109-qed-profile-domain-review-2026-11-15.md) specifies a massive zero neighbourhood uniform over all massless momenta, full angular Schwartz regularity and an explicit intertwiner-domain conclusion for #109, at A / Status uncertain. The [earlier sign correction](../records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md) remains. The joint-domain version and its order-e obstruction are preserved separately from the original sign refutation. The main-table placement and category totals are unchanged.
+ 
+ The [second quantum-gravity admission](../records/quantum-gravity-second-admission-audit-2026-11-01.md) adds #127–140: 13 main targets and the quantitative child #134 under #121. All 15 remaining map questions received completed well-posedness, open-status and separate significance reviews; W3 remains unnumbered pending a concrete UV comparison.
+ 
+@@ -213,7 +213,7 @@ Placement records where an entry is displayed, separately from its precision, si
+ | 106 | [DSSYK singlet–meson spectral matching at one positive coupling](106-dssyk-mesonic-spectral-matching.md) | Main table | B | Version awaiting specification | Open in source; formulation incomplete | Quantum gravity; Confinement; de Sitter holography |
+ | 107 | [Universal stress-tensor / full sphere-free-energy bound in three-dimensional CFT](107-three-dimensional-ct-sphere-free-energy-bound.md) | Main table | A | Pass after clarification | Supported open | CFT/VOA; QFT foundations; Quantum information in QFT |
+ | 108 | [All-point reflection positivity from the specified weak Euclidean CFT axioms](108-higher-point-cft-reflection-positivity.md) | Main table | A | Pass after clarification | Supported open | CFT/VOA; QFT foundations |
+-| 109 | [All-order modified QED scattering-form adiabatic limit with profile and BRST compatibility](109-qed-modified-scattering-adiabatic-limit.md) | Main table | A | Pass for the specified revised version | Supported open | QFT foundations |
++| 109 | [All-order modified QED scattering-form adiabatic limit with profile and BRST compatibility](109-qed-modified-scattering-adiabatic-limit.md) | Main table | A | Pass for the specified revised version | Status uncertain | QFT foundations |
+ | 110 | [All-coefficient primitive-D4 MSW modularity for the polarized quintic](110-quintic-primitive-d4-msw-modularity.md) | Main table | A | Pass after clarification | Status uncertain | Supersymmetry/BPS; String geometry; Calabi–Yau compactifications |
+ | 111 | [Simultaneous fusion/splitting compatibility for topological injective MPOs](111-topological-mpo-fusion-splitting-compatibility.md) | Main table | A | Pass after clarification | Supported open | Generalized and non-invertible symmetries; Quantum topology |
+ | 112 | [Von Neumann reflected-entropy limit in fixed-graph Haar tensor networks](112-haar-network-von-neumann-reflected-entropy.md) | Main table | A | Pass after clarification | Supported open | Holographic quantum information; Quantum information in QFT |
+@@ -268,7 +268,7 @@ Entry #78 has a completed A-grade formulation audit and a second-pass check of i
+ 
+ The [current-version audit of #78 and #79](../records/78-79-current-version-audit-2026-10-14.md) completes separate well-posedness, open-status and rating reviews of the two original propositions and the unnumbered NS/R supplement. The supplement remains B with Status uncertain: it requires R duality/PCT/lift conventions, mixed-product covariance and stress-field identities, local branch/convergence axioms, and a geometric definition of the raw sewings and anomaly coefficients. Once fixed, audit contraction extraction, preservation of all output structures and existing-theorem applicability. This does not change the original #79 pending claim.
+ 
+-This is a maintenance queue, not a second significance ranking. The original B/C entries below need completed formulation work and exact-version open-status audits; they were outside the original A review. The October 8 contribution review refreshes their relevant primary sources but does not certify their unfinished formulations or replace those audits. The later checks of #44–45 and #47–48 found open targets in the literature while leaving formulation gaps. Entry #49 now has a fixed restricted candidate formulation and is outside this queue. Entry #24 has a fixed A statement whose exact-version status remains uncertain. Entries #51–52, #55 and #57 were screened in the swampland/landscape round and retain the specific formulation tasks below. The modular-spectra round adds #60 with source-supported open questions but unresolved averaging and convergence choices; the A-grade statements #58–59 have completed audits and are outside this queue. The earlier October 9 additions (#61–64) and later A-grade additions (#65–67) completed formulation and open-status audits at admission. The revised #66 now enters this queue with Status uncertain; #65 and #67 remain outside it. The BFSS targets #69–72 also have completed formulation and open-status audits and are outside this maintenance queue. Entry #72 fixes a sufficient version of the former B-grade stable-particle extension; further research milestones and the limits of that specification remain in the dossiers. The cigar-microstate target #68 has a source-supported open problem but still needs the microscopic observable and comparison prescription fixed, so it enters the queue below. Entries #73–74 have completed formulation and open-status audits, but remain in this queue because the exact corrected versions have Status uncertain; this is not an unaudited or B-grade classification. The completed audits of #75–76 have the same uncertain-status outcome and therefore enter this queue too. The six N=4 SYM admissions also have completed audits; #80–82 and #84 enter this queue because their exact-version status remains uncertain, while #83 and #85 are Supported open. Entries #86–87 also have completed audits and enter the queue because their exact-version status remains uncertain; their A grades do not imply that public literature establishes openness. Entry #92 has also completed both audits but enters the queue because openness of its weaker representation statement has not been established; #91 is Supported open and is outside this maintenance queue. Entries #93–95 have completed audits with Supported open outcomes and are outside this queue. Entry #96 also has a completed A-grade formulation and open-status audit, but its exact periodic-unitary and stabilization conventions retain Status uncertain and require the follow-up below. Entries #97–101 have Supported open outcomes after completed audits and are outside this queue. Entry #102 has completed formulation and status audits, but remains here because its exact remaining moment-space proposition has Status uncertain.
++This is a maintenance queue, not a second significance ranking. The revised #109 enters it with Status uncertain because its exact domain realization and comparison with the source conjecture remain to be established. The original B/C entries below need completed formulation work and exact-version open-status audits; they were outside the original A review. The October 8 contribution review refreshes their relevant primary sources but does not certify their unfinished formulations or replace those audits. The later checks of #44–45 and #47–48 found open targets in the literature while leaving formulation gaps. Entry #49 now has a fixed restricted candidate formulation and is outside this queue. Entry #24 has a fixed A statement whose exact-version status remains uncertain. Entries #51–52, #55 and #57 were screened in the swampland/landscape round and retain the specific formulation tasks below. The modular-spectra round adds #60 with source-supported open questions but unresolved averaging and convergence choices; the A-grade statements #58–59 have completed audits and are outside this queue. The earlier October 9 additions (#61–64) and later A-grade additions (#65–67) completed formulation and open-status audits at admission. The revised #66 now enters this queue with Status uncertain; #65 and #67 remain outside it. The BFSS targets #69–72 also have completed formulation and open-status audits and are outside this maintenance queue. Entry #72 fixes a sufficient version of the former B-grade stable-particle extension; further research milestones and the limits of that specification remain in the dossiers. The cigar-microstate target #68 has a source-supported open problem but still needs the microscopic observable and comparison prescription fixed, so it enters the queue below. Entries #73–74 have completed formulation and open-status audits, but remain in this queue because the exact corrected versions have Status uncertain; this is not an unaudited or B-grade classification. The completed audits of #75–76 have the same uncertain-status outcome and therefore enter this queue too. The six N=4 SYM admissions also have completed audits; #80–82 and #84 enter this queue because their exact-version status remains uncertain, while #83 and #85 are Supported open. Entries #86–87 also have completed audits and enter the queue because their exact-version status remains uncertain; their A grades do not imply that public literature establishes openness. Entry #92 has also completed both audits but enters the queue because openness of its weaker representation statement has not been established; #91 is Supported open and is outside this maintenance queue. Entries #93–95 have completed audits with Supported open outcomes and are outside this queue. Entry #96 also has a completed A-grade formulation and open-status audit, but its exact periodic-unitary and stabilization conventions retain Status uncertain and require the follow-up below. Entries #97–101 have Supported open outcomes after completed audits and are outside this queue. Entry #102 has completed formulation and status audits, but remains here because its exact remaining moment-space proposition has Status uncertain.
+ 
+ | ID | Current review status | Next step |
+ | --- | --- | --- |
+@@ -310,6 +310,7 @@ This is a maintenance queue, not a second significance ranking. The original B/C
+ | [#104](104-complexity-geometry-long-distance-universality.md) | Open in source; formulation incomplete | Fix one quantitatively bounded schedule, nonvacuous macroscopic endpoint domain and discrepancy scale. Preserve the locally refuted fixed-base all-endpoint comparison as an exclusion; audit dimension-dependent binomial options separately. |
+ | [#105](105-python-lunch-clean-decoding.md) | Open in source; formulation incomplete | Select one physical encoder and code/access basis, independently identify its geometry, and bound factorization errors before seeking a nonuniform matching clean-decoder lower bound. The optional toy is not this physical target. |
+ | [#106](106-dssyk-mesonic-spectral-matching.md) | Open in source; formulation incomplete | Fix a noncircular mass/state dictionary, mesonic residues and comparison topology; control the finite-positive-coupling gauge-side limit and apply any size-dependent time conversion before taking the physical limit. |
++| [#109](109-qed-modified-scattering-adiabatic-limit.md) | Status uncertain | Establish the full intertwiner coefficient realization on the uniform massive-neighbourhood domain, including Coulomb multiplier estimates, and audit the exact candidate against the source conjecture; keep the old domain obstruction separate from all-order scattering. |
+ | [#110](110-quintic-primitive-d4-msw-modularity.md) | Status uncertain | Locate the announced modularity theorem and compare its moduli problem, all charge sectors and coefficientwise conclusion with this fixed quintic version. |
+ | [#113](113-ds3-virasoro-partial-wave-transform.md) | Status uncertain | Test the exact two-branch packet Gram identity and full-cover normalizability, or find a necessity for additional branches/sectors. Preserve the unrestricted B-grade partial-wave extension; source openness of that extension does not establish the fixed ansatz. |
+ | [#114](114-ds4-canonical-edge-factor.md) | Status uncertain | Calculate the fixed exterior-image Gaussian in low angular sectors, then test its common contour, global-zero normalization and ordered finite parts. An extra divergence or finite-scheme mismatch refutes this candidate; the broader Lorentzian canonical extension remains B. |
+@@ -344,7 +345,7 @@ The [original phase-reconstruction candidate](../formulations/exotic-seven-spher
+ 
+ ## Review records
+ 
+-- [QED profile-intertwiner sign revision and negative-result review, 2026-11-15](../records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md): #109 keeps its stable entry, placement and Supported open status with a self-contained statement and corrected intertwiner signs; the old proposition and its reviewed refutation are historical. No ID or count changes.
++* [QED test-domain revision and negative-result review, 2026-11-15](../records/109-qed-profile-domain-review-2026-11-15.md): #109 retains A and its significance ratings with a uniform massive neighbourhood, full angular regularity and an explicit coefficient-realization requirement. Its exact candidate is Status uncertain; the source-domain ambiguity, the reviewed order-e obstruction and the [earlier sign review](../records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md) remain distinct. No ID or category-total changes.
+ 
+ - [Remaining quantum-gravity map questions: second admission and audits](../records/quantum-gravity-second-admission-audit-2026-11-01.md): #127–140, with 13 main targets and one B child; W3 and two ungraded agendas remain in the map. Preserves known-result exclusions, conditional ratings and uncertain candidate versions.
+ 
+diff --git a/research/records/109-qed-profile-domain-review-2026-11-15.md b/research/records/109-qed-profile-domain-review-2026-11-15.md
+new file mode 100644
+index 0000000..8a19b21
+--- /dev/null
++++ b/research/records/109-qed-profile-domain-review-2026-11-15.md
+@@ -0,0 +1,116 @@
++# Problem 109: domain obstruction and test-domain revision
++
++Date: 2026-11-15. [Current dossier](../problems/109-qed-modified-scattering-adiabatic-limit.md) · [Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-109) · [Earlier sign review](109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md).
++
++The first self-contained #109 revision has a scheme-independent domain obstruction at order e. A photon annihilation coefficient can take an allowed packet outside its specified test domain. This review confirms that calculation directly. The source has the same problem under its joint-support reading; the rewrite made that reading explicit. The current dossier selects a stronger test domain and requires its analytic realization as part of the proposition. Neither this negative result nor the repair settles all-order modified QED scattering.
++
++## Source and version
++
++* Original Atlas: [c239c9d, problem 109](https://github.com/yuriever/theoretical-physics-research-atlas/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/109-qed-modified-scattering-adiabatic-limit.md). Its definition table makes Section 5.4, equations (5.53)–(5.55), normative for the domain and Definition 5.9 normative for the intertwiners.
++* First self-contained revision: [8de03b0, problem 109](https://github.com/yuriever/theoretical-physics-research-atlas/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/problems/109-qed-modified-scattering-adiabatic-limit.md). The research input has identical mathematical content; its differences are link normalization.
++* Research claim: [6faebdb, result](https://github.com/ACACIA0047/qed-infrared-scattering/blob/6faebdb79de7c5ea949fba33e2c9e79a4a816ed7/research/qed-modified-scattering-adiabatic-limit-2/output/result.md), [bump construction](https://github.com/ACACIA0047/qed-infrared-scattering/blob/6faebdb79de7c5ea949fba33e2c9e79a4a816ed7/research/qed-modified-scattering-adiabatic-limit-2/work/profile-domain-counterexample.md), and [closed-form check](https://github.com/ACACIA0047/qed-infrared-scattering/blob/6faebdb79de7c5ea949fba33e2c9e79a4a816ed7/research/qed-modified-scattering-adiabatic-limit-2/work/profile-domain-check.md). These are the ended run's unchanged records.
++* Source: [Duch, 1906.00940v3, Section 5.4](https://arxiv.org/html/1906.00940v3#S5.SS4) and [Theorem 5.10](https://arxiv.org/html/1906.00940v3#S5.SS5). Exact line references below use the [archived TeX](https://github.com/ACACIA0047/qed-infrared-scattering/blob/6faebdb79de7c5ea949fba33e2c9e79a4a816ed7/research/qed-modified-scattering-adiabatic-limit-2/input/arxiv-1906.00940v3/source/ir_problem.tex).
++* Rewrite provenance: [rewrite-notes.md](https://github.com/ACACIA0047/qed-infrared-scattering/blob/6faebdb79de7c5ea949fba33e2c9e79a4a816ed7/research/qed-modified-scattering-adiabatic-limit/work/statement-review/rewrite-notes.md) records that “supported away from” was read as vanishing on a neighbourhood.
++* Review: Lacia checked the two constructions, the photon commutator, sector current, Gaussian transforms, angular coefficient, admissibility and finite-span issue directly, without spawning another agent. The angular-regularity observation below is from this review, not the research claim or the earlier sign review. This is an AI review outcome, not formal certification.
++
++## Previous wording
++
++The following relevant passages of `8de03b0` are preserved verbatim. They describe the superseded version. The full previous proposition remains available at the pinned link above. Its former assessment was:
++
++Stable problem ID: 109. Admitted 2026-10-26; revised 2026-11-15. **Well-posedness: Pass for the specified revised version. Precision: A. Open status: Supported open.**
++
++Its domain definition was:
++
++Here \(F\) is a smooth function on \(\mathbb R^{3n}\times(\mathbb R\times S^2)^l\) whose Schwartz seminorms in \((\vec p_1,\ldots,\vec p_n,k_1^0,\ldots,k_l^0)\) are bounded uniformly in \((\hat k_1,\ldots,\hat k_l)\). The **test domain** \(\mathcal D_2\subset\mathcal D_1\) is the span of those vectors whose wave function vanishes on a neighbourhood of the coincidence set
++
++\[
++\{(p_1,\ldots,p_n,k_1,\ldots,k_l):\ p_i=p_j\text{ for some }i\neq j\}.
++\]
++
++The condition applies to every pair of massive particles: two electrons, two positrons, or one of each. Photon and ghost momenta are unrestricted; a wave function need not vanish at \(k=0\) and may depend on the direction \(\hat k\) there. Both domains are invariant under \(Q_{\rm BRST}\) and \(Q_{\rm gh}\), so \(\mathcal D_2^{\rm phys}\) is defined.
++
++The intertwiner paragraph asserted:
++
++with the upper sign for out and the lower sign for in. The density product is Wick ordered in the Coulomb factor and is the ordinary operator product in \(V\). Both kernels are finite, because \(\widetilde\eta'(k)-\widetilde\eta(k)\) and \(\widetilde\eta'(k)\,\widetilde\eta(-k)-\widetilde\eta'(-k)\,\widetilde\eta(k)\) vanish at \(k=0\). Each intertwiner is a formal power series in \(e\) whose coefficients map \(\mathcal D_2\) into itself. For \(s\) either out or in,
++
++The profile clause was:
++
++**(2) Profile covariance.** For all profiles \(\eta,\eta'\), every \(n\geq0\) and all \(\Psi,\Psi'\in\mathcal D_2\),
++
++\[
++B^{[n]}_{\eta'}(\Psi,\Psi')
++=\sum_{i+j+l=n}B^{[j]}_\eta\bigl([e^i]V_{\rm out}(\eta,\eta')\Psi,\;[e^l]V_{\rm in}(\eta,\eta')\Psi'\bigr).
++\]
++
++Its form-product interpretation was:
++
++Each \(B^{[n]}_\eta\) is a sesquilinear form on \(\mathcal D_2\), and \(S_{\rm mod}(\eta)=\sum_ne^nB^{[n]}_\eta\) is a formal power series of such forms. For operators \(A,B\) on \(\mathcal D_2\), the product \(A\,S\,B\) of a form \(S\) with operators denotes the form \((\Psi,\Psi')\mapsto S(A^*\Psi,B\Psi')\). Since \(V_{\rm out}(\eta',\eta)^*=V_{\rm out}(\eta,\eta')\), property (2) reads
++
++\[
++S_{\rm mod}(\eta')=V_{\rm out}(\eta',\eta)\,S_{\rm mod}(\eta)\,V_{\rm in}(\eta,\eta').
++\]
++
++## Source comparison and attribution
++
++| Passage | Wording or assertion | Consequence |
++| --- | --- | --- |
++| TeX 1390 | Wave functions vanish when massive momenta are sufficiently close; more precisely, they are supported away from the following set | Suggests an intended massive separation, but does not quantify uniformity over massless momenta |
++| TeX 1402, equation (5.55) | The set is \(\{(p_1,\ldots,p_n,k_1,\ldots,k_m):p_i=p_j\text{ for some }i\ne j\}\) | It is a joint-space set, not a massive-only neighbourhood |
++| TeX 1399, commented out | `\supp h \cap (\Xi_n \times (\R\times S^2)^m) = \emptyset` | Supports the ordinary disjoint-support reading; the comment is not published normative text |
++| TeX 1603, Theorem 5.10 | \(V_{\rm out/in}\in L(\mathcal D_2)\llbracket e\rrbracket\) | The endomorphism assertion is already in the source |
++| Original Atlas `c239c9d` | Selects the source domain by reference | Inherits its ambiguity and the failure under the joint-support reading |
++| Fable revision `8de03b0` | Vanishing on a neighbourhood of the joint set; every coefficient maps \(\mathcal D_2\) into itself | Makes the insufficient reading explicit and repeats the assertion |
++
++An open neighbourhood in a noncompact product may narrow with photon energy. Disjoint closed support and diagonal do not imply positive separation. The source phrase about sufficiently close massive momenta also admits a stronger intended reading: one massive-only zero neighbourhood, independent of all photons and ghosts. That would exclude the example. It is not implied by the displayed joint-support condition, and no author clarification establishing that intention is asserted here.
++
++The verdict is therefore a source domain ambiguity and endomorphism gap inherited by the rewrite under its explicit weak reading. It is not a research misreading of the authoritative input, nor a new kernel error created by Fable. The earlier sign correction changes only order-e² phases and is unrelated to this order-e obstruction.
++
++## Reviewed calculation
++
++Fix \(m=1\), \(p(x)=(\sqrt{1+|x|^2},x)\), \(p_0=(1,0)\), \(\varrho_0=0\) and \(\varrho_1=\delta_{p_0}\). Choose \(\chi\in C_c^\infty(\mathbb R^3)\), nonnegative and equal to one on the unit ball, and a nonnegative smooth step \(\beta\) equal to zero on \(( -\infty,1]\) and one on \([2,\infty)\). Use two distinct electron spins, one spatial photon polarization \(a_1^*\), and the packet
++
++\[
++F(x,y,r,\omega)=\chi(x)\chi(y)e^{-r^2}\beta(r|x-y|),
++\qquad k=r(1,\omega).
++\]
++
++This is a smooth joint Schwartz function, extended by the same formula to real r. Every inverse separation factor from a derivative of the step is bounded by a power of r on its transition region, and the Gaussian absorbs it. The function vanishes on the open joint neighbourhood \(r|x-y|<1\). Fermionic antisymmetrization preserves the condition. Thus its Fock vector is in the previous domain.
++
++For \(\eta_a(z)=(a/\pi)^2\exp[-a((z^0)^2+|\mathbf z|^2)]\), take \(\eta=\eta_{1/4}\), \(\eta'=\eta_{1/2}\). Their photon-shell Fourier difference is \(\Delta(r)=e^{-r^2}-e^{-2r^2}>0\). Both intertwiners have the same linear coefficient, with density \(d\rho-2\delta_{p_0}\). Project its action onto zero photons and the two-electron ordered spin component. Only annihilation contributes. The sector reference has zero spatial component, and \([a_\mu,a_1^*]=\delta_{\mu1}\delta_0\). Using \(d\mu_0=r\,dr\,d\Omega/[2(2\pi)^3]\) gives, for \(0<d<1\),
++
++\[
++u(d e_1,0)=-\frac{\operatorname{arsinh}d}{4\pi^2}
++\int_0^\infty(e^{-2r^2}-e^{-3r^2})\beta(rd)\,dr\ne0.
++\]
++
++The angular integral is \(d\int_{S^2}d\Omega/(\sqrt{1+d^2}-d\omega_1)=4\pi\operatorname{arsinh}d\); the radial integral is strictly positive on \(r\geq2/d\). All integrals converge absolutely. Its tail is at most \((d/4)e^{-2/d^2}\), with corresponding derivative bounds. The output is smooth and flat at coincidence but nonzero arbitrarily close to it.
++
++Every zero-photon spin component of a finite sum of old-domain generators vanishes on the intersection of finitely many massive neighbourhoods. The displayed component cannot do so. Its two-photon companion cannot cancel it. Thus both first intertwiner coefficients fail to map the old domain into itself. The transverse replacement \(a_1^*\mapsto\sum_j(\delta_{j1}-\omega_j\omega_1)a_j^*\) yields a BRST-closed version with the same nonzero radial factor and a strictly positive angular integral. The defect is not due to an unphysical photon polarization.
++
++The earlier bump construction gives the same conclusion independently. Its disjoint massive bumps approach coincidence while their photon energies tend to infinity; their rapidly decreasing amplitudes control all derivatives, and the projected coefficients at their centres have one nonzero sign.
++
++The direct conclusion is failure of the asserted endomorphism property. Since the forms were declared only on the old domain, their general profile pullback has no supplied domain justification. Some low-order forms admit natural larger domains; that observation does not supply an all-order extension prescription. This result does not exhibit an infinite adiabatic coefficient or a failure of profile covariance after a justified repair.
++
++## Revision and analytic obligation
++
++The current dossier requires a massive-only open \(U_M\supset\Delta_n^M\) such that \(F(P,r,\omega)=0\) for every \(P\in U_M\) and every massless variable. The neighbourhood may depend on the packet and need not have a fixed width at massive infinity. Creation, annihilation and density multiplication leave massive momenta fixed, so they preserve this zero set whenever their action has the required regularity. Finite spans preserve the condition by finite intersection. This excludes the exhibited packet and retains separated compact massive packets.
++
++The revised Schwartz definition explicitly controls all angular derivatives as well. This is a further regularity specification: the old wording controlled real-variable seminorms uniformly in angles, which alone does not justify differentiating a photon annihilation integral in spectator angles. For example, a packet may place a rapidly decreasing amplitude on each disjoint high-energy photon shell and an increasingly narrow angular bump in a second photon. It is smooth locally in the full space and satisfies the old written real-variable bounds. Annihilating the first photon can sum those bumps into a function with unbounded angular derivatives. The amplitudes can be integrated against a fixed-sign intertwiner kernel using the allowed neutral signed measure \(\varrho_0=\delta_{(\sqrt2,0,0,1)}-\delta_{(1,0)}\), with no massive particles. Choosing each angular width smaller than the square of its integrated amplitude proves the derivative failure. Symmetrization has disjoint surviving radial support and cannot cancel it. Full angular Schwartz bounds exclude this possibility. The principal one-photon counterexample already has those stronger bounds.
++
++The support repair is not a proof of every coefficient's Schwartz regularity. The new property (0) explicitly requires that the prescribed Fock coefficient formula exist and map the revised domain to itself. It is a conclusion of the proposition, independent of the scheme, not a conditional assumption. The scattering form law then uses those maps without an unspecified extension beyond the domain.
++
++Photon kernels admit direct polynomial massive-momentum bounds from
++
++\[
++p^0-\vec p\cdot\omega\geq\frac{m^2}{p^0+|\vec p|},
++\]
++
++and the zero of \(\widetilde\eta'-\widetilde\eta\) removes their radial singularity. The finite Coulomb phase needs additional multiplier control. The source's Theorem 5.3(A), TeX 1250–1254, states a Schwartz multiplier property for two massive variables supported outside the diagonal. Its use for all parameter-dependent, many-particle packets and coefficient products must be justified. One sufficient route is polynomial growth of all derivatives with finite-order poles at coincidence; Taylor flatness of a Schwartz packet would absorb those poles. Neither pointwise finiteness nor preservation of a zero set establishes that estimate. This review does not claim to have proved that global estimate or the all-order scattering conjecture.
++
++The phase signs, field conventions, scheme class and quantifier order, cutoff product, profile argument order and substantive scattering/BRST clauses are retained. Compact-photon calculations and the earlier sign refutation remain part of the historical record. The ended research run is not rewritten to make its counterexample disappear.
++
++## Catalogue and assessment
++
++The entry remains #109 in the main table, with precision A and a formulation pass for the specified revised version: every required property is explicit, including coefficient realization. This does not certify those properties. The source-supported broader scattering question remains open in the cited literature, but its status is not automatically inherited by the new exact domain formulation. Density supplies no extension theorem for forms without continuity. The exact-version assessment is therefore **Status uncertain**, with the analytic and source-equivalence tasks added to the maintenance queue.
++
++The physics Tier 2 lower and mathematics Tier 2 upper assessments and their ranges are retained for affirmative all-order completion. They do not rate this formulation refutation. The main-table status totals change from 62 supported open and 26 uncertain to 61 supported open and 27 uncertain. The category totals remain 128 main targets, four active subproblems and eight pending claims, covering 140 stable IDs. The earlier dated sign record remains an unchanged record of that revision; this domain record supersedes its domain and current-status assessment.
+-- 
+2.54.0 (Apple Git-157)
+

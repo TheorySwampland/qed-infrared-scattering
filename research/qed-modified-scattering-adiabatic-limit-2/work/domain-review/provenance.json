@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-15",
+  "research_commit": "6faebdb79de7c5ea949fba33e2c9e79a4a816ed7",
+  "atlas_base": "8de03b0e1cfa5d3eea3c967a032385b5aec6e49d",
+  "atlas_previous": "c239c9dc470205da00724fa3d3b5600855714993",
+  "authoritative_input_matches_atlas_except_link_normalization": true,
+  "sha256": {
+    "research/qed-modified-scattering-adiabatic-limit-2/input/109-qed-modified-scattering-adiabatic-limit.md": "1404468b5fa7334e49959f4e5768aedd9f672c2b2a086095338c70c1f2a284d1",
+    "research/qed-modified-scattering-adiabatic-limit-2/input/arxiv-1906.00940v3/source/ir_problem.tex": "6ae872756895661b8c9efc92bd0f03d5cbd7b0b8da2c6ce05ee4726b1ca76918",
+    "research/qed-modified-scattering-adiabatic-limit-2/output/result.md": "b2779b447deb2ad24cb0a4d9507547902dd547d6e9123d1bc81adee144135b17",
+    "research/qed-modified-scattering-adiabatic-limit-2/work/profile-domain-counterexample.md": "77a00c6f632787e71db6fdc5304ecf9c7e60cd0ccf40c5e24652a6d6b2da5449",
+    "research/qed-modified-scattering-adiabatic-limit-2/work/profile-domain-check.md": "f4cea87f33b1732d4361e279d4eae0e4a898b75ba592025aed22aa639892ec44",
+    "research/qed-modified-scattering-adiabatic-limit/work/statement-review/rewrite-notes.md": "b75c89ead29f79537b59d088f258a89ee5c3d58f9c843b5046223f1a0a0ada94"
+  }
+}

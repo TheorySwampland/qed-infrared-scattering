@@ -1,0 +1,3 @@
+# Preserve literal patch syntax and line-numbered source excerpts.
+*.patch -whitespace
+source-comparison.md -whitespace
