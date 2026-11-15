@@ -1,0 +1,1660 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 2.8 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \sortlist[entry]{nyt/global/}
+    \entry{blanchard1975green}{article}{}
+      \name{author}{2}{}{%
+        {{hash=529046f646469451552115dbe41ca624}{%
+           family={Blanchard},
+           familyi={B\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=b9870d5f53f64231057b0a4afb902626}{%
+           family={Seneor},
+           familyi={S\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{13696a5be1e8af95b9f5ac7964e56870}
+      \strng{fullhash}{13696a5be1e8af95b9f5ac7964e56870}
+      \strng{authornamehash}{13696a5be1e8af95b9f5ac7964e56870}
+      \strng{authorfullhash}{13696a5be1e8af95b9f5ac7964e56870}
+      \field{labelalpha}{BS75}
+      \field{sortinit}{B}
+      \field{sortinithash}{5f6fa000f686ee5b41be67ba6ff7962d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Ann. Inst. H. Poincaré Sec. A}}
+      \field{number}{2}
+      \field{title}{{Green's functions for theories with massless particles (in perturbation theory)}}
+      \field{volume}{23}
+      \field{year}{1975}
+      \field{pages}{147\bibrangedash 209}
+      \range{pages}{63}
+    \endentry
+    \entry{bleuler1950neue}{article}{}
+      \name{author}{1}{}{%
+        {{hash=9efd5bb6412830c79ad2895e847d26c7}{%
+           family={Bleuler},
+           familyi={B\bibinitperiod},
+           given={Konrad},
+           giveni={K\bibinitperiod}}}%
+      }
+      \strng{namehash}{9efd5bb6412830c79ad2895e847d26c7}
+      \strng{fullhash}{9efd5bb6412830c79ad2895e847d26c7}
+      \strng{authornamehash}{9efd5bb6412830c79ad2895e847d26c7}
+      \strng{authorfullhash}{9efd5bb6412830c79ad2895e847d26c7}
+      \field{labelalpha}{Ble50}
+      \field{sortinit}{B}
+      \field{sortinithash}{5f6fa000f686ee5b41be67ba6ff7962d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Helv. Phys. Acta}}
+      \field{number}{5}
+      \field{title}{{Eine neue Methode zur Behandlung der longitudinalen und skalaren Photonen}}
+      \field{volume}{23}
+      \field{year}{1950}
+      \field{pages}{567\bibrangedash 586}
+      \range{pages}{20}
+    \endentry
+    \entry{boas2000gauge}{thesis}{}
+      \name{author}{1}{}{%
+        {{hash=c4c958cca8cabff6c3cc97ee1b0218e3}{%
+           family={Boas},
+           familyi={B\bibinitperiod},
+           given={Franz-Marc},
+           giveni={F\bibinithyphendelim M\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {University of Hamburg}%
+      }
+      \strng{namehash}{c4c958cca8cabff6c3cc97ee1b0218e3}
+      \strng{fullhash}{c4c958cca8cabff6c3cc97ee1b0218e3}
+      \strng{authornamehash}{c4c958cca8cabff6c3cc97ee1b0218e3}
+      \strng{authorfullhash}{c4c958cca8cabff6c3cc97ee1b0218e3}
+      \field{labelalpha}{Boa99}
+      \field{sortinit}{B}
+      \field{sortinithash}{5f6fa000f686ee5b41be67ba6ff7962d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{title}{{Gauge theories in local causal perturbation theory}}
+      \field{type}{phdthesis}
+      \field{year}{1999}
+      \verb{eprint}
+      \verb hep-th/0001014
+      \endverb
+    \endentry
+    \entry{bogoliubov1959introduction}{book}{}
+      \name{author}{2}{}{%
+        {{hash=e87ee0cdb397afaf4909f01282f1cb46}{%
+           family={Bogoliubov},
+           familyi={B\bibinitperiod},
+           given={Nikolai\bibnamedelima Nikolaevich},
+           giveni={N\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+        {{hash=b3bc2909a3a0c28bca24e8a850d86344}{%
+           family={Shirkov},
+           familyi={S\bibinitperiod},
+           given={Dmitrii\bibnamedelima Vasil'evich},
+           giveni={D\bibinitperiod\bibinitdelim V\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Interscience Publishers}%
+      }
+      \strng{namehash}{8e92c5f8b2e4050c7d3c4dcf1ef46f51}
+      \strng{fullhash}{8e92c5f8b2e4050c7d3c4dcf1ef46f51}
+      \strng{authornamehash}{8e92c5f8b2e4050c7d3c4dcf1ef46f51}
+      \strng{authorfullhash}{8e92c5f8b2e4050c7d3c4dcf1ef46f51}
+      \field{labelalpha}{BS59}
+      \field{sortinit}{B}
+      \field{sortinithash}{5f6fa000f686ee5b41be67ba6ff7962d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Introduction to the theory of quantized fields}}
+      \field{year}{1959}
+    \endentry
+    \entry{bogoliubov1957multiplication}{article}{}
+      \name{author}{2}{}{%
+        {{hash=832ff05dad55b71e17a9301da94420a3}{%
+           family={Bogoliubov},
+           familyi={B\bibinitperiod},
+           given={N.N.},
+           giveni={N\bibinitperiod}}}%
+        {{hash=dbeda1e18877bfb917c85d27069ad0ad}{%
+           family={Parasiuk},
+           familyi={P\bibinitperiod},
+           given={O.S.},
+           giveni={O\bibinitperiod}}}%
+      }
+      \strng{namehash}{6914ef08bfa55fbfea23d46ce4e08e29}
+      \strng{fullhash}{6914ef08bfa55fbfea23d46ce4e08e29}
+      \strng{authornamehash}{6914ef08bfa55fbfea23d46ce4e08e29}
+      \strng{authorfullhash}{6914ef08bfa55fbfea23d46ce4e08e29}
+      \field{labelalpha}{BP57}
+      \field{sortinit}{B}
+      \field{sortinithash}{5f6fa000f686ee5b41be67ba6ff7962d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Acta Math.}}
+      \field{number}{227-266}
+      \field{title}{{On the Multiplication of the causal function in the quantum theory of fields}}
+      \field{volume}{97}
+      \field{year}{1957}
+      \field{pages}{6}
+      \range{pages}{1}
+    \endentry
+    \entry{bollini1972dimensional}{article}{}
+      \name{author}{2}{}{%
+        {{hash=2e059132aaf6855cb46d47934a4a5777}{%
+           family={Bollini},
+           familyi={B\bibinitperiod},
+           given={C.G.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=f7df41f521377ad66b01ea85eb470dd9}{%
+           family={Giambiagi},
+           familyi={G\bibinitperiod},
+           given={J.J.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{a4c04f8fe6541eb38ae9e6ea57f386e7}
+      \strng{fullhash}{a4c04f8fe6541eb38ae9e6ea57f386e7}
+      \strng{authornamehash}{a4c04f8fe6541eb38ae9e6ea57f386e7}
+      \strng{authorfullhash}{a4c04f8fe6541eb38ae9e6ea57f386e7}
+      \field{labelalpha}{BG72}
+      \field{sortinit}{B}
+      \field{sortinithash}{5f6fa000f686ee5b41be67ba6ff7962d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Il Nuovo Cimento B}}
+      \field{number}{1}
+      \field{title}{{Dimensional renormalization: The number of dimensions as a regularizing parameter}}
+      \field{volume}{12}
+      \field{year}{1972}
+      \field{pages}{20\bibrangedash 26}
+      \range{pages}{7}
+    \endentry
+    \entry{breitenlohner1977dimensionally1}{article}{}
+      \name{author}{2}{}{%
+        {{hash=901f6fe3b10c91fa7a073f2244052f19}{%
+           family={Breitenlohner},
+           familyi={B\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=95135d1b87ff2ec7a64fa5ebb013c3d1}{%
+           family={Maison},
+           familyi={M\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{1b25a8b50f39ee911453204d4358bfa5}
+      \strng{fullhash}{1b25a8b50f39ee911453204d4358bfa5}
+      \strng{authornamehash}{1b25a8b50f39ee911453204d4358bfa5}
+      \strng{authorfullhash}{1b25a8b50f39ee911453204d4358bfa5}
+      \field{labelalpha}{BM77}
+      \field{sortinit}{B}
+      \field{sortinithash}{5f6fa000f686ee5b41be67ba6ff7962d}
+      \field{extraalpha}{1}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Commun. Math. Phys.}}
+      \field{number}{1}
+      \field{title}{{Dimensionally renormalized Green's functions for theories with massless particles. I}}
+      \field{volume}{52}
+      \field{year}{1977}
+      \field{pages}{39\bibrangedash 54}
+      \range{pages}{16}
+    \endentry
+    \entry{breitenlohner1977dimensionally2}{article}{}
+      \name{author}{2}{}{%
+        {{hash=901f6fe3b10c91fa7a073f2244052f19}{%
+           family={Breitenlohner},
+           familyi={B\bibinitperiod},
+           given={P.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=95135d1b87ff2ec7a64fa5ebb013c3d1}{%
+           family={Maison},
+           familyi={M\bibinitperiod},
+           given={D.},
+           giveni={D\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{1b25a8b50f39ee911453204d4358bfa5}
+      \strng{fullhash}{1b25a8b50f39ee911453204d4358bfa5}
+      \strng{authornamehash}{1b25a8b50f39ee911453204d4358bfa5}
+      \strng{authorfullhash}{1b25a8b50f39ee911453204d4358bfa5}
+      \field{labelalpha}{BM77}
+      \field{sortinit}{B}
+      \field{sortinithash}{5f6fa000f686ee5b41be67ba6ff7962d}
+      \field{extraalpha}{2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Commun. Math. Phys.}}
+      \field{number}{1}
+      \field{title}{{Dimensionally renormalized Green's functions for theories with massless particles. II}}
+      \field{volume}{52}
+      \field{year}{1977}
+      \field{pages}{55\bibrangedash 75}
+      \range{pages}{21}
+    \endentry
+    \entry{brouder2008relating}{article}{}
+      \name{author}{2}{}{%
+        {{hash=62f37b50f7e24ee4339b61dfe4edb9a8}{%
+           family={Brouder},
+           familyi={B\bibinitperiod},
+           given={Ch.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=17235b5269b60cf583689aa9e04538bb}{%
+           family={Dütsch},
+           familyi={D\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {AIP}%
+      }
+      \strng{namehash}{a5e8c4e56e8fadf7b2d84b5412e8b341}
+      \strng{fullhash}{a5e8c4e56e8fadf7b2d84b5412e8b341}
+      \strng{authornamehash}{a5e8c4e56e8fadf7b2d84b5412e8b341}
+      \strng{authorfullhash}{a5e8c4e56e8fadf7b2d84b5412e8b341}
+      \field{labelalpha}{BD08}
+      \field{sortinit}{B}
+      \field{sortinithash}{5f6fa000f686ee5b41be67ba6ff7962d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{J. Math. Phys.}}
+      \field{number}{5}
+      \field{title}{{Relating on-shell and off-shell formalisms in perturbative quantum field theory}}
+      \field{volume}{49}
+      \field{year}{2008}
+      \field{pages}{052303}
+      \range{pages}{1}
+      \verb{eprint}
+      \verb 0710.3040
+      \endverb
+    \endentry
+    \entry{brunetti2000microlocal}{article}{}
+      \name{author}{2}{}{%
+        {{hash=f545d890316c3e3ce5929a0c2e0bfeb0}{%
+           family={Brunetti},
+           familyi={B\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=ddc7f3cb3112fca7bfef623012912dc1}{%
+           family={Fredenhagen},
+           familyi={F\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{9c82822723e7bf53d4782abeddbfbdd6}
+      \strng{fullhash}{9c82822723e7bf53d4782abeddbfbdd6}
+      \strng{authornamehash}{9c82822723e7bf53d4782abeddbfbdd6}
+      \strng{authorfullhash}{9c82822723e7bf53d4782abeddbfbdd6}
+      \field{labelalpha}{BF00}
+      \field{sortinit}{B}
+      \field{sortinithash}{5f6fa000f686ee5b41be67ba6ff7962d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{Commun. Math. Phys.}}
+      \field{number}{3}
+      \field{title}{{Microlocal analysis and interacting quantum field theories: renormalization on physical backgrounds}}
+      \field{volume}{208}
+      \field{year}{2000}
+      \field{pages}{623\bibrangedash 661}
+      \range{pages}{39}
+      \verb{eprint}
+      \verb math-ph/9903028
+      \endverb
+    \endentry
+    \entry{derezinski2014quantum}{article}{}
+      \name{author}{1}{}{%
+        {{hash=d372344fce556f244b1e4bf36ffb0a14}{%
+           family={Dereziński},
+           familyi={D\bibinitperiod},
+           given={Jan},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {AIP}%
+      }
+      \strng{namehash}{d372344fce556f244b1e4bf36ffb0a14}
+      \strng{fullhash}{d372344fce556f244b1e4bf36ffb0a14}
+      \strng{authornamehash}{d372344fce556f244b1e4bf36ffb0a14}
+      \strng{authorfullhash}{d372344fce556f244b1e4bf36ffb0a14}
+      \field{labelalpha}{Der14}
+      \field{sortinit}{D}
+      \field{sortinithash}{d10b5413de1f3d197b20897dd0d565bb}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{J. Math. Phys.}}
+      \field{number}{7}
+      \field{title}{{Quantum fields with classical perturbations}}
+      \field{volume}{55}
+      \field{year}{2014}
+      \field{pages}{075201}
+      \range{pages}{1}
+    \endentry
+    \entry{drago2015generalised}{article}{}
+      \name{author}{3}{}{%
+        {{hash=90dd853a64b0b5c958f61227f86d2e81}{%
+           family={Drago},
+           familyi={D\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+        {{hash=62598ec0a420758ae6d8345124d6cd49}{%
+           family={Hack},
+           familyi={H\bibinitperiod},
+           given={T.P.},
+           giveni={T\bibinitperiod}}}%
+        {{hash=b430b8aa0485aecec082d718e1ad9b68}{%
+           family={Pinamonti},
+           familyi={P\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{a0d8c0fe1c2aba90c24db42294dc57cf}
+      \strng{fullhash}{a0d8c0fe1c2aba90c24db42294dc57cf}
+      \strng{authornamehash}{a0d8c0fe1c2aba90c24db42294dc57cf}
+      \strng{authorfullhash}{a0d8c0fe1c2aba90c24db42294dc57cf}
+      \field{labelalpha}{DHP17}
+      \field{sortinit}{D}
+      \field{sortinithash}{d10b5413de1f3d197b20897dd0d565bb}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{Ann. H. Poincaré}}
+      \field{number}{3}
+      \field{title}{{The generalised principle of perturbative agreement and the thermal mass}}
+      \field{volume}{18}
+      \field{year}{2017}
+      \field{pages}{807\bibrangedash 868}
+      \range{pages}{62}
+      \verb{eprint}
+      \verb 1503.07814
+      \endverb
+    \endentry
+    \entry{duch2017massless}{thesis}{}
+      \name{author}{1}{}{%
+        {{hash=0ae39fdb63603990de4871833ffe7698}{%
+           family={Duch},
+           familyi={D\bibinitperiod},
+           given={Pawe{ł}},
+           giveni={P\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Jagiellonian University}%
+      }
+      \strng{namehash}{0ae39fdb63603990de4871833ffe7698}
+      \strng{fullhash}{0ae39fdb63603990de4871833ffe7698}
+      \strng{authornamehash}{0ae39fdb63603990de4871833ffe7698}
+      \strng{authorfullhash}{0ae39fdb63603990de4871833ffe7698}
+      \field{labelalpha}{Duc17}
+      \field{sortinit}{D}
+      \field{sortinithash}{d10b5413de1f3d197b20897dd0d565bb}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{title}{{Massless fields and adiabatic limit in quantum field theory}}
+      \field{type}{phdthesis}
+      \field{year}{2017}
+      \verb{eprint}
+      \verb 1709.09907
+      \endverb
+    \endentry
+    \entry{dutsch1996finite}{article}{}
+      \name{author}{1}{}{%
+        {{hash=17235b5269b60cf583689aa9e04538bb}{%
+           family={Dütsch},
+           familyi={D\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{17235b5269b60cf583689aa9e04538bb}
+      \strng{fullhash}{17235b5269b60cf583689aa9e04538bb}
+      \strng{authornamehash}{17235b5269b60cf583689aa9e04538bb}
+      \strng{authorfullhash}{17235b5269b60cf583689aa9e04538bb}
+      \field{labelalpha}{Düt96}
+      \field{sortinit}{D}
+      \field{sortinithash}{d10b5413de1f3d197b20897dd0d565bb}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Acta Phys. Pol. B}}
+      \field{number}{10}
+      \field{title}{{Finite QED and quantum gauge field theory}}
+      \field{volume}{27}
+      \field{year}{1996}
+      \field{pages}{2421\bibrangedash 2440}
+      \range{pages}{20}
+    \endentry
+    \entry{dutsch2004causal}{article}{}
+      \name{author}{2}{}{%
+        {{hash=17235b5269b60cf583689aa9e04538bb}{%
+           family={Dütsch},
+           familyi={D\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=ddc7f3cb3112fca7bfef623012912dc1}{%
+           family={Fredenhagen},
+           familyi={F\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {World Scientific}%
+      }
+      \strng{namehash}{ccda314744bcc489bfc1094208218cb7}
+      \strng{fullhash}{ccda314744bcc489bfc1094208218cb7}
+      \strng{authornamehash}{ccda314744bcc489bfc1094208218cb7}
+      \strng{authorfullhash}{ccda314744bcc489bfc1094208218cb7}
+      \field{labelalpha}{DF04}
+      \field{sortinit}{D}
+      \field{sortinithash}{d10b5413de1f3d197b20897dd0d565bb}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{Rev. Math. Phys.}}
+      \field{number}{10}
+      \field{title}{{Causal perturbation theory in terms of retarded products, and a proof of the Action Ward Identity}}
+      \field{volume}{16}
+      \field{year}{2004}
+      \field{pages}{1291\bibrangedash 1348}
+      \range{pages}{58}
+      \verb{eprint}
+      \verb hep-th/0403213
+      \endverb
+    \endentry
+    \entry{dutsch1990gauge}{article}{}
+      \name{author}{3}{}{%
+        {{hash=17235b5269b60cf583689aa9e04538bb}{%
+           family={Dütsch},
+           familyi={D\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=c057de02922e69daf0a6d58c1ca5ecfe}{%
+           family={Krahe},
+           familyi={K\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod}}}%
+        {{hash=b971ef23efc5fc63fd9c257b0a4274f8}{%
+           family={Scharf},
+           familyi={S\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{a4d035a9ce614c40de8c1182b030400b}
+      \strng{fullhash}{a4d035a9ce614c40de8c1182b030400b}
+      \strng{authornamehash}{a4d035a9ce614c40de8c1182b030400b}
+      \strng{authorfullhash}{a4d035a9ce614c40de8c1182b030400b}
+      \field{labelalpha}{DKS90}
+      \field{sortinit}{D}
+      \field{sortinithash}{d10b5413de1f3d197b20897dd0d565bb}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Il Nuovo Cimento A}}
+      \field{number}{6}
+      \field{title}{{Gauge invariance in finite QED}}
+      \field{volume}{103}
+      \field{year}{1990}
+      \field{pages}{903\bibrangedash 925}
+      \range{pages}{23}
+    \endentry
+    \entry{dutsch1993infrared}{article}{}
+      \name{author}{3}{}{%
+        {{hash=17235b5269b60cf583689aa9e04538bb}{%
+           family={Dütsch},
+           familyi={D\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=c057de02922e69daf0a6d58c1ca5ecfe}{%
+           family={Krahe},
+           familyi={K\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod}}}%
+        {{hash=b971ef23efc5fc63fd9c257b0a4274f8}{%
+           family={Scharf},
+           familyi={S\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IOP Publishing}%
+      }
+      \strng{namehash}{a4d035a9ce614c40de8c1182b030400b}
+      \strng{fullhash}{a4d035a9ce614c40de8c1182b030400b}
+      \strng{authornamehash}{a4d035a9ce614c40de8c1182b030400b}
+      \strng{authorfullhash}{a4d035a9ce614c40de8c1182b030400b}
+      \field{labelalpha}{DKS93}
+      \field{sortinit}{D}
+      \field{sortinithash}{d10b5413de1f3d197b20897dd0d565bb}
+      \field{extraalpha}{1}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{J. Phys. G: Nucl. Part. Phys.}}
+      \field{number}{4}
+      \field{title}{{The infrared problem and adiabatic switching}}
+      \field{volume}{19}
+      \field{year}{1993}
+      \field{pages}{503}
+      \range{pages}{1}
+    \endentry
+    \entry{dutsch1993vertex}{article}{}
+      \name{author}{3}{}{%
+        {{hash=17235b5269b60cf583689aa9e04538bb}{%
+           family={Dütsch},
+           familyi={D\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=c057de02922e69daf0a6d58c1ca5ecfe}{%
+           family={Krahe},
+           familyi={K\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod}}}%
+        {{hash=b971ef23efc5fc63fd9c257b0a4274f8}{%
+           family={Scharf},
+           familyi={S\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {IOP Publishing}%
+      }
+      \strng{namehash}{a4d035a9ce614c40de8c1182b030400b}
+      \strng{fullhash}{a4d035a9ce614c40de8c1182b030400b}
+      \strng{authornamehash}{a4d035a9ce614c40de8c1182b030400b}
+      \strng{authorfullhash}{a4d035a9ce614c40de8c1182b030400b}
+      \field{labelalpha}{DKS93}
+      \field{sortinit}{D}
+      \field{sortinithash}{d10b5413de1f3d197b20897dd0d565bb}
+      \field{extraalpha}{2}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{J. Phys. G: Nucl. Part. Phys.}}
+      \field{number}{4}
+      \field{title}{{The vertex function and adiabatic limit in finite QED}}
+      \field{volume}{19}
+      \field{year}{1993}
+      \field{pages}{485}
+      \range{pages}{1}
+    \endentry
+    \entry{dutsch1997slavnov}{article}{}
+      \name{author}{1}{}{%
+        {{hash=21d4672793ee67af4605d6941e61eaa7}{%
+           family={Dütsch},
+           familyi={D\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {World Scientific}%
+      }
+      \strng{namehash}{21d4672793ee67af4605d6941e61eaa7}
+      \strng{fullhash}{21d4672793ee67af4605d6941e61eaa7}
+      \strng{authornamehash}{21d4672793ee67af4605d6941e61eaa7}
+      \strng{authorfullhash}{21d4672793ee67af4605d6941e61eaa7}
+      \field{labelalpha}{Düt97}
+      \field{sortinit}{D}
+      \field{sortinithash}{d10b5413de1f3d197b20897dd0d565bb}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{Int. J. Mod. Phys. A}}
+      \field{number}{18}
+      \field{title}{{Slavnov-Taylor identities from the causal point of view}}
+      \field{volume}{12}
+      \field{year}{1997}
+      \field{pages}{3205\bibrangedash 3248}
+      \range{pages}{44}
+      \verb{eprint}
+      \verb hep-th/9606105
+      \endverb
+    \endentry
+    \entry{dutsch1999local}{article}{}
+      \name{author}{2}{}{%
+        {{hash=21d4672793ee67af4605d6941e61eaa7}{%
+           family={Dütsch},
+           familyi={D\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=de33ee3f83484992450dd5ea4b66e283}{%
+           family={Fredenhagen},
+           familyi={F\bibinitperiod},
+           given={Klaus},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{12166d2f74ea4360889541bb9e95cf54}
+      \strng{fullhash}{12166d2f74ea4360889541bb9e95cf54}
+      \strng{authornamehash}{12166d2f74ea4360889541bb9e95cf54}
+      \strng{authorfullhash}{12166d2f74ea4360889541bb9e95cf54}
+      \field{labelalpha}{DF99}
+      \field{sortinit}{D}
+      \field{sortinithash}{d10b5413de1f3d197b20897dd0d565bb}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{Commun. Math. Phys.}}
+      \field{number}{1}
+      \field{title}{{A local (perturbative) construction of observables in gauge theories: the example of QED}}
+      \field{volume}{203}
+      \field{year}{1999}
+      \field{pages}{71\bibrangedash 105}
+      \range{pages}{35}
+      \verb{eprint}
+      \verb hep-th/9807078
+      \endverb
+    \endentry
+    \entry{dutsch2001algebraic}{article}{}
+      \name{author}{2}{}{%
+        {{hash=21d4672793ee67af4605d6941e61eaa7}{%
+           family={Dütsch},
+           familyi={D\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=de33ee3f83484992450dd5ea4b66e283}{%
+           family={Fredenhagen},
+           familyi={F\bibinitperiod},
+           given={Klaus},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{12166d2f74ea4360889541bb9e95cf54}
+      \strng{fullhash}{12166d2f74ea4360889541bb9e95cf54}
+      \strng{authornamehash}{12166d2f74ea4360889541bb9e95cf54}
+      \strng{authorfullhash}{12166d2f74ea4360889541bb9e95cf54}
+      \field{labelalpha}{DF01}
+      \field{sortinit}{D}
+      \field{sortinithash}{d10b5413de1f3d197b20897dd0d565bb}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{Commun. Math. Phys.}}
+      \field{number}{1}
+      \field{title}{{Algebraic quantum field theory, perturbation theory, and the loop expansion}}
+      \field{volume}{219}
+      \field{year}{2001}
+      \field{pages}{5\bibrangedash 30}
+      \range{pages}{26}
+      \verb{eprint}
+      \verb hep-th/0001129
+      \endverb
+    \endentry
+    \entry{epstein1973role}{article}{}
+      \name{author}{2}{}{%
+        {{hash=effe7d11515006c607dd7df38e720d96}{%
+           family={Epstein},
+           familyi={E\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod}}}%
+        {{hash=e41ef4adaeda1b398adac286cb03f6a8}{%
+           family={Glaser},
+           familyi={G\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+      }
+      \strng{namehash}{baaf984844aee4a3e79187d4276ed391}
+      \strng{fullhash}{baaf984844aee4a3e79187d4276ed391}
+      \strng{authornamehash}{baaf984844aee4a3e79187d4276ed391}
+      \strng{authorfullhash}{baaf984844aee4a3e79187d4276ed391}
+      \field{labelalpha}{EG73}
+      \field{sortinit}{E}
+      \field{sortinithash}{07bbd5a529b5beaa311df5be05b874bc}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Ann. Inst. H. Poincaré Sec. A}}
+      \field{number}{3}
+      \field{title}{{The role of locality in perturbation theory}}
+      \field{volume}{19}
+      \field{year}{1973}
+      \field{pages}{211\bibrangedash 295}
+      \range{pages}{85}
+    \endentry
+    \entry{epstein1976adiabatic}{incollection}{}
+      \name{author}{2}{}{%
+        {{hash=effe7d11515006c607dd7df38e720d96}{%
+           family={Epstein},
+           familyi={E\bibinitperiod},
+           given={H.},
+           giveni={H\bibinitperiod}}}%
+        {{hash=e41ef4adaeda1b398adac286cb03f6a8}{%
+           family={Glaser},
+           familyi={G\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=b7e8ba5d8f9c327ccc88f4ce32c9c8ab}{%
+           family={Velo},
+           familyi={V\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+        {{hash=1267a04de366b806bc0a75300e71a9b5}{%
+           family={Wightman},
+           familyi={W\bibinitperiod},
+           given={A.\bibnamedelimi S.},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{baaf984844aee4a3e79187d4276ed391}
+      \strng{fullhash}{baaf984844aee4a3e79187d4276ed391}
+      \strng{authornamehash}{baaf984844aee4a3e79187d4276ed391}
+      \strng{authorfullhash}{baaf984844aee4a3e79187d4276ed391}
+      \strng{editornamehash}{9a2796267691252be2703ba4b8bfad34}
+      \strng{editorfullhash}{9a2796267691252be2703ba4b8bfad34}
+      \field{labelalpha}{EG76}
+      \field{sortinit}{E}
+      \field{sortinithash}{07bbd5a529b5beaa311df5be05b874bc}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{{Renormalization theory}}
+      \field{title}{{Adiabatic limit in perturbation theory}}
+      \field{year}{1976}
+      \field{pages}{193\bibrangedash 254}
+      \range{pages}{62}
+    \endentry
+    \entry{estrada1998regularization}{article}{}
+      \name{author}{1}{}{%
+        {{hash=59da7b301dc0052ea7b64481bbed0f9f}{%
+           family={Estrada},
+           familyi={E\bibinitperiod},
+           given={Ricardo},
+           giveni={R\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Hindawi Publishing Corporation}%
+      }
+      \strng{namehash}{59da7b301dc0052ea7b64481bbed0f9f}
+      \strng{fullhash}{59da7b301dc0052ea7b64481bbed0f9f}
+      \strng{authornamehash}{59da7b301dc0052ea7b64481bbed0f9f}
+      \strng{authorfullhash}{59da7b301dc0052ea7b64481bbed0f9f}
+      \field{labelalpha}{Est98}
+      \field{sortinit}{E}
+      \field{sortinithash}{07bbd5a529b5beaa311df5be05b874bc}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Internat. J. Math. Math. Sci.}}
+      \field{number}{4}
+      \field{title}{{Regularization of distributions}}
+      \field{volume}{21}
+      \field{year}{1998}
+      \field{pages}{625\bibrangedash 636}
+      \range{pages}{12}
+    \endentry
+    \entry{fredenhagen2015perturbative}{incollection}{}
+      \name{author}{2}{}{%
+        {{hash=ddc7f3cb3112fca7bfef623012912dc1}{%
+           family={Fredenhagen},
+           familyi={F\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=f3528e76f8cbc64fef424255abad7aad}{%
+           family={Rejzner},
+           familyi={R\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+      }
+      \name{editor}{4}{}{%
+        {{hash=f545d890316c3e3ce5929a0c2e0bfeb0}{%
+           family={Brunetti},
+           familyi={B\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=c036d7e225cf0d5d4e52a6e2c7eeabc1}{%
+           family={Dappiaggi},
+           familyi={D\bibinitperiod},
+           given={C.},
+           giveni={C\bibinitperiod}}}%
+        {{hash=ddc7f3cb3112fca7bfef623012912dc1}{%
+           family={Fredenhagen},
+           familyi={F\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+        {{hash=e6e4c7be862e6a7c64df9ec29d7f7a02}{%
+           family={Yngvason},
+           familyi={Y\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{0883a0e3f716849693d1919c23503782}
+      \strng{fullhash}{0883a0e3f716849693d1919c23503782}
+      \strng{authornamehash}{0883a0e3f716849693d1919c23503782}
+      \strng{authorfullhash}{0883a0e3f716849693d1919c23503782}
+      \strng{editornamehash}{80d2eda5219e3a2f8115d5b627c6c2b4}
+      \strng{editorfullhash}{bba708cab7be5c63d2422fad0cac2a59}
+      \field{labelalpha}{FR15}
+      \field{sortinit}{F}
+      \field{sortinithash}{276475738cc058478c1677046f857703}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{{Advances in Algebraic Quantum Field Theory}}
+      \field{eprinttype}{arxiv}
+      \field{title}{{Perturbative construction of models of algebraic quantum field theory}}
+      \field{year}{2015}
+      \field{pages}{31\bibrangedash 74}
+      \range{pages}{44}
+      \verb{eprint}
+      \verb 1503.07814
+      \endverb
+    \endentry
+    \entry{fredenhagen2014construction}{article}{}
+      \name{author}{2}{}{%
+        {{hash=de33ee3f83484992450dd5ea4b66e283}{%
+           family={Fredenhagen},
+           familyi={F\bibinitperiod},
+           given={Klaus},
+           giveni={K\bibinitperiod}}}%
+        {{hash=af92446d1de6b01546721c9e8e77c2c7}{%
+           family={Lindner},
+           familyi={L\bibinitperiod},
+           given={Falk},
+           giveni={F\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{4429e430e380b425ef38c4176ef56cc1}
+      \strng{fullhash}{4429e430e380b425ef38c4176ef56cc1}
+      \strng{authornamehash}{4429e430e380b425ef38c4176ef56cc1}
+      \strng{authorfullhash}{4429e430e380b425ef38c4176ef56cc1}
+      \field{labelalpha}{FL14}
+      \field{sortinit}{F}
+      \field{sortinithash}{276475738cc058478c1677046f857703}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{Commun. Math. Phys.}}
+      \field{number}{3}
+      \field{title}{{Construction of KMS states in perturbative QFT and renormalized Hamiltonian dynamics}}
+      \field{volume}{332}
+      \field{year}{2014}
+      \field{pages}{895\bibrangedash 932}
+      \range{pages}{38}
+      \verb{eprint}
+      \verb 1306.6519
+      \endverb
+    \endentry
+    \entry{gell1951bound}{article}{}
+      \name{author}{2}{}{%
+        {{hash=08ade17a88f1c8420c2a5e5f980bed7e}{%
+           family={Gell-Mann},
+           familyi={G\bibinithyphendelim M\bibinitperiod},
+           given={Murray},
+           giveni={M\bibinitperiod}}}%
+        {{hash=5e28cded7487d94923ac925c54a21f1c}{%
+           family={Low},
+           familyi={L\bibinitperiod},
+           given={Francis},
+           giveni={F\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {APS}%
+      }
+      \strng{namehash}{ee0aa1aec99229e9c1ed01df32b46e44}
+      \strng{fullhash}{ee0aa1aec99229e9c1ed01df32b46e44}
+      \strng{authornamehash}{ee0aa1aec99229e9c1ed01df32b46e44}
+      \strng{authorfullhash}{ee0aa1aec99229e9c1ed01df32b46e44}
+      \field{labelalpha}{GL51}
+      \field{sortinit}{G}
+      \field{sortinithash}{618d986594b7198ba52cf8b00d348f3f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Phys. Rev.}}
+      \field{number}{2}
+      \field{title}{{Bound states in quantum field theory}}
+      \field{volume}{84}
+      \field{year}{1951}
+      \field{pages}{350}
+      \range{pages}{1}
+    \endentry
+    \entry{gracia2003improved}{article}{}
+      \name{author}{1}{}{%
+        {{hash=ac1d63b595575ad8c73e7fd1b7e7def1}{%
+           family={Gracia-Bondía},
+           familyi={G\bibinithyphendelim B\bibinitperiod},
+           given={José\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{ac1d63b595575ad8c73e7fd1b7e7def1}
+      \strng{fullhash}{ac1d63b595575ad8c73e7fd1b7e7def1}
+      \strng{authornamehash}{ac1d63b595575ad8c73e7fd1b7e7def1}
+      \strng{authorfullhash}{ac1d63b595575ad8c73e7fd1b7e7def1}
+      \field{labelalpha}{Gra03}
+      \field{sortinit}{G}
+      \field{sortinithash}{618d986594b7198ba52cf8b00d348f3f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{Math. Phys. Anal. Geom.}}
+      \field{number}{1}
+      \field{title}{{Improved Epstein-Glaser renormalization in coordinate space I. Euclidean framework}}
+      \field{volume}{6}
+      \field{year}{2003}
+      \field{pages}{59\bibrangedash 88}
+      \range{pages}{30}
+      \verb{eprint}
+      \verb hep-th/0202023
+      \endverb
+    \endentry
+    \entry{grigore2001scale}{article}{}
+      \name{author}{1}{}{%
+        {{hash=8e53717aaf0299739d9c3057641424c1}{%
+           family={Grigore},
+           familyi={G\bibinitperiod},
+           given={Dan\bibnamedelima R.},
+           giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{8e53717aaf0299739d9c3057641424c1}
+      \strng{fullhash}{8e53717aaf0299739d9c3057641424c1}
+      \strng{authornamehash}{8e53717aaf0299739d9c3057641424c1}
+      \strng{authorfullhash}{8e53717aaf0299739d9c3057641424c1}
+      \field{labelalpha}{Gri01}
+      \field{sortinit}{G}
+      \field{sortinithash}{618d986594b7198ba52cf8b00d348f3f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{Ann. Phy., Leipzig}}
+      \field{title}{{Scale invariance in the causal approach to renormalization theory}}
+      \field{volume}{10}
+      \field{year}{2001}
+      \field{pages}{473\bibrangedash 496}
+      \range{pages}{24}
+      \verb{eprint}
+      \verb hep-th/0004163
+      \endverb
+    \endentry
+    \entry{gupta1950theory}{article}{}
+      \name{author}{1}{}{%
+        {{hash=2f0aefb41e1402a5d264dcbdd2b909b0}{%
+           family={Gupta},
+           familyi={G\bibinitperiod},
+           given={Suraj\bibnamedelima N.},
+           giveni={S\bibinitperiod\bibinitdelim N\bibinitperiod}}}%
+      }
+      \strng{namehash}{2f0aefb41e1402a5d264dcbdd2b909b0}
+      \strng{fullhash}{2f0aefb41e1402a5d264dcbdd2b909b0}
+      \strng{authornamehash}{2f0aefb41e1402a5d264dcbdd2b909b0}
+      \strng{authorfullhash}{2f0aefb41e1402a5d264dcbdd2b909b0}
+      \field{labelalpha}{Gup50}
+      \field{sortinit}{G}
+      \field{sortinithash}{618d986594b7198ba52cf8b00d348f3f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Proc. Phys. Soc. London, Sect. A}}
+      \field{number}{7}
+      \field{title}{{Theory of longitudinal photons in quantum electrodynamics}}
+      \field{volume}{63}
+      \field{year}{1950}
+      \field{pages}{681}
+      \range{pages}{1}
+    \endentry
+    \entry{haag2012local}{book}{}
+      \name{author}{1}{}{%
+        {{hash=e4b61b3dfd8653e784dec22252d88f13}{%
+           family={Haag},
+           familyi={H\bibinitperiod},
+           given={Rudolf},
+           giveni={R\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{e4b61b3dfd8653e784dec22252d88f13}
+      \strng{fullhash}{e4b61b3dfd8653e784dec22252d88f13}
+      \strng{authornamehash}{e4b61b3dfd8653e784dec22252d88f13}
+      \strng{authorfullhash}{e4b61b3dfd8653e784dec22252d88f13}
+      \field{labelalpha}{Haa12}
+      \field{sortinit}{H}
+      \field{sortinithash}{2f664b453ec75da1fe3804ca92633405}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Local quantum physics: Fields, particles, algebras}}
+      \field{year}{2012}
+    \endentry
+    \entry{hepp1966proof}{article}{}
+      \name{author}{1}{}{%
+        {{hash=a01388bb361fcd1a207fa833185d4f12}{%
+           family={Hepp},
+           familyi={H\bibinitperiod},
+           given={Klaus},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{a01388bb361fcd1a207fa833185d4f12}
+      \strng{fullhash}{a01388bb361fcd1a207fa833185d4f12}
+      \strng{authornamehash}{a01388bb361fcd1a207fa833185d4f12}
+      \strng{authorfullhash}{a01388bb361fcd1a207fa833185d4f12}
+      \field{labelalpha}{Hep66}
+      \field{sortinit}{H}
+      \field{sortinithash}{2f664b453ec75da1fe3804ca92633405}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Commun. Math. Phys.}}
+      \field{number}{1}
+      \field{title}{{Proof of the Bogoliubov--Parasiuk theorem on renormalization}}
+      \field{volume}{2}
+      \field{year}{1966}
+      \field{pages}{301\bibrangedash 326}
+      \range{pages}{26}
+    \endentry
+    \entry{hollands2008renormalized}{article}{}
+      \name{author}{1}{}{%
+        {{hash=31d2a3b634626584333911086e1cac53}{%
+           family={Hollands},
+           familyi={H\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {World Scientific}%
+      }
+      \strng{namehash}{31d2a3b634626584333911086e1cac53}
+      \strng{fullhash}{31d2a3b634626584333911086e1cac53}
+      \strng{authornamehash}{31d2a3b634626584333911086e1cac53}
+      \strng{authorfullhash}{31d2a3b634626584333911086e1cac53}
+      \field{labelalpha}{Hol08}
+      \field{sortinit}{H}
+      \field{sortinithash}{2f664b453ec75da1fe3804ca92633405}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{Rev. Math. Phys.}}
+      \field{number}{09}
+      \field{title}{{Renormalized quantum Yang--Mills fields in curved spacetime}}
+      \field{volume}{20}
+      \field{year}{2008}
+      \field{pages}{1033\bibrangedash 1172}
+      \range{pages}{140}
+      \verb{eprint}
+      \verb 0705.3340
+      \endverb
+    \endentry
+    \entry{hollands2001local}{article}{}
+      \name{author}{2}{}{%
+        {{hash=31d2a3b634626584333911086e1cac53}{%
+           family={Hollands},
+           familyi={H\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=c0297ec61d5daae2a8eb3872647aa03b}{%
+           family={Wald},
+           familyi={W\bibinitperiod},
+           given={Robert\bibnamedelima M.},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{9acc615560bcd56e8293cdfa8c165c25}
+      \strng{fullhash}{9acc615560bcd56e8293cdfa8c165c25}
+      \strng{authornamehash}{9acc615560bcd56e8293cdfa8c165c25}
+      \strng{authorfullhash}{9acc615560bcd56e8293cdfa8c165c25}
+      \field{labelalpha}{HW01}
+      \field{sortinit}{H}
+      \field{sortinithash}{2f664b453ec75da1fe3804ca92633405}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{Commun. Math. Phys.}}
+      \field{number}{2}
+      \field{title}{{Local Wick polynomials and time ordered products of quantum fields in curved spacetime}}
+      \field{volume}{223}
+      \field{year}{2001}
+      \field{pages}{289\bibrangedash 326}
+      \range{pages}{38}
+      \verb{eprint}
+      \verb gr-qc/0103074
+      \endverb
+    \endentry
+    \entry{hollands2002existence}{article}{}
+      \name{author}{2}{}{%
+        {{hash=31d2a3b634626584333911086e1cac53}{%
+           family={Hollands},
+           familyi={H\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod}}}%
+        {{hash=c0297ec61d5daae2a8eb3872647aa03b}{%
+           family={Wald},
+           familyi={W\bibinitperiod},
+           given={Robert\bibnamedelima M.},
+           giveni={R\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{9acc615560bcd56e8293cdfa8c165c25}
+      \strng{fullhash}{9acc615560bcd56e8293cdfa8c165c25}
+      \strng{authornamehash}{9acc615560bcd56e8293cdfa8c165c25}
+      \strng{authorfullhash}{9acc615560bcd56e8293cdfa8c165c25}
+      \field{labelalpha}{HW02}
+      \field{sortinit}{H}
+      \field{sortinithash}{2f664b453ec75da1fe3804ca92633405}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{Commun. Math. Phys.}}
+      \field{number}{2}
+      \field{title}{{Existence of local covariant time ordered products of quantum fields in curved spacetime}}
+      \field{volume}{231}
+      \field{year}{2002}
+      \field{pages}{309\bibrangedash 345}
+      \range{pages}{37}
+      \verb{eprint}
+      \verb gr-qc/0111108
+      \endverb
+    \endentry
+    \entry{hurth1995nonabelian}{article}{}
+      \name{author}{1}{}{%
+        {{hash=91bfd4a9a4149b26709ebd3a3be6b1c7}{%
+           family={Hurth},
+           familyi={H\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{91bfd4a9a4149b26709ebd3a3be6b1c7}
+      \strng{fullhash}{91bfd4a9a4149b26709ebd3a3be6b1c7}
+      \strng{authornamehash}{91bfd4a9a4149b26709ebd3a3be6b1c7}
+      \strng{authorfullhash}{91bfd4a9a4149b26709ebd3a3be6b1c7}
+      \field{labelalpha}{Hur95}
+      \field{sortinit}{H}
+      \field{sortinithash}{2f664b453ec75da1fe3804ca92633405}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Ann. Phys.}}
+      \field{number}{244}
+      \field{title}{{Nonabelian Gauge Theories: The Causal Approach}}
+      \field{volume}{2}
+      \field{year}{1995}
+      \field{pages}{340\bibrangedash 425}
+      \range{pages}{86}
+    \endentry
+    \entry{lazzarini2003improved}{article}{}
+      \name{author}{2}{}{%
+        {{hash=98dc2fed991986bedf03e3fdcc218a0b}{%
+           family={Lazzarini},
+           familyi={L\bibinitperiod},
+           given={Serge},
+           giveni={S\bibinitperiod}}}%
+        {{hash=ac1d63b595575ad8c73e7fd1b7e7def1}{%
+           family={Gracia-Bondía},
+           familyi={G\bibinithyphendelim B\bibinitperiod},
+           given={José\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {AIP}%
+      }
+      \strng{namehash}{72f1955365993e221878d5478374f748}
+      \strng{fullhash}{72f1955365993e221878d5478374f748}
+      \strng{authornamehash}{72f1955365993e221878d5478374f748}
+      \strng{authorfullhash}{72f1955365993e221878d5478374f748}
+      \field{labelalpha}{LG03}
+      \field{sortinit}{L}
+      \field{sortinithash}{7bba64db83423e3c29ad597f3b682cf3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprinttype}{arxiv}
+      \field{journaltitle}{{J. Math. Phys.}}
+      \field{number}{9}
+      \field{title}{{Improved Epstein--Glaser renormalization. II. Lorentz invariant framework}}
+      \field{volume}{44}
+      \field{year}{2003}
+      \field{pages}{3863\bibrangedash 3875}
+      \range{pages}{13}
+      \verb{eprint}
+      \verb hep-th/0212156
+      \endverb
+    \endentry
+    \entry{lehmann1955formulierung}{article}{}
+      \name{author}{3}{}{%
+        {{hash=4445086c2ffbc59016d02fa1819750f9}{%
+           family={Lehmann},
+           familyi={L\bibinitperiod},
+           given={Harry},
+           giveni={H\bibinitperiod}}}%
+        {{hash=a990c89567dee2151489f6044abefe7e}{%
+           family={Symanzik},
+           familyi={S\bibinitperiod},
+           given={Kurt},
+           giveni={K\bibinitperiod}}}%
+        {{hash=fc43156aa27938497240077653cde099}{%
+           family={Zimmermann},
+           familyi={Z\bibinitperiod},
+           given={Wolfhart},
+           giveni={W\bibinitperiod}}}%
+      }
+      \list{language}{1}{%
+        {german}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{ee8494241bdd1114eb5c3e86f2284f50}
+      \strng{fullhash}{ee8494241bdd1114eb5c3e86f2284f50}
+      \strng{authornamehash}{ee8494241bdd1114eb5c3e86f2284f50}
+      \strng{authorfullhash}{ee8494241bdd1114eb5c3e86f2284f50}
+      \field{labelalpha}{LSZ55}
+      \field{sortinit}{L}
+      \field{sortinithash}{7bba64db83423e3c29ad597f3b682cf3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Il Nuovo Cimento}}
+      \field{langid}{german}
+      \field{number}{1}
+      \field{title}{{Zur formulierung quantisierter feldtheorien}}
+      \field{volume}{1}
+      \field{year}{1955}
+      \field{pages}{205\bibrangedash 225}
+      \range{pages}{21}
+    \endentry
+    \entry{lindner2013perturbative}{thesis}{}
+      \name{author}{1}{}{%
+        {{hash=af92446d1de6b01546721c9e8e77c2c7}{%
+           family={Lindner},
+           familyi={L\bibinitperiod},
+           given={Falk},
+           giveni={F\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {University of Hamburg}%
+      }
+      \strng{namehash}{af92446d1de6b01546721c9e8e77c2c7}
+      \strng{fullhash}{af92446d1de6b01546721c9e8e77c2c7}
+      \strng{authornamehash}{af92446d1de6b01546721c9e8e77c2c7}
+      \strng{authorfullhash}{af92446d1de6b01546721c9e8e77c2c7}
+      \field{labelalpha}{Lin13}
+      \field{sortinit}{L}
+      \field{sortinithash}{7bba64db83423e3c29ad597f3b682cf3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Perturbative algebraic quantum field theory at finite temperature}}
+      \field{type}{phdthesis}
+      \field{year}{2013}
+      \verb{url}
+      \verb https://www.physnet.uni-hamburg.de/services/biblio/dissertation/dissfbPhysik/___Volltexte/Falk___Lindner/Falk___Lindner.pdf
+      \endverb
+    \endentry
+    \entry{lojasiewicz1957valeur}{article}{}
+      \name{author}{1}{}{%
+        {{hash=1130fd808e2ec7155290ebdcfd33ee5d}{%
+           family={{Ł}ojasiewicz},
+           familyi={Ł\bibinitperiod},
+           given={St.},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Institute of Mathematics Polish Academy of Sciences}%
+      }
+      \strng{namehash}{1130fd808e2ec7155290ebdcfd33ee5d}
+      \strng{fullhash}{1130fd808e2ec7155290ebdcfd33ee5d}
+      \strng{authornamehash}{1130fd808e2ec7155290ebdcfd33ee5d}
+      \strng{authorfullhash}{1130fd808e2ec7155290ebdcfd33ee5d}
+      \field{labelalpha}{Łoj57}
+      \field{sortinit}{Ł}
+      \field{sortinithash}{7bba64db83423e3c29ad597f3b682cf3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Studia mathematica}}
+      \field{number}{1}
+      \field{title}{{Sur la valeur et la limite d'une distribution en un point}}
+      \field{volume}{16}
+      \field{year}{1957}
+      \field{pages}{1\bibrangedash 36}
+      \range{pages}{36}
+    \endentry
+    \entry{lowenstein1976convergence}{article}{}
+      \name{author}{1}{}{%
+        {{hash=694cdecd726ae82196d193c75a1a1e6f}{%
+           family={Lowenstein},
+           familyi={L\bibinitperiod},
+           given={J.H.},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{694cdecd726ae82196d193c75a1a1e6f}
+      \strng{fullhash}{694cdecd726ae82196d193c75a1a1e6f}
+      \strng{authornamehash}{694cdecd726ae82196d193c75a1a1e6f}
+      \strng{authorfullhash}{694cdecd726ae82196d193c75a1a1e6f}
+      \field{labelalpha}{Low76}
+      \field{sortinit}{L}
+      \field{sortinithash}{7bba64db83423e3c29ad597f3b682cf3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Commun. Math. Phys.}}
+      \field{number}{1}
+      \field{title}{{Convergence theorems for renormalized Feynman integrals with zero-mass propagators}}
+      \field{volume}{47}
+      \field{year}{1976}
+      \field{pages}{53\bibrangedash 68}
+      \range{pages}{16}
+    \endentry
+    \entry{rejzner2016perturbative}{book}{}
+      \name{author}{1}{}{%
+        {{hash=f3528e76f8cbc64fef424255abad7aad}{%
+           family={Rejzner},
+           familyi={R\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{f3528e76f8cbc64fef424255abad7aad}
+      \strng{fullhash}{f3528e76f8cbc64fef424255abad7aad}
+      \strng{authornamehash}{f3528e76f8cbc64fef424255abad7aad}
+      \strng{authorfullhash}{f3528e76f8cbc64fef424255abad7aad}
+      \field{labelalpha}{Rej16}
+      \field{sortinit}{R}
+      \field{sortinithash}{c15bc8eb6936bc6b3c8baa9e8575af53}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Perturbative Algebraic Quantum Field Theory: An Introduction for Mathematicians}}
+      \field{year}{2016}
+    \endentry
+    \entry{scharf2014}{book}{}
+      \name{author}{1}{}{%
+        {{hash=b971ef23efc5fc63fd9c257b0a4274f8}{%
+           family={Scharf},
+           familyi={S\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Dover Publications}%
+      }
+      \strng{namehash}{b971ef23efc5fc63fd9c257b0a4274f8}
+      \strng{fullhash}{b971ef23efc5fc63fd9c257b0a4274f8}
+      \strng{authornamehash}{b971ef23efc5fc63fd9c257b0a4274f8}
+      \strng{authorfullhash}{b971ef23efc5fc63fd9c257b0a4274f8}
+      \field{labelalpha}{Sch14}
+      \field{sortinit}{S}
+      \field{sortinithash}{3c1547c63380458f8ca90e40ed14b83e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Finite Quantum Electrodynamics: The Causal Approach}}
+      \field{year}{2014}
+    \endentry
+    \entry{scharf2016gauge}{book}{}
+      \name{author}{1}{}{%
+        {{hash=b971ef23efc5fc63fd9c257b0a4274f8}{%
+           family={Scharf},
+           familyi={S\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Dover Publications}%
+      }
+      \strng{namehash}{b971ef23efc5fc63fd9c257b0a4274f8}
+      \strng{fullhash}{b971ef23efc5fc63fd9c257b0a4274f8}
+      \strng{authornamehash}{b971ef23efc5fc63fd9c257b0a4274f8}
+      \strng{authorfullhash}{b971ef23efc5fc63fd9c257b0a4274f8}
+      \field{labelalpha}{Sch16}
+      \field{sortinit}{S}
+      \field{sortinithash}{3c1547c63380458f8ca90e40ed14b83e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{Gauge Field Theories: Spin One and Spin Two: 100 Years After General Relativity}}
+      \field{year}{2016}
+    \endentry
+    \entry{steinmann1971perturbative}{book}{}
+      \name{author}{1}{}{%
+        {{hash=965c8b56388cddd3a7aa16e14c16c24c}{%
+           family={Steinmann},
+           familyi={S\bibinitperiod},
+           given={O.},
+           giveni={O\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{965c8b56388cddd3a7aa16e14c16c24c}
+      \strng{fullhash}{965c8b56388cddd3a7aa16e14c16c24c}
+      \strng{authornamehash}{965c8b56388cddd3a7aa16e14c16c24c}
+      \strng{authorfullhash}{965c8b56388cddd3a7aa16e14c16c24c}
+      \field{labelalpha}{Ste71}
+      \field{sortinit}{S}
+      \field{sortinithash}{3c1547c63380458f8ca90e40ed14b83e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{series}{{Lecture Notes in Physics}}
+      \field{title}{{Perturbative expansion in axiomatic field theory}}
+      \field{year}{1971}
+    \endentry
+    \entry{stora2002pedagogical}{inproceedings}{}
+      \name{author}{1}{}{%
+        {{hash=e72671792c179347d452501fe6d331a7}{%
+           family={Stora},
+           familyi={S\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{e72671792c179347d452501fe6d331a7}
+      \strng{fullhash}{e72671792c179347d452501fe6d331a7}
+      \strng{authornamehash}{e72671792c179347d452501fe6d331a7}
+      \strng{authorfullhash}{e72671792c179347d452501fe6d331a7}
+      \field{labelalpha}{Sto02}
+      \field{sortinit}{S}
+      \field{sortinithash}{3c1547c63380458f8ca90e40ed14b83e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{{Contribution to the conference {\rq}Theory of Renormalization and Regularization{\rq}, Hesselberg, Germany}}
+      \field{title}{{Pedagogical experiments in renormalized perturbation theory}}
+      \field{year}{2002}
+    \endentry
+    \entry{streater2000pct}{book}{}
+      \name{author}{2}{}{%
+        {{hash=287c76b7a2cf0a172e65a55b5cfd68ca}{%
+           family={Streater},
+           familyi={S\bibinitperiod},
+           given={Raymond\bibnamedelima F.},
+           giveni={R\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=de842ccd0bc005ccdc3700f0b51d8edd}{%
+           family={Wightman},
+           familyi={W\bibinitperiod},
+           given={Arthur\bibnamedelima S.},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Princeton University Press}%
+      }
+      \strng{namehash}{908cbf74bfd063ef4583ebbcbc672d75}
+      \strng{fullhash}{908cbf74bfd063ef4583ebbcbc672d75}
+      \strng{authornamehash}{908cbf74bfd063ef4583ebbcbc672d75}
+      \strng{authorfullhash}{908cbf74bfd063ef4583ebbcbc672d75}
+      \field{labelalpha}{SW00}
+      \field{sortinit}{S}
+      \field{sortinithash}{3c1547c63380458f8ca90e40ed14b83e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{PCT, spin and statistics, and all that}}
+      \field{year}{2000}
+    \endentry
+    \entry{strocchi2013introduction}{book}{}
+      \name{author}{1}{}{%
+        {{hash=78ef474984964c925d335003d2f6bf3b}{%
+           family={Strocchi},
+           familyi={S\bibinitperiod},
+           given={F.},
+           giveni={F\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{78ef474984964c925d335003d2f6bf3b}
+      \strng{fullhash}{78ef474984964c925d335003d2f6bf3b}
+      \strng{authornamehash}{78ef474984964c925d335003d2f6bf3b}
+      \strng{authorfullhash}{78ef474984964c925d335003d2f6bf3b}
+      \field{labelalpha}{Str13}
+      \field{sortinit}{S}
+      \field{sortinithash}{3c1547c63380458f8ca90e40ed14b83e}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{An introduction to non-perturbative foundations of quantum field theory}}
+      \field{year}{2013}
+    \endentry
+    \entry{veltman1972regularization}{article}{}
+      \name{author}{2}{}{%
+        {{hash=ffff13a84e6f014b630073972a363776}{%
+           family={{'t Hooft}},
+           familyi={'\bibinitperiod},
+           given={G.},
+           giveni={G\bibinitperiod}}}%
+        {{hash=9a9bc387c1e026ebab2914cbd6c4e9d1}{%
+           family={Veltman},
+           familyi={V\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{357997e2573bf2eeefc6e5ece24bcfac}
+      \strng{fullhash}{357997e2573bf2eeefc6e5ece24bcfac}
+      \strng{authornamehash}{357997e2573bf2eeefc6e5ece24bcfac}
+      \strng{authorfullhash}{357997e2573bf2eeefc6e5ece24bcfac}
+      \field{labelalpha}{tV72}
+      \field{sortinit}{t}
+      \field{sortinithash}{2e5c2f51f7fa2d957f3206819bf86dc3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Nucl. Phys. B}}
+      \field{number}{1}
+      \field{title}{{Regularization and renormalization of gauge fields}}
+      \field{volume}{44}
+      \field{year}{1972}
+      \field{pages}{189\bibrangedash 213}
+      \range{pages}{25}
+    \endentry
+    \entry{weinberg1995quantum}{book}{}
+      \name{author}{1}{}{%
+        {{hash=73f0aa6133395b37217a6d8a617a4662}{%
+           family={Weinberg},
+           familyi={W\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{73f0aa6133395b37217a6d8a617a4662}
+      \strng{fullhash}{73f0aa6133395b37217a6d8a617a4662}
+      \strng{authornamehash}{73f0aa6133395b37217a6d8a617a4662}
+      \strng{authorfullhash}{73f0aa6133395b37217a6d8a617a4662}
+      \field{labelalpha}{Wei95}
+      \field{sortinit}{W}
+      \field{sortinithash}{6d25b3eefe5aa2147d1f339686808918}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{{The Quantum Theory of Fields}}
+      \field{volume}{1}
+      \field{year}{1995}
+    \endentry
+    \entry{wightman1965fields}{article}{}
+      \name{author}{2}{}{%
+        {{hash=de842ccd0bc005ccdc3700f0b51d8edd}{%
+           family={Wightman},
+           familyi={W\bibinitperiod},
+           given={Arthur\bibnamedelima S.},
+           giveni={A\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=b1f7ff9c0538ea96f56f5e9a926cbacb}{%
+           family={Garding},
+           familyi={G\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Princeton Univ., NJ; Univ. of Lund, Sweden}%
+      }
+      \strng{namehash}{ef0b22d843b61c6e68c07ecb1c4715c3}
+      \strng{fullhash}{ef0b22d843b61c6e68c07ecb1c4715c3}
+      \strng{authornamehash}{ef0b22d843b61c6e68c07ecb1c4715c3}
+      \strng{authorfullhash}{ef0b22d843b61c6e68c07ecb1c4715c3}
+      \field{labelalpha}{WG65}
+      \field{sortinit}{W}
+      \field{sortinithash}{6d25b3eefe5aa2147d1f339686808918}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Ark. Fys.}}
+      \field{title}{{Fields as operator-valued distributions in relativistic quantum theory}}
+      \field{volume}{28}
+      \field{year}{1965}
+      \field{pages}{129\bibrangedash 184}
+      \range{pages}{56}
+    \endentry
+    \entry{zimmermann1969convergence}{article}{}
+      \name{author}{1}{}{%
+        {{hash=fc43156aa27938497240077653cde099}{%
+           family={Zimmermann},
+           familyi={Z\bibinitperiod},
+           given={Wolfhart},
+           giveni={W\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Springer}%
+      }
+      \strng{namehash}{fc43156aa27938497240077653cde099}
+      \strng{fullhash}{fc43156aa27938497240077653cde099}
+      \strng{authornamehash}{fc43156aa27938497240077653cde099}
+      \strng{authorfullhash}{fc43156aa27938497240077653cde099}
+      \field{labelalpha}{Zim69}
+      \field{sortinit}{Z}
+      \field{sortinithash}{35589aa085e881766b72503e53fd4c97}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{{Commun. Math. Phys.}}
+      \field{number}{3}
+      \field{title}{{Convergence of Bogoliubov's method of renormalization in momentum space}}
+      \field{volume}{15}
+      \field{year}{1969}
+      \field{pages}{208\bibrangedash 234}
+      \range{pages}{27}
+    \endentry
+  \endsortlist
+\endrefsection
+\endinput
+
