@@ -114,6 +114,25 @@ Indeed, the inner squared norm is bounded by \(\int_0^\epsilon r^{1-2\delta}dr\)
 
 The exponent restriction \(\delta<1\) is exactly the integrability threshold for a bounded radial mode in this weighted norm. The calculation proves that the nonconvergent trace in (6) is invisible to every such weighted norm.
 
+## Derivative tangent to the energy boundary
+
+The weighted convergence survives more differentiation than a raw radial-derivative norm would permit. Let \(\Omega_a\) denote smooth rotation vector fields on \(S^2\), and use the radial vector field \(r\partial_r\). These vector fields are tangent to the boundary \(r=0\). For any fixed finite product \(Z^\beta\) of them, (8) retains the same powers with \(\partial_p^\alpha Z^\beta(j_\epsilon-j_0)\) on its left.
+
+In the inner region write \(k=\epsilon K\). The radial vector field becomes \(|K|\partial_{|K|}\), and the rotation fields remain rotations. The convolution in (7) and its finite derivatives are bounded on compact \(K\), while the limiting mode has smooth radial-angular derivatives. No inverse power of \(\epsilon\) is produced by these tangent vector fields. In the outer region, each \(r\partial_r\) or rotation preserves the \(\epsilon/r\) estimate of the Cauchy remainder. The rapid-decay estimate at large energy also persists. Consequently
+
+\[
+\sup_p\bigl\|r^{-\delta}
+\partial_p^\alpha Z^\beta(j_\epsilon-j_0)(p,\cdot)
+\bigr\|_{L^2(d\mu_0)}
+\leq C_{\alpha,\beta,\delta}\epsilon^{1-\delta},
+\qquad 0<\delta<1.
+\tag{9a}
+\]
+
+This does not imply the same estimate for \(\partial_r\) without its factor \(r\). Such a derivative resolves the shrinking layer and can cost \(\epsilon^{-1}\).
+
+For general test vectors in the stated \(\mathcal D_1\), use rotation derivatives only in a fixed small photon-energy neighborhood. Multiply their vector fields by a smooth cutoff equal to one near \(r=0\) and zero for \(r\geq r_0\). On compact massive support, the defining smoothness of the test vectors controls every such finite derivative on the compact radial-angular set. This introduces no extra assumption of globally Schwartz angular derivatives at arbitrarily large photon energy. The relative modes themselves have rapid decay after these derivatives by the Schwartz profile estimates.
+
 ## A sufficient form estimate for covariance
 
 Fix a perturbative order and compact massive supports separated from the coincidence set. For each finite photon number, let \(X_{\delta,J,N}\) be a norm formed from finitely many massive-momentum derivatives through order \(J\), a supremum over that compact support, and the photon \(L^2\) norm with weights
@@ -150,6 +169,8 @@ on the finite collection of particle sectors required by the order under conside
 Taking the already assumed fixed-vector limit on the remaining term justifies passage through the coefficient of the exact cutoff profile identity. At fixed order that identity has finitely many terms, so (12) proves the corresponding covariance identity if (11) is available for all of them.
 
 This is a sufficient criterion, not an assertion that (11) holds for arbitrary QED coefficients. The restricted second-order weighted estimate and third-order radiative estimate used in the existing fourth-order channel calculation are concrete realizations of the required type of control. They are stronger than existence of scalar limits on fixed vectors.
+
+There is a useful weaker sufficient requirement. Enlarge \(X\) by finitely many of the boundary-tangent derivatives just described, applied in each soft photon variable. Equation (9a), the product rule, and the same contraction estimate still give convergence of the moving relative-dressing vectors in this enlarged norm. Hence (12) remains valid if the scattering form bound needs these derivatives. A normalized photon-annulus distribution estimate naturally differentiates in \(r\partial_r\) and angular variables, so this version can be applicable even when a photon \(L^2\) estimate without derivatives fails at a mixed absorption/emission resonance. Establishing that form bound and summing its annuli is still required; the mode estimate alone does not perform those steps.
 
 ## Consequence for the research target
 

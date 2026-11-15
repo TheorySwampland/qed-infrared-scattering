@@ -16,7 +16,7 @@ An arbitrary actual profile can be compared to this convenient reference at the 
 
 ## Hard partition with a fixed parameter
 
-Introduce an auxiliary timelike vector \(w\), held fixed while differentiating the soft external momenta. Choose real even dyadic photon cutoffs \(\chi_r(k;w)\), invariant under spatial rotations fixing \(w\), with scale \(r\). The same cutoff is used in a hard self subgraph, its current-inserted subgraph, and its counterterm subtraction. The current Ward identity is applied to
+Introduce an auxiliary timelike vector \(w\), held fixed while differentiating the soft external momenta. For hard-jet classification choose real nonnegative dyadic photon bands \(\chi_r(\sqrt{(w\cdot k)^2-k^2})\), supported at spatial momentum of order \(r\) in the \(w\)-rest frame. Their photon covariance is realized by a spatially filtered free field, so chronological ordering and cut identities are preserved. The same band is used in a hard self subgraph, its current-inserted subgraph, and its counterterm subtraction. The current Ward identity is applied to
 
 \[
 \Sigma(q;w),\qquad \Gamma^\mu(q+\ell,q;w)
@@ -25,6 +25,8 @@ Introduce an auxiliary timelike vector \(w\), held fixed while differentiating t
 as an identity in \(q,\ell\), **holding \(w\) fixed**. Only after taking the Taylor jet set \(q=mw\). The pointwise electron-line Ward identity then introduces no derivative of the photon partition. Differentiating the composed function \(\Sigma(p;p/m)\) instead would introduce extra partition terms and is not the operation used here.
 
 A hard photon annulus has no simultaneous photon/electron pinch for sufficiently smaller external momenta and injections. At zero external residual momentum a nonzero null photon cannot be orthogonal to the timelike \(p\). Repeated massive factors have the same boundary prescription. The proper-self no-pinch result in [self-ray-recursion.md](self-ray-recursion.md), and its [mixed-ray extension](mixed-ray-pinch.md), give uniform parameter derivatives of these boundary-value products. Consequently the hard one-loop blocks are smooth in **all** softer momentum and insertion variables, not merely in an ordinary translation-invariant off-shell energy.
+
+The spatial band leaves the photon energy unbounded. [The hard-jet construction](self-jet-induction.md) supplies the required energy-tail estimate: on \(r\ll\omega=|k^0|\ll m\), the self defect costs \(r^3/\omega\), the current defect \(r^3/\omega^2\), and each residual derivative costs at most another \(\omega^{-1}\). Their dyadic sums retain the powers in (1)–(2). The negative-energy pole region and large-energy tail contribute \(O(r^3)\). Energy subpartitions can be used for these estimates, but are recombined before classifying a jet by its reality or time-reversal symmetry. A generic even four-momentum cutoff alone would not justify those identities.
 
 Ultraviolet subtractions belong to the fixed scheme and are made before this soft comparison. The hard complement has a threshold gap after the soft photon neighborhoods are removed. Its Taylor jets are finite local mass/kinetic/vertex insertions; its remaining derivatives are controlled by the usual subtracted hard-kernel argument. Neither a cutoff propagator nor a cutoff loop is declared causal by itself. The full Gaussian reference is kept intact before its regular complement is separated.
 
@@ -85,7 +87,7 @@ The same bounds hold after finitely many normalized-variable derivatives. In par
 
 ## The local jet and its Ward partner
 
-The hard self block has two switching-weighted charged endpoints. Its degree-one Taylor polynomial produces a local kinetic term with the symmetric endpoint derivative. The derivative-switching term is therefore retained. For general local jets the permutation and charge-conjugation argument in [joint-normalization.md](joint-normalization.md) excludes an independent total-injection current term. At the projected base point \(q=mw\), the little group fixing the auxiliary \(w\), together with parity, makes the surviving derivative vector proportional to \(w\). There is no transverse vector in this partition to couple to \(\partial g\).
+The hard self block has two switching-weighted charged endpoints. Its degree-one Taylor polynomial produces a local kinetic term with the symmetric endpoint derivative. The derivative-switching term is therefore retained. At the projected base point \(q=mw\), the little group fixing the auxiliary \(w\), together with parity, makes the surviving derivative vector proportional to \(w\). Hermiticity fixes the imaginary half-derivative accompanying the kinetic term. Time reversal of the complete bulk graph and band orbit excludes an additional real derivative-switching potential, as derived in [self-jet-induction.md](self-jet-induction.md). The jet is extracted before selecting a half-ray. Charge conjugation alone would not exclude an auxiliary-vector scalar term \((w\cdot\partial g^2)\bar\psi\psi\); the classification without that auxiliary vector in [joint-normalization.md](joint-normalization.md) has a different scope.
 
 The hard current jet has degree zero. With the same photon cutoff, the Ward identity fixes its coefficient to the kinetic coefficient. The coefficients have the required adjoint reality: the hard photon region has a positive threshold gap at the expansion point, and the fixed unitary scheme supplies the reflection identity. The same statements hold for the reference block and hence for their difference.
 
@@ -99,7 +101,7 @@ D_Z=Z^{1/2}D Z^{1/2}
 \tag{5}
 \]
 
-with a real finite matching constant \(z\). This equation records the jet's form, not a freedom to retune \(z\) after fixing the strong mass-value scheme. A possible real total-ray-derivative potential would also give only an endpoint phase; the microscopic C condition removes that extra current term here. A transverse derivative-switching potential is not allowed by the projected jet construction and must not be dismissed merely by a ray Ward identity.
+with a real finite matching constant \(z\). This equation records the jet's form, not a freedom to retune \(z\) after fixing the strong mass-value scheme. A possible real total-ray-derivative potential would also give only an endpoint phase; the complete bulk time-reversal identity removes it here. A transverse derivative-switching potential is not allowed by the projected jet construction and must not be dismissed merely by a ray Ward identity.
 
 The exact retarded Green kernel satisfies
 

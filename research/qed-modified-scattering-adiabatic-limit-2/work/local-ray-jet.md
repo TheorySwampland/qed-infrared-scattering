@@ -28,6 +28,8 @@ The [relative normalization construction](joint-normalization.md) classifies the
 
 The derivative term is precisely the Hermitian symmetric kinetic density. The local Ward identity ties the current coefficient to \(Z\). Charge conjugation excludes an additional independent switching-gradient current term in the underlying relativistic local polynomial. Formula (2) describes the resulting leading local ray jet; it does not classify higher-derivative or multi-ray operators.
 
+A hard matching partition with an auxiliary velocity requires a further argument before it is assigned this form. Its projected scalar gradient term is not excluded by charge conjugation alone. [The microscopic jet induction](self-jet-induction.md) uses time-local spatial photon bands, the complete bulk adjoint identity, and time reversal to obtain (2) in that setting. A generic even frequency cutoff does not by itself preserve the needed hard-jet reality.
+
 For the opposite orientation, replace \(i\partial_t\) by the chosen oriented derivative throughout, including the derivative term. No claim about incoming prescriptions is obtained by changing only one of those signs.
 
 ## Exact conjugation
