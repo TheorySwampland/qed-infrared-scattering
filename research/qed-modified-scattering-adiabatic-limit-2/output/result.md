@@ -37,7 +37,26 @@ The [Schwartz-tail extension](../work/one-soft-tail.md) removes compact switchin
 
 The result closes the pole-exclusion gap for that local model. The [fourth-order matching reduction](../work/virtual-matching.md) shows how massive wave-packet testing preserves independent soft injections and makes a change in the hard conservation delta cost only \(O(\epsilon(1+|\log\epsilon|))\). An exact Gaussian reference calculation leaves a finite advanced outgoing–incoming cross phase.
 
-The complete QED graph sum has not yet been matched to the required subtraction. A same-ray model has an explicit \(1/t\) pinch, with \(t=\epsilon/r\), so the distinct-ray estimate cannot be extended by taking equal velocities. This identifies the external self-energy cancellation as a separate task; it is not a counterexample to the conjecture. Overlapping virtual soft loops remain untreated.
+A same-ray model has an explicit \(1/t\) pinch, with \(t=\epsilon/r\), so the distinct-ray estimate cannot be extended by taking equal velocities. The separate self-energy analysis described below supplies the needed local cancellation at fourth order. The pinch is not a counterexample to the conjecture.
+
+## Fourth order on generic electron packets
+
+The [fourth-order assembly](../work/fourth-order-assembly.md) gives an actual switching-independent limit between compact two-electron packets with all four velocities separated and both forward exchange channels excluded. It allows every profile and sector input, uses a scheme satisfying the stated low-order vacuum/photon conditions and the revised electron mass normalization, and currently restricts switching functions to compact Fourier support. It does not cover all particle contents or the full \(\mathcal D_2\) domain.
+
+The derivation combines four pieces:
+
+* [Hard one-loop kernels](../work/fourth-order-hard.md) are smooth in switching momenta after their soft tips are removed and local ultraviolet extensions are made, including inside the physical two-electron cut away from threshold.
+* [Distinct-ray terms](../work/fourth-order-pair.md) match the microscopic Feynman, mixed Wightman, and pure Weyl/Coulomb contributions with their actual weights and prescriptions. Their reference leaves a finite advanced cross phase.
+* [Same-ray self terms](../work/self-energy.md) use a direct Wick calculation in the revised Dirac convention. Mass normalization permits hard-factor freezing, and a causal spectral comparison cancels both logarithmic and finite switching dependence against the mixed/Weyl terms. Merely importing the reference's printed self-energy matrix would give the wrong nonlocal coefficient.
+* [Uniform radiative cancellation](../work/radiative-uniform.md) bounds the dressed third-order coefficient at photon energies comparable to the switching scale. This controls the fourth-order sector conjugation for every allowed compact signed measure.
+
+The [midpoint phase calculation](../work/self-phase-midpoint.md) records a useful failed shortcut: a naive unshifted subtraction of a smeared ray's self phase can create finite switching-shape dependence. The self-ray proof instead compares mass-normalized causal symbols; it does not alter the prescribed modifier.
+
+## Route beyond one soft photon
+
+The [two-soft forest calculation](../work/two-soft-forest.md) derives an exact inclusion–exclusion remainder for a scalar two-ray kernel with four independent switching injections. In ordered scales \(|k_1|\sim tr\), \(|k_2|\sim r\), its double-shell contribution is \(O(tr)\), including cumulative propagator poles and the switching boundary. This controls singly-soft and jointly-soft regions for that kernel. Actual QED numerator and modifier matching, same-ray groups, and unrestricted switching tails at this level remain open.
+
+A different [causal deformation route](../work/causal-remainder.md) gives an exact marked-vertex recursion, including quadratic density terms. Its stationary-phase calculation identifies the marginal late clusters: on compact \(\mathcal D_2\) packets, regular bounded clusters with multiple active massive particles on either side decay rapidly, but a one-electron bilocal cluster can retain a \(t^{-3}\) term. Thus the free one-current asymptote alone cannot supply an all-order Cook estimate.
 
 ## BRST reduction
 
@@ -49,6 +68,6 @@ The unresolved estimate concerns the complete dressed microscopic-current bracke
 
 ## Remaining advance
 
-The strongest constructive route is to match a complete fourth-order virtual correction on a nonzero hard scattering process to the explicit modifier subtraction, preserving switching injections throughout. The local estimate above can handle separated-ray kernels after a smooth wave-packet pushforward. External self-energy normalization, forward hard singularities, unrestricted external momentum tails, and then nested soft regions require additional work.
+The next constructive targets are to extend the restricted fourth-order result through its remaining support and switching restrictions, and to match the two-soft forest subtraction to the actual higher-order QED/Dollard expansion. Forward hard singularities, unrestricted external momentum tails, same-ray multi-soft groups, and overlapping regions require additional work. The causal recursion offers a complementary route to a uniform all-order estimate.
 
 An all-order conclusion still requires one consistent scheme, the complete soft-region estimates at every order, passage through profile boundary layers, and the dressed-current BRST estimate. The known first- and second-order theorem and the partial results here do not establish that conclusion. The [work record](../work/README.md) identifies the available derivations and the next calculations.

@@ -4,6 +4,8 @@ For a compact nonforward four-electron wave-packet configuration, each fourth-or
 
 These are reductions of the fourth-order problem, not a proof of the complete fourth-order limit. The remaining microscopic matching includes external self-energy terms, the full operator-product expansion, and the regions outside the chosen compact soft corner. The derivations are research results awaiting independent review.
 
+Subsequent work closes those matching steps on a restricted generic four-electron support class in [the fourth-order assembly](fourth-order-assembly.md). The derivation below is retained as the initial reduction and as the explicit diagnosis of the same-ray pinch.
+
 ## Channel and support
 
 Consider one Born pairing for Møller scattering, with incoming momenta \(p_1,p_2\) and outgoing momenta \(p_3,p_4\). Assign the charged lines as \(1\to3\) and \(2\to4\); the exchange Born term is treated with the other assignment. Restrict the product of incoming and outgoing packets to a compact set with all four velocities distinct and both relevant hard photon transfers bounded away from zero. A sufficiently small soft-momentum cutoff then leaves the hard photon propagator smooth. Threshold and other hard singularities are excluded from this local calculation.
