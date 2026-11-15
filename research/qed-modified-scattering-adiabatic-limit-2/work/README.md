@@ -49,6 +49,7 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [Mixed-ray pinch](mixed-ray-pinch.md) | Combined self/inter-ray denominator theorem, including scales that decrease when a self edge closes | Empty-prefix serial factors amputated; power counting and mass-forest cancellation remain separate |
 | [All-order ray forest](all-order-ray-forest.md) | Complete non-self attachment-group cancellation with a gain in every nested scale | Fixed regular hard core, compact selected momenta/injections; not the full QED expansion |
 | [Mixed attachment forest](mixed-ray-forest.md) | Complete paired self/interparticle group with coupled persistent suffixes, local jets, and Gaussian addbacks | Common regular hard core and compact selected massive data; real/ghost half-edges, sectors, and singular hard cores separate |
+| [Mixed real-photon forest](mixed-ray-real.md) | Arbitrary absorption/emission signs with full self/current matching and radial form bounds | Regular hard core and compact massive anchors; sectors and hard active photons separate |
 | [Hard-threshold transport](hard-threshold-transport.md) | Ray-forest gain with a finite-order hard distribution transported by external recoil coordinates | Clean tangential threshold class; general off-shell and dependent intersections remain open |
 | [Massive-theorem transfer](massive-transfer.md) | Primary massive-proof obstruction, form-valued wave-packet criterion, and microlocal recoil product theorem | Sufficient gates, not established for every hard QED threshold or self composition |
 | [Massive domain tail](domain-tail.md) | Polynomial no-pinch constants and a flatness estimate absorbing inverse separation powers | Extends controlled denominator families; hard/complementary-region bounds remain required |
@@ -79,12 +80,13 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [BRST charged block](brst-self-chain.md) | Vanishing remainder for externalmost self chains, switching-scale current blocks, and subthreshold ghost interleavings | Disjoint numerical blocks, compact switching tests, regular hard core; above-shell and mixed-scale marked-block cases remain open |
 | [Off-shell proper-ray bound](off-shell-ray-bound.md) | Both-sign residual-gap denominator theorem and restricted above-shell BRST-chain bound | Mass-forest consequence conditional on completed chord blocks; one-loop case direct |
 | [Marked-current chord](marked-current-chord.md) | Logarithmic proper-current bound and vanishing BRST remainder with the mark inside arbitrary chords, both null signs | Complete one-line chord class with regular hard attachment and independent injections; interparticle joins and charged loops separate |
+| [Mixed-forest BRST bound](brst-mixed-ray.md) | Vanishing derivative-switching remainder through self/interparticle forests, marked terminals, and sector-source edges | Regular common hard core, compact massive data, fixed local reconstruction; charged loops and singular hard embeddings separate |
 
 ## Current calculation
 
 The [complete fourth-order result](fourth-order-two-electron.md) now covers the entire pure two-electron part of D2, including both forward pairings and noncompact massive packets. The [combined attachment forest](mixed-ray-forest.md) also includes self and interparticle photons at every fixed order on a common regular hard core. The next calculations are:
 
-* Extend the combined forest to real half-edges, sector insertions, and marked BRST currents, retaining the full-energy and projected-port estimates.
+* Complete finite sector-reference reconstruction for the combined forest, beyond its now established real-photon and BRST power estimates.
 * Control closed charged-loop soft components and the massless collinear restrictions they can generate.
 * Extend the radial profile form bound through noncompact massive data and arbitrary switching tails, with quantitative hard-factor hypotheses stated explicitly.
 * Discharge the regular-hard-core and recoil-coordinate hypotheses for general renormalized QED hard subgraphs, and assemble other particle channels and higher orders.
