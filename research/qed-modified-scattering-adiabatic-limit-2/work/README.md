@@ -27,7 +27,10 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [Joint normalization](joint-normalization.md) | Relative induction combining the mass bound, pure-photon central condition, field equation, Ward identity, and unitarity | New synthesis awaiting review; does not imply any dressed scattering limit |
 | [Self-ray comparator](self-ray-comparator.md) | Exact Gaussian self/Weyl identity at every fixed order and proper threshold-log recursion | Comparator, not identification of the independently switched microscopic kernel |
 | [Two-loop threshold](two-loop-threshold.md) | Extraction of the projected QED two-loop logarithms and agreement with the comparator | Translation-invariant symbol only; [symbolic check](check-two-loop-threshold.py) passed |
+| [On-shell expansion](on-shell-expansion.md) | Primary-source map and injection-preserving heavy-line projection | No cited result supplies the required joint real-switching remainder theorem |
+| [Local ray jet](local-ray-jet.md) | Exact all-order formal endpoint conjugation of matched local kinetic/current jets | Mass mismatch retained explicitly; microscopic expansion and remainder bounds remain required |
 | [Proper self-ray recursion](self-ray-recursion.md) | No pinch after serial amputation and explicit nested mass-subtraction gain | Local proper kernel; finite multi-loop matching remains open |
+| [Two-loop self-ray matching](self-ray-matching.md) | Complete local two-color self group, defect-jet forest, endpoint addback, and Schwartz switching tails | Regular hard core and compact massive support; not the complete sixth-order coefficient or all-order induction |
 | [Two-soft forest](two-soft-forest.md) | Exact scalar two-ray forest identity and pole-inclusive two-scale bound | Compact switching injections and smooth common hard factor; actual QED matching remains open |
 | [Two-soft Dirac group](two-soft-dirac.md) | Exact gamma-chain recoil and complete colored two-outgoing-ray matching | Local selected order-six group, compact switching and regular Born core |
 | [Many-ray pinch](many-ray-pinch.md) | Arbitrary-finite-graph denominator bound through nested and inner scales | Distinct physical rays, actual branch structure, independent compact injections |
@@ -38,17 +41,19 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [Forward angular operator](forward-angular.md) | Exact harmonic spectrum and all finite powers of the diagonal-subtracted angular kernel | Does not identify the complete fourth-order coefficient with its square |
 | [Forward exchange](forward-exchange.md) | Actual cut constraints, attachment sum, and comparable-scale recoil | Complete forward fourth-order result remains open |
 | [Forward nested scale](forward-nested.md) | Transported soft projection and smaller-scale gain for the constrained double-exchange forest | Compact switching tests; other forward graph groups and radiative cut terms remain open |
+| [Forward radiative cut](forward-radiative.md) | Pole-inclusive shrinking-photon norm bound, vanishing complete one-plus-three cut, and fourth-order Hermitian-part limit | Compact massive packets and compact Fourier switching; dispersive part and unrestricted radiative ratios remain open |
 | [Causal remainder](causal-remainder.md) | Exact switching-variation recursion and late-cluster classification | All-order integrable-defect estimate not established |
 | [BRST](brst.md) | Exact commutator, intertwiner invariance, and free ghost timelike decay | Complete dressed microscopic-current estimate still missing |
 | [BRST contact](brst-contact.md) | Hard marked-current residue gap and sharp radial contact exclusion criterion | Conditional distribution theorem, not a QED counterexample |
 | [BRST ray power](brst-ray-power.md) | Polylogarithmic marked-current bound and vanishing derivative term at every fixed order | Regular-core distinct-ray graph class; self-ray and hard singularities excluded |
+| [BRST charged block](brst-self-chain.md) | Vanishing remainder for externalmost self chains, switching-scale current blocks, and subthreshold ghost interleavings | Disjoint numerical blocks, compact switching tests, regular hard core; above-shell and mixed-scale marked-block cases remain open |
 
 ## Current calculation
 
 The original fourth-order matching target is now assembled on the restricted support class in [the fourth-order result](fourth-order-assembly.md). The next calculations are:
 
-* Extend the fourth-order result beyond the generic compact external support, especially forward self/vertex groups and the soft-forward radiative cut. Profile and switching tails are now controlled on the generic channel.
-* Complete mass-normalized same-ray multi-soft matching and embed the all-order regular ray forest into the full renormalized hard/soft decomposition.
+* Extend the fourth-order result beyond the generic compact external support, especially its forward dispersive part and the Schwartz extension of the forward radiative cut. Profile and switching tails are controlled on the generic channel; the forward Hermitian part is controlled for compact Fourier switching.
+* Extend the two-loop self-ray matching to an arbitrary-loop mass/defect forest and embed the ray forest into the full renormalized hard/soft decomposition.
 * Extend profile covariance and the BRST-current estimates beyond the controlled channel and regular-core graph classes.
 * Use the exact causal variation recursion to seek an all-order integrable bound, especially for mass-normalized one-electron late clusters and growing relative offsets.
 
