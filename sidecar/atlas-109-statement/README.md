@@ -54,6 +54,8 @@ Lacia 的结论是：研究会话正确读取了其权威输入；在联合空�
 
 以下只选择一个候选方向，不把它作为本批新的研究任务，也不替换两个单元的权威输入。为区别旧域，使用新记号 \(\mathcal D_1^{\mathrm u}\)、\(\mathcal D_2^{\mathrm u}\)。
 
+建议性补丁：[suggested-statement.patch](suggested-statement.patch) 是未发布的本地 Atlas 提交 `9e3b44f`（分支 `fix/109-uniform-domain`），基于 `8de03b0`，可用 `git am` 应用到 Atlas。它按下面的建议重写 #109 的题面、加一份带日期的复核记录并同步索引，状态为 A / Status uncertain；只作建议，没有提交上游。
+
 ### 保留的构造
 
 自由 Krein–Fock 空间、场与 BRST 算子、允许的 Epstein–Glaser 方案、cutoff 散射级数 \(S^T_{\rm mod}\) 以及修正后的 \(V_{\rm out/in}\)，采用 [8de03b0 的完整定义快照](../../research/qed-modified-scattering-adiabatic-limit-2/work/domain-review/atlas-8de03b0.md)。这里保留第一次修订后的相位符号，不再改变散射算子的公式。
