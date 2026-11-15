@@ -21,6 +21,8 @@ On the compact spectral subclass specified in that note, the difference between 
 
 as forms, where \(F=[e]V_{\rm out}(\eta',\eta)\). This uses a scheme satisfying the known second-order normalization conditions, compact Fourier support for both profiles and switching, compact momentum support for the test vectors, and separation from massive coincidence. The source's infrared-weighted first-order estimate controls the moving-vector term. Extending the argument to arbitrary Schwartz tails remains open.
 
+A [second-order weighted bilinear estimate](../work/profile-fourth-order.md) also controls the fourth-order term \(L_\epsilon^{[1]}A_\epsilon^{[2]}R_\epsilon^{[1]}\), with both relative-dressing vectors depending on the cutoff, on the same compact spectral pieces. It uses photon weights \(r^\delta\), \(1/2<\delta<1\), without photon derivatives. Full fourth-order covariance still requires the one-sided terms involving the third-order scattering coefficient.
+
 ## Third order radiative channel
 
 For two electrons scattering into two electrons and one photon, the actual third-order cutoff form has a switching-independent limit on compact massive wave packets separated from both same-side coincidence and every forward incoming–outgoing transfer. The photon has sufficiently small compact energy support and may be nonzero at zero energy. This result holds for every allowed scheme, sector input, and profile. It is a restricted channel result, not existence of the full third-order coefficient on \(\mathcal D_2\).
@@ -31,7 +33,11 @@ The [radiative derivation](../work/radiative-tree.md) keeps the switching-depend
 
 A new [one-soft-loop estimate](../work/one-soft-boundary.md) includes the photon light cone and both massive propagator poles. For two separated timelike momenta and independent compact switching injections, subtracting the eikonal product from the exact pair of massive propagators gives \(O(r)\) per dyadic soft shell. The inner region \(|k|=O(\epsilon)\) contributes \(O(\epsilon)\). These are distributional estimates, obtained from uniform transversality and smooth dependence of boundary-value distributions; they are not pointwise bounds on pole denominators.
 
-The result closes the pole-exclusion gap for that local model. It does not yet identify the complete fourth-order QED graph sum with the required subtraction, and does not address coincident-ray self-energy contributions or overlapping virtual soft loops.
+The [Schwartz-tail extension](../work/one-soft-tail.md) removes compact switching support when the smooth hard factor has polynomially bounded switching-momentum derivatives. Dyadic switching annuli have only polynomial distribution-seminorm losses, which Schwartz decay absorbs.
+
+The result closes the pole-exclusion gap for that local model. The [fourth-order matching reduction](../work/virtual-matching.md) shows how massive wave-packet testing preserves independent soft injections and makes a change in the hard conservation delta cost only \(O(\epsilon(1+|\log\epsilon|))\). An exact Gaussian reference calculation leaves a finite advanced outgoing–incoming cross phase.
+
+The complete QED graph sum has not yet been matched to the required subtraction. A same-ray model has an explicit \(1/t\) pinch, with \(t=\epsilon/r\), so the distinct-ray estimate cannot be extended by taking equal velocities. This identifies the external self-energy cancellation as a separate task; it is not a counterexample to the conjecture. Overlapping virtual soft loops remain untreated.
 
 ## BRST reduction
 
@@ -43,6 +49,6 @@ The unresolved estimate concerns the complete dressed microscopic-current bracke
 
 ## Remaining advance
 
-The strongest constructive route is to match a complete fourth-order virtual correction on a nonzero hard scattering process to the explicit modifier subtraction, preserving switching injections throughout. The local estimate above can handle separated-ray kernels after a smooth wave-packet pushforward. External self-energy normalization, forward hard singularities, arbitrary Schwartz tails, and then nested soft regions require additional work.
+The strongest constructive route is to match a complete fourth-order virtual correction on a nonzero hard scattering process to the explicit modifier subtraction, preserving switching injections throughout. The local estimate above can handle separated-ray kernels after a smooth wave-packet pushforward. External self-energy normalization, forward hard singularities, unrestricted external momentum tails, and then nested soft regions require additional work.
 
 An all-order conclusion still requires one consistent scheme, the complete soft-region estimates at every order, passage through profile boundary layers, and the dressed-current BRST estimate. The known first- and second-order theorem and the partial results here do not establish that conclusion. The [work record](../work/README.md) identifies the available derivations and the next calculations.

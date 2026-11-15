@@ -4,6 +4,8 @@ A local distributional estimate controls the difference between two exact massiv
 
 The derivation below is a research result awaiting independent review. It is a local lemma for a specified kernel, not a proof of the all-order proposition.
 
+The later [Schwartz-tail argument](one-soft-tail.md) extends the compact-switching test assumption below, subject to polynomial growth bounds on the hard factor. The compact version is retained here because its local coordinate proof isolates the pole geometry.
+
 ## Kernel and claim
 
 Use Euclidean norms to describe compact supports and scales, while every scalar product in a propagator is Minkowskian. Let \((p_1,p_2)\) range over a compact subset of \(H_m^2\) disjoint from \(p_1=p_2\). Fix signs \(\sigma_i\in\{+1,-1\}\) and fixed boundary-value prescriptions on the massive denominators. For readability all prescriptions below are written \(+i0\); the argument also allows either sign independently.
