@@ -1,0 +1,637 @@
+
+\providecommand{\href}[2]{#2}\begingroup\raggedright\begin{thebibliography}{100}
+
+\bibitem{LSZ}
+H.~{Lehmann}, K.~{Symanzik} and W.~{Zimmermann}, \emph{{Zur Formulierung
+  quantisierter Feldtheorien}},
+  \href{https://doi.org/10.1007/BF02731765}{\emph{Nuovo Cim.} {\bfseries 1}
+  (1955) 205}.
+
+\bibitem{PhysRev.112.669}
+R.~Haag, \emph{Quantum field theories with composite particles and asymptotic
+  conditions}, \href{https://doi.org/10.1103/PhysRev.112.669}{\emph{Phys. Rev.}
+  {\bfseries 112} (1958) 669}.
+
+\bibitem{Ruelle1962}
+D.~Ruelle, \emph{On the asymptotic condition in quantum field theory},
+  {\emph{Helv. Phys. Acta} {\bfseries 35} (1962) }.
+
+\bibitem{mott_1931}
+N.~F. Mott, \emph{On the influence of radiative forces on the scattering of
+  electrons}, \href{https://doi.org/10.1017/S0305004100010379}{\emph{Math.
+  Proc. Cambridge} {\bfseries 27} (1931) 255–267}.
+
+\bibitem{Sommerfeld_1931}
+A.~Sommerfeld, \emph{Über die beugung und bremsung der elektronen},
+  \href{https://doi.org/https://doi.org/10.1002/andp.19314030302}{\emph{Annalen
+  der Physik} {\bfseries 403} (1931) 257}.
+
+\bibitem{fierz}
+M.~Fierz, \emph{{Über die künstliche Umwandlung des Protons in ein Neutron}},
+  Ph.D. thesis, Basel, 1936.
+
+\bibitem{Bloch_1937}
+F.~Bloch and A.~Nordsieck, \emph{Note on the radiation field of the electron},
+  \href{https://doi.org/10.1103/PhysRev.52.54}{\emph{Phys. Rev.} {\bfseries 52}
+  (1937) 54}.
+
+\bibitem{Satishchandran_2019}
+G.~Satishchandran and R.~M. Wald, \emph{{Asymptotic behavior of massless fields
+  and the memory effect}},
+  \href{https://doi.org/10.1103/PhysRevD.99.084007}{\emph{Phys. Rev. D}
+  {\bfseries 99} (2019) 084007}
+  [\href{https://arxiv.org/abs/arXiv:1901.05942}{{\ttfamily
+  arXiv:1901.05942}}].
+
+\bibitem{PhysRev.140.B516}
+S.~Weinberg, \emph{Infrared photons and gravitons},
+  \href{https://doi.org/10.1103/PhysRev.140.B516}{\emph{Phys. Rev.} {\bfseries
+  140} (1965) B516}.
+
+\bibitem{Yennie:1961ad}
+D.~R. Yennie, S.~C. Frautschi and H.~Suura, \emph{{The infrared divergence
+  phenomena and high-energy processes}},
+  \href{https://doi.org/10.1016/0003-4916(61)90151-8}{\emph{Annals Phys.}
+  {\bfseries 13} (1961) 379}.
+
+\bibitem{Hawking:2016msc}
+S.~W. Hawking, M.~J. Perry and A.~Strominger, \emph{{Soft Hair on Black
+  Holes}}, \href{https://doi.org/10.1103/PhysRevLett.116.231301}{\emph{Phys.
+  Rev. Lett.} {\bfseries 116} (2016) 231301}
+  [\href{https://arxiv.org/abs/arXiv:1601.00921}{{\ttfamily
+  arXiv:1601.00921}}].
+
+\bibitem{Strominger:2017zoo}
+A.~Strominger, \emph{{Lectures on the Infrared Structure of Gravity and Gauge
+  Theory}},  \href{https://arxiv.org/abs/arXiv:1703.05448}{{\ttfamily
+  arXiv:1703.05448}}.
+
+\bibitem{Ashtekar:2018lor}
+A.~Ashtekar, M.~Campiglia and A.~Laddha, \emph{{Null infinity, the BMS group
+  and infrared issues}},
+  \href{https://doi.org/10.1007/s10714-018-2464-3}{\emph{Gen. Rel. Grav.}
+  {\bfseries 50} (2018) 140}
+  [\href{https://arxiv.org/abs/arXiv:1808.07093}{{\ttfamily
+  arXiv:1808.07093}}].
+
+\bibitem{Carney_2017}
+D.~Carney, L.~Chaurette, D.~Neuenfeld and G.~W. Semenoff, \emph{{Dressed
+  infrared quantum information}},
+  \href{https://doi.org/10.1103/PhysRevD.97.025007}{\emph{Phys. Rev. D}
+  {\bfseries 97} (2018) 025007}
+  [\href{https://arxiv.org/abs/arXiv:1710.02531}{{\ttfamily
+  arXiv:1710.02531}}].
+
+\bibitem{Semenoff_2019}
+G.~W. Semenoff, \emph{{Entanglement and the Infrared}},
+  \href{https://doi.org/10.1007/978-981-15-7775-8_10}{\emph{Springer Proc.
+  Math. Stat.} {\bfseries 335} (2019) 151}
+  [\href{https://arxiv.org/abs/arXiv:1912.03187}{{\ttfamily
+  arXiv:1912.03187}}].
+
+\bibitem{Hannesdottir_2019}
+H.~Hannesdottir and M.~D. Schwartz, \emph{{$S$-Matrix for massless particles}},
+  \href{https://doi.org/10.1103/PhysRevD.101.105001}{\emph{Phys. Rev. D}
+  {\bfseries 101} (2020) 105001}
+  [\href{https://arxiv.org/abs/arXiv:1911.06821}{{\ttfamily
+  arXiv:1911.06821}}].
+
+\bibitem{Hannesdottir:2019rqq}
+H.~Hannesdottir and M.~D. Schwartz, \emph{{A Finite $S$-Matrix}},
+  \href{https://arxiv.org/abs/arXiv:1906.03271}{{\ttfamily arXiv:1906.03271}}.
+
+\bibitem{Kapec:2017tkm}
+D.~Kapec, M.~Perry, A.-M. Raclariu and A.~Strominger, \emph{{Infrared
+  Divergences in QED, Revisited}},
+  \href{https://doi.org/10.1103/PhysRevD.96.085002}{\emph{Phys. Rev. D}
+  {\bfseries 96} (2017) 085002}
+  [\href{https://arxiv.org/abs/arXiv:1705.04311}{{\ttfamily
+  arXiv:1705.04311}}].
+
+\bibitem{Choi:2017ylo}
+S.~Choi and R.~Akhoury, \emph{{BMS Supertranslation Symmetry Implies
+  Faddeev-Kulish Amplitudes}},
+  \href{https://doi.org/10.1007/JHEP02(2018)171}{\emph{JHEP} {\bfseries 02}
+  (2018) 171} [\href{https://arxiv.org/abs/arXiv:1712.04551}{{\ttfamily
+  arXiv:1712.04551}}].
+
+\bibitem{Kibble1}
+T.~W.~B. Kibble, \emph{{Coherent Soft‐Photon States and Infrared Divergences.
+  I. Classical Currents}}, \href{https://doi.org/10.1063/1.1664582}{\emph{J.
+  Math. Phys.} {\bfseries 9} (1968) 315}.
+
+\bibitem{Kibble2}
+T.~W.~B. Kibble, \emph{{Coherent Soft-Photon States and Infrared Divergences.
+  II. Mass-Shell Singularities of Green's Functions}},
+  \href{https://doi.org/10.1103/PhysRev.173.1527}{\emph{Phys. Rev.} {\bfseries
+  173} (1968) 1527}.
+
+\bibitem{Kibble3}
+T.~W.~B. Kibble, \emph{{Coherent Soft-Photon States and Infrared Divergences.
+  III. Asymptotic States and Reduction Formulas}},
+  \href{https://doi.org/10.1103/PhysRev.174.1882}{\emph{Phys. Rev.} {\bfseries
+  174} (1968) 1882}.
+
+\bibitem{Kibble4}
+T.~W.~B. Kibble, \emph{{Coherent Soft-Photon States and Infrared Divergences.
+  IV. The Scattering Operator}},
+  \href{https://doi.org/10.1103/PhysRev.175.1624}{\emph{Phys. Rev.} {\bfseries
+  175} (1968) 1624}.
+
+\bibitem{Kulish:1970ut}
+P.~P. Kulish and L.~D. Faddeev, \emph{{Asymptotic conditions and infrared
+  divergences in quantum electrodynamics}},
+  \href{https://doi.org/10.1007/BF01066485}{\emph{Theor. Math. Phys.}
+  {\bfseries 4} (1970) 745}.
+
+\bibitem{Dollard}
+J.~D. Dollard, \emph{{Asymptotic Convergence and the Coulomb Interaction}},
+  \href{https://doi.org/10.1063/1.1704171}{\emph{J. Math. Phys.} {\bfseries 5}
+  (1964) 729}.
+
+\bibitem{Chung_1965}
+V.~Chung, \emph{Infrared divergence in quantum electrodynamics},
+  \href{https://doi.org/10.1103/PhysRev.140.B1110}{\emph{Phys. Rev.} {\bfseries
+  140} (1965) B1110}.
+
+\bibitem{Greco:1967zza}
+M.~Greco and G.~Rossi, \emph{{A Note on the Infrared Divergence}},
+  \href{https://doi.org/10.1007/BF02820731}{\emph{Nuovo Cim.} {\bfseries 50}
+  (1967) 168}.
+
+\bibitem{Staruszkiewicz_1981}
+A.~Staruszkiewicz, \emph{Gauge invariant surface contribution to the number of
+  photons integral}, {\emph{Acta Phys. Polon. B} {\bfseries 12} (1981) 327}.
+
+\bibitem{Bieri_2013EM}
+L.~Bieri and D.~Garfinkle, \emph{{An electromagnetic analogue of gravitational
+  wave memory}},
+  \href{https://doi.org/10.1088/0264-9381/30/19/195009}{\emph{Class. Quant.
+  Grav.} {\bfseries 30} (2013) 195009}
+  [\href{https://arxiv.org/abs/arXiv:1307.5098}{{\ttfamily arXiv:1307.5098}}].
+
+\bibitem{Strominger:2013jfa}
+A.~Strominger, \emph{{On BMS Invariance of Gravitational Scattering}},
+  \href{https://doi.org/10.1007/JHEP07(2014)152}{\emph{JHEP} {\bfseries 07}
+  (2014) 152} [\href{https://arxiv.org/abs/arXiv:1312.2229}{{\ttfamily
+  arXiv:1312.2229}}].
+
+\bibitem{CE}
+M.~Campiglia and R.~Eyheralde, \emph{{Asymptotic $U(1)$ charges at spatial
+  infinity}}, \href{https://doi.org/10.1007/JHEP11(2017)168}{\emph{JHEP}
+  {\bfseries 11} (2017) 168}
+  [\href{https://arxiv.org/abs/arXiv:1703.07884}{{\ttfamily
+  arXiv:1703.07884}}].
+
+\bibitem{Henneaux:2018gfi}
+M.~Henneaux and C.~Troessaert, \emph{{Asymptotic symmetries of electromagnetism
+  at spatial infinity}},
+  \href{https://doi.org/10.1007/JHEP05(2018)137}{\emph{JHEP} {\bfseries 05}
+  (2018) 137} [\href{https://arxiv.org/abs/1803.10194}{{\ttfamily
+  1803.10194}}].
+
+\bibitem{KP-EM-match}
+K.~Prabhu, \emph{{Conservation of asymptotic charges from past to future null
+  infinity: Maxwell fields}},
+  \href{https://doi.org/10.1007/JHEP10(2018)113}{\emph{JHEP} {\bfseries 10}
+  (2018) 113} [\href{https://arxiv.org/abs/arXiv:1808.07863}{{\ttfamily
+  arXiv:1808.07863}}].
+
+\bibitem{Mohamed_2021}
+M.~M. Ali~Mohamed and J.~A. Valiente~Kroon, \emph{{Asymptotic charges for
+  spin-1 and spin-2 fields at the critical sets of null infinity}},
+  \href{https://arxiv.org/abs/arXiv:2112.03890}{{\ttfamily arXiv:2112.03890}}.
+
+\bibitem{Buchholz86}
+D.~Buchholz, \emph{Gauss' law and the infraparticle problem},
+  \href{https://doi.org/10.1016/0370-2693(86)91110-X}{\emph{Phys. Lett. B}
+  {\bfseries 174} (1986) 331–334}.
+
+\bibitem{Gervais_1980}
+J.-L. Gervais and D.~Zwanziger, \emph{Derivation from first principles of the
+  infrared structure of quantum electrodynamics},
+  \href{https://doi.org/https://doi.org/10.1016/0370-2693(80)90903-X}{\emph{Phys.
+  Lett. B} {\bfseries 94} (1980) 389}.
+
+\bibitem{Frohlich:1978bf}
+J.~Fr{\"o}hlich, G.~Morchio and F.~Strocchi, \emph{{Charged Sectors and
+  Scattering States in Quantum Electrodynamics}},
+  \href{https://doi.org/10.1016/0003-4916(79)90187-8}{\emph{Annals Phys.}
+  {\bfseries 119} (1979) 241}.
+
+\bibitem{Frohlich:1979uu}
+J.~Fr{\"o}hlich, G.~Morchio and F.~Strocchi, \emph{{Infrared Problem and
+  Spontaneous Breaking of the Lorentz Group in QED}},
+  \href{https://doi.org/10.1016/0370-2693(79)90076-5}{\emph{Phys. Lett. B}
+  {\bfseries 89} (1979) 61}.
+
+\bibitem{Schroer_1963}
+B.~Schroer, \emph{Infrateilchen in der quantenfeldtheorie},
+  \href{https://doi.org/10.1002/prop.19630110102}{\emph{Fortschr. Phys.}
+  {\bfseries 11} (1963) 1}.
+
+\bibitem{narain81}
+A.~Ashtekar and K.~Narain, \emph{{Infrared Problems and Penrose's Null
+  Infinity}}, {\emph{Syracuse University preprint} (1981) }.
+
+\bibitem{Gabai:2016kuf}
+B.~Gabai and A.~Sever, \emph{{Large gauge symmetries and asymptotic states in
+  QED}}, \href{https://doi.org/10.1007/JHEP12(2016)095}{\emph{JHEP} {\bfseries
+  12} (2016) 095} [\href{https://arxiv.org/abs/arXiv:1607.08599}{{\ttfamily
+  arXiv:1607.08599}}].
+
+\bibitem{Duch_2021}
+P.~Duch, \emph{Infrared problem in perturbative quantum field theory},
+  \href{https://doi.org/10.1142/s0129055x2150032x}{\emph{Rev. Math. Phys.}
+  {\bfseries 33} (2021) }
+  [\href{https://arxiv.org/abs/arXiv:1906.00940}{{\ttfamily
+  arXiv:1906.00940}}].
+
+\bibitem{Chen_2009_II}
+T.~Chen, J.~Fröhlich and A.~Pizzo, \emph{{Infraparticle scattering states in
+  nonrelativistic quantum electrodynamics. II. Mass shell properties}},
+  \href{https://doi.org/10.1063/1.3000088}{\emph{J. Math. Phys.} {\bfseries 50}
+  (2009) 012103} [\href{https://arxiv.org/abs/arXiv:0709.2812}{{\ttfamily
+  arXiv:0709.2812}}].
+
+\bibitem{Chen_2009_I}
+T.~Chen, J.~Fröhlich and A.~Pizzo, \emph{{Infraparticle Scattering States in
+  Non-Relativistic QED: I. The Bloch-Nordsieck Paradigm}},
+  \href{https://doi.org/10.1007/s00220-009-0950-x}{\emph{Commun. Math. Phys.}
+  {\bfseries 294} (2009) 761}
+  [\href{https://arxiv.org/abs/arXiv:0709.2493}{{\ttfamily arXiv:0709.2493}}].
+
+\bibitem{Frolich_1973}
+J.~Fr\"ohlich, \emph{On the infrared problem in a model of scalar electrons and
+  massless, scalar bosons}, {\emph{Annales de l'I.H.P. Physique th\'eorique}
+  {\bfseries 19} (1973) 1}.
+
+\bibitem{Frolich_1974}
+J.~Fr\"ohlich, \emph{Existence of dressed one electron states in a class of
+  persistent models},
+  \href{https://doi.org/10.1002/prop.19740220304}{\emph{Fortschr. Phys.}
+  {\bfseries 22} (1974) 159}.
+
+\bibitem{Pizzo_2003}
+A.~Pizzo, \emph{{One-particle (improper) States in Nelson’s Massless Model
+  }}, {\emph{Annales Henri Poincar{\'e}} {\bfseries 4} (2003) 439}
+  [\href{https://arxiv.org/abs/arXiv:0010043}{{\ttfamily arXiv:0010043}}].
+
+\bibitem{Dybalski_2017}
+W.~Dybalski, \emph{{From Faddeev-Kulish to LSZ. Towards a non-perturbative
+  description of colliding electrons}},
+  \href{https://doi.org/10.1016/j.nuclphysb.2017.10.018}{\emph{Nucl. Phys. B}
+  {\bfseries 925} (2017) 455}
+  [\href{https://arxiv.org/abs/1706.09057}{{\ttfamily 1706.09057}}].
+
+\bibitem{K_1962}
+T.~Kinoshita, \emph{{Mass singularities of Feynman amplitudes}},
+  \href{https://doi.org/10.1063/1.1724268}{\emph{J. Math. Phys.} {\bfseries 3}
+  (1962) 650}.
+
+\bibitem{LN_1964}
+T.~D. Lee and M.~Nauenberg, \emph{{Degenerate Systems and Mass Singularities}},
+  \href{https://doi.org/10.1103/PhysRev.133.B1549}{\emph{Phys. Rev.} {\bfseries
+  133} (1964) B1549}.
+
+\bibitem{Zeld_Poln}
+Y.~B. Zel'dovich and A.~G. Polnarev, \emph{{Radiation of gravitational waves by
+  a cluster of superdense stars}}, {\emph{Sov. Astron.} {\bfseries 18} (1974)
+  17}.
+
+\bibitem{Bieri_2013GR}
+L.~Bieri and D.~Garfinkle, \emph{{Perturbative and gauge invariant treatment of
+  gravitational wave memory}},
+  \href{https://doi.org/10.1103/PhysRevD.89.084039}{\emph{Phys. Rev. D}
+  {\bfseries 89} (2014) 084039}
+  [\href{https://arxiv.org/abs/arXiv:1312.6871}{{\ttfamily arXiv:1312.6871}}].
+
+\bibitem{Christ_nonlin_mem}
+D.~Christodoulou, \emph{Nonlinear nature of gravitation and gravitational-wave
+  experiments}, \href{https://doi.org/10.1103/PhysRevLett.67.1486}{\emph{Phys.
+  Rev. Lett.} {\bfseries 67} (1991) 1486}.
+
+\bibitem{PhysRevLett.46.573}
+A.~Ashtekar, \emph{Asymptotic quantization of the gravitational field},
+  \href{https://doi.org/10.1103/PhysRevLett.46.573}{\emph{Phys. Rev. Lett.}
+  {\bfseries 46} (1981) 573}.
+
+\bibitem{asymp-quant}
+A.~Ashtekar, \emph{{Asymptotic Quantization: Based On 1984 Naples Lectures}},
+  Monographs and Textbooks in Physical Science. {Bibliopolis}, Naples, Italy,
+  1987.
+
+\bibitem{Choi:2017bna}
+S.~Choi, U.~Kol and R.~Akhoury, \emph{{Asymptotic Dynamics in Perturbative
+  Quantum Gravity and BMS Supertranslations}},
+  \href{https://doi.org/10.1007/JHEP01(2018)142}{\emph{JHEP} {\bfseries 01}
+  (2018) 142} [\href{https://arxiv.org/abs/arXiv:1708.05717}{{\ttfamily
+  arXiv:1708.05717}}].
+
+\bibitem{Akhoury_2011}
+R.~Akhoury, R.~Saotome and G.~Sterman, \emph{{Collinear and Soft Divergences in
+  Perturbative Quantum Gravity}},
+  \href{https://doi.org/10.1103/PhysRevD.84.104040}{\emph{Phys. Rev. D}
+  {\bfseries 84} (2011) 104040}
+  [\href{https://arxiv.org/abs/arXiv:1109.0270}{{\ttfamily arXiv:1109.0270}}].
+
+\bibitem{Wald-book}
+R.~M. Wald, \emph{{General Relativity}}. The University of Chicago Press, 1984.
+
+\bibitem{Geroch-asymp}
+R.~Geroch, \emph{{Asymptotic structure of space-time}},  in \emph{{Asymptotic
+  structure of space-time}} (F.~P. Esposito and L.~Witten, eds.).
+\newblock Plenum Press, New York, 1977.
+
+\bibitem{AS-symp}
+A.~Ashtekar and M.~Streubel, \emph{{Symplectic Geometry of Radiative Modes and
+  Conserved Quantities at Null Infinity}},
+  \href{https://doi.org/10.1098/rspa.1981.0109}{\emph{Proc. R. Soc. A}
+  {\bfseries 376} (1981) 585}.
+
+\bibitem{Lee_1990}
+J.~Lee and R.~M. Wald, \emph{Local symmetries and constraints},
+  \href{https://doi.org/10.1063/1.528801}{\emph{J. Math. Phys.} {\bfseries 31}
+  (1990) 725}.
+
+\bibitem{Iyer_1994}
+V.~Iyer and R.~M. Wald, \emph{{Some properties of Noether charge and a proposal
+  for dynamical black hole entropy}},
+  \href{https://doi.org/10.1103/PhysRevD.50.846}{\emph{Phys. Rev. D} {\bfseries
+  50} (1994) 846} [\href{https://arxiv.org/abs/arXiv:9403028}{{\ttfamily
+  arXiv:9403028}}].
+
+\bibitem{Wald_1995}
+R.~M. Wald, \emph{{Quantum Field Theory in Curved Space-Time and Black Hole
+  Thermodynamics}}, Chicago Lectures in Physics. University of Chicago Press,
+  Chicago, IL, 1995.
+
+\bibitem{Hollands:2014eia}
+S.~Hollands and R.~M. Wald, \emph{{Quantum fields in curved spacetime}},
+  \href{https://doi.org/10.1016/j.physrep.2015.02.001}{\emph{Phys. Rept.}
+  {\bfseries 574} (2015) 1}
+  [\href{https://arxiv.org/abs/arXiv:1401.2026}{{\ttfamily arXiv:1401.2026}}].
+
+\bibitem{Witten_2021}
+E.~Witten, \emph{{Why Does Quantum Field Theory In Curved Spacetime Make Sense?
+  And What Happens To The Algebra of Observables In The Thermodynamic Limit?}},
+   \href{https://arxiv.org/abs/arXiv:2112.11614}{{\ttfamily arXiv:2112.11614}}.
+
+\bibitem{Kay:1988mu}
+B.~S. Kay and R.~M. Wald, \emph{{Theorems on the Uniqueness and Thermal
+  Properties of Stationary, Nonsingular, Quasifree States on Space-Times with a
+  Bifurcate Killing Horizon}},
+  \href{https://doi.org/10.1016/0370-1573(91)90015-E}{\emph{Phys. Rept.}
+  {\bfseries 207} (1991) 49}.
+
+\bibitem{DeWitt:1960fc}
+B.~S. DeWitt and R.~W. Brehme, \emph{{Radiation damping in a gravitational
+  field}}, \href{https://doi.org/10.1016/0003-4916(60)90030-0}{\emph{Annals
+  Phys.} {\bfseries 9} (1960) 220}.
+
+\bibitem{Radzikowski:1996pa}
+M.~J. Radzikowski, \emph{{Micro-local approach to the Hadamard condition in
+  quantum field theory on curved space-time}},
+  \href{https://doi.org/10.1007/BF02100096}{\emph{Commun. Math. Phys.}
+  {\bfseries 179} (1996) 529}.
+
+\bibitem{Sanders:2009sw}
+K.~Sanders, \emph{{Equivalence of the (generalised) Hadamard and microlocal
+  spectrum condition for (generalised) free fields in curved spacetime}},
+  \href{https://doi.org/10.1007/s00220-009-0900-7}{\emph{Commun. Math. Phys.}
+  {\bfseries 295} (2010) 485}
+  [\href{https://arxiv.org/abs/arXiv:0903.1021}{{\ttfamily arXiv:0903.1021}}].
+
+\bibitem{Moretti:2005ty}
+V.~Moretti, \emph{{Uniqueness theorem for BMS-invariant states of scalar QFT on
+  the null boundary of asymptotically flat spacetimes and bulk-boundary
+  observable algebra correspondence}},
+  \href{https://doi.org/10.1007/s00220-006-0107-0}{\emph{Commun. Math. Phys.}
+  {\bfseries 268} (2006) 727}
+  [\href{https://arxiv.org/abs/arXiv:0512049}{{\ttfamily arXiv:0512049}}].
+
+\bibitem{Bousso_2017}
+R.~Bousso, V.~Chandrasekaran, I.~F. Halpern and A.~Wall, \emph{{Asymptotic
+  Charges Cannot Be Measured in Finite Time}},
+  \href{https://doi.org/10.1103/PhysRevD.97.046014}{\emph{Phys. Rev. D}
+  {\bfseries 97} (2018) 046014}
+  [\href{https://arxiv.org/abs/arXiv:1709.08632}{{\ttfamily
+  arXiv:1709.08632}}].
+
+\bibitem{Fang_2019}
+A.~Fang, Q.~Wang and S.~Yang, \emph{{Global solution for Massive
+  Maxwell-Klein-Gordon equations with large Maxwell field}},
+  \href{https://doi.org/10.1007/s40818-021-00092-4}{\emph{Ann. PDE} {\bfseries
+  7} (2021) 3} [\href{https://arxiv.org/abs/arXiv:1902.08927}{{\ttfamily
+  arXiv:1902.08927}}].
+
+\bibitem{Klainerman_2018}
+S.~Klainerman, Q.~Wang and S.~Yang, \emph{{Global Solution for Massive
+  Maxwell-Klein-Gordon Equations}},
+  \href{https://doi.org/10.1002/cpa.21864}{\emph{Commun. Pure Appl. Math.}
+  {\bfseries 73} (2020) 63}
+  [\href{https://arxiv.org/abs/arXiv:1801.10380}{{\ttfamily
+  arXiv:1801.10380}}].
+
+\bibitem{Psarelli1_1999}
+M.~Psarelli, \emph{{Asymptotic behavior of the solutions of
+  Maxwell-Klein-Gordon field equations in 4-dimensional Minkowski space}},
+  \href{https://doi.org/10.1080/03605309908821421}{\emph{Commun. Part. Diff.
+  Eq.} {\bfseries 24} (1999) 223}.
+
+\bibitem{Psarelli2_1999}
+M.~Psarelli, \emph{{Time decay of Maxwell-Klein-Gordon equations in
+  4-dimensional Minkowski space}},
+  \href{https://doi.org/10.1080/03605309908821422}{\emph{Commun. Part. Diff.
+  Eq.} {\bfseries 24} (1999) 273}.
+
+\bibitem{Campiglia:2015qka}
+M.~Campiglia and A.~Laddha, \emph{{Asymptotic symmetries of QED and
+  Weinberg\textquoteright{}s soft photon theorem}},
+  \href{https://doi.org/10.1007/JHEP07(2015)115}{\emph{JHEP} {\bfseries 07}
+  (2015) 115} [\href{https://arxiv.org/abs/arXiv:1505.05346}{{\ttfamily
+  arXiv:1505.05346}}].
+
+\bibitem{Porrill}
+J.~Porrill, \emph{The structure of timelike infinity for isolated systems},
+  \href{https://doi.org/10.1098/rspa.1982.0075}{\emph{Proc. R. Soc. A}
+  {\bfseries 381} (1982) 323}.
+
+\bibitem{Cutler}
+C.~Cutler, \emph{Properties of spacetimes that are asymptotically flat at
+  timelike infinity},
+  \href{https://doi.org/10.1088/0264-9381/6/8/009}{\emph{Class. Quant. Grav.}
+  {\bfseries 6} (1989) 1075}.
+
+\bibitem{Schiff_1949}
+L.~I. Schiff, \emph{{Quantum mechanics}}, International Series in Pure and
+  Applied Physics. {McGraw-Hill Book Company}, {New York}, {1949}.
+
+\bibitem{AH}
+A.~Ashtekar and R.~O. Hansen, \emph{{A unified treatment of null and spatial
+  infinity in general relativity. I. Universal structure, asymptotic
+  symmetries, and conserved quantities at spatial infinity}},
+  \href{https://doi.org/10.1063/1.523863}{\emph{J. Math. Phys.} {\bfseries 19}
+  (1978) 1542}.
+
+\bibitem{C-Green}
+M.~Campiglia, \emph{{Null to time-like infinity Green\textquoteright{}s
+  functions for asymptotic symmetries in Minkowski spacetime}},
+  \href{https://doi.org/10.1007/JHEP11(2015)160}{\emph{JHEP} {\bfseries 11}
+  (2015) 160} [\href{https://arxiv.org/abs/arXiv:1509.01408}{{\ttfamily
+  arXiv:1509.01408}}].
+
+\bibitem{Bonga:2019bim}
+B.~Bonga, A.~M. Grant and K.~Prabhu, \emph{{Angular momentum at null infinity
+  in Einstein-Maxwell theory}},
+  \href{https://doi.org/10.1103/PhysRevD.101.044013}{\emph{Phys. Rev. D}
+  {\bfseries 101} (2020) 044013}
+  [\href{https://arxiv.org/abs/arXiv:1911.04514}{{\ttfamily
+  arXiv:1911.04514}}].
+
+\bibitem{Araki:1999ar}
+H.~Araki, \emph{{Mathematical theory of quantum fields}}. Oxford University
+  Press, 1999.
+
+\bibitem{Roepstorff:1970gg}
+G.~Roepstorff, \emph{{Coherent photon states and spectral condition}},
+  \href{https://doi.org/10.1007/BF01646637}{\emph{Commun. Math. Phys.}
+  {\bfseries 19} (1970) 301}.
+
+\bibitem{Ferko:2021bym}
+C.~Ferko, G.~Satishchandran and S.~Sethi, \emph{{Gravitational memory and
+  compact extra dimensions}},
+  \href{https://doi.org/10.1103/PhysRevD.105.024072}{\emph{Phys. Rev. D}
+  {\bfseries 105} (2022) 024072}
+  [\href{https://arxiv.org/abs/arXiv:2109.11599}{{\ttfamily
+  arXiv:2109.11599}}].
+
+\bibitem{Anupam:2019oyi}
+A.~H. Anupam and A.~P.~V., \emph{{Generalized coherent states in QCD from
+  asymptotic symmetries}},
+  \href{https://doi.org/10.1103/PhysRevD.101.066010}{\emph{Phys. Rev. D}
+  {\bfseries 101} (2020) 066010}
+  [\href{https://arxiv.org/abs/arXiv:1907.06255}{{\ttfamily
+  arXiv:1907.06255}}].
+
+\bibitem{Catani:1984dp}
+S.~Catani and M.~Ciafaloni, \emph{{Generalized Coherent State for Soft Gluon
+  Emission}}, \href{https://doi.org/10.1016/0550-3213(85)90019-7}{\emph{Nucl.
+  Phys. B} {\bfseries 249} (1985) 301}.
+
+\bibitem{Greco:1978te}
+M.~Greco, F.~Palumbo, G.~Pancheri-Srivastava and Y.~Srivastava, \emph{{Coherent
+  State Approach to the Infrared Behavior of Nonabelian Gauge Theories}},
+  \href{https://doi.org/10.1016/0370-2693(78)90707-4}{\emph{Phys. Lett. B}
+  {\bfseries 77} (1978) 282}.
+
+\bibitem{GPS}
+A.~M. Grant, K.~Prabhu and I.~Shehzad, \emph{{The Wald-Zoupas prescription for
+  asymptotic charges at null infinity in general relativity}},
+  \href{https://doi.org/10.1088/1361-6382/ac571a}{\emph{Class. Quant. Grav.}
+  {\bfseries 39} (2022) 085002}
+  [\href{https://arxiv.org/abs/arXiv:2105.05919}{{\ttfamily
+  arXiv:2105.05919}}].
+
+\bibitem{WZ}
+R.~M. Wald and A.~Zoupas, \emph{{A general definition of `conserved quantities'
+  in general relativity and other theories of gravity}},
+  \href{https://doi.org/10.1103/PhysRevD.61.084027}{\emph{Phys. Rev. D}
+  {\bfseries 61} (2000) 084027}
+  [\href{https://arxiv.org/abs/arXiv:9911095}{{\ttfamily arXiv:9911095}}].
+
+\bibitem{KP-GR-match}
+K.~Prabhu, \emph{{Conservation of asymptotic charges from past to future null
+  infinity: Supermomentum in general relativity}},
+  \href{https://doi.org/10.1007/JHEP03(2019)148}{\emph{JHEP} {\bfseries 03}
+  (2019) 148} [\href{https://arxiv.org/abs/arXiv:1902.08200}{{\ttfamily
+  arXiv:1902.08200}}].
+
+\bibitem{PS-GR-match}
+K.~Prabhu and I.~Shehzad, \emph{{Conservation of asymptotic charges from past
+  to future null infinity: Lorentz charges in general relativity}},
+  \href{https://doi.org/10.1007/JHEP08(2022)029}{\emph{JHEP} {\bfseries 08}
+  (2022) 029} [\href{https://arxiv.org/abs/2110.04900}{{\ttfamily
+  2110.04900}}].
+
+\bibitem{Tro}
+C.~Troessaert, \emph{{The BMS4 algebra at spatial infinity}},
+  \href{https://doi.org/10.1088/1361-6382/aaae22}{\emph{Class. Quant. Grav.}
+  {\bfseries 35} (2018) 074003}
+  [\href{https://arxiv.org/abs/arXiv:1704.06223}{{\ttfamily
+  arXiv:1704.06223}}].
+
+\bibitem{Henneaux:2018hdj}
+M.~Henneaux and C.~Troessaert, \emph{{Hamiltonian structure and asymptotic
+  symmetries of the Einstein-Maxwell system at spatial infinity}},
+  \href{https://doi.org/10.1007/JHEP07(2018)171}{\emph{JHEP} {\bfseries 07}
+  (2018) 171} [\href{https://arxiv.org/abs/1805.11288}{{\ttfamily
+  1805.11288}}].
+
+\bibitem{Laddha:2020kvp}
+A.~Laddha, S.~G. Prabhu, S.~Raju and P.~Shrivastava, \emph{{The Holographic
+  Nature of Null Infinity}},
+  \href{https://doi.org/10.21468/SciPostPhys.10.2.041}{\emph{SciPost Phys.}
+  {\bfseries 10} (2021) 041}
+  [\href{https://arxiv.org/abs/arXiv:2002.02448}{{\ttfamily
+  arXiv:2002.02448}}].
+
+\bibitem{GJ}
+J.~Glimm and A.~M. Jaffe, \emph{{Quantum Physics. A Functional Integral Point
+  of View}}. Springer-Verlag, New York, 1987.
+
+\bibitem{Hollands_2016}
+S.~Hollands, A.~Ishibashi and R.~M. Wald, \emph{{BMS Supertranslations and
+  Memory in Four and Higher Dimensions}},
+  \href{https://doi.org/10.1088/1361-6382/aa777a}{\emph{Class. Quant. Grav.}
+  {\bfseries 34} (2017) 155005}
+  [\href{https://arxiv.org/abs/arXiv:1612.03290}{{\ttfamily
+  arXiv:1612.03290}}].
+
+\bibitem{Bogachev}
+V.~I. Bogachev, \emph{{Gaussian Measures}}, vol.~62 of \emph{Mathematical
+  Surveys and Monographs}. American Mathematical Society, Providence, RI, 1998.
+
+\bibitem{Kuo}
+H.-H. Kuo, \emph{{Gaussian measures in Banach spaces}}, vol.~463 of
+  \emph{Lecture Notes in Mathematics}. Springer, Berlin, Heidelberg, 1975.
+
+\bibitem{Gelfand4}
+{I. M. Gel'fand and N. Ya. Vilenkin}, \emph{{Applications of Harmonic
+  Analysis}}, vol.~4 of \emph{Generalized Functions}. Academic Press, New York,
+  London, 1964.
+
+\bibitem{Gelfand5}
+{I. M. Gel'fand, M. I. Graev and N. Ya. Vilenkin}, \emph{{Integral Geometry and
+  Representation Theory}}, vol.~5 of \emph{Generalized Functions}. Academic
+  Press, New York, London, 1966.
+
+\bibitem{Herdegen_1997}
+A.~Herdegen, \emph{{Semidirect product of CCR and CAR algebras and asymptotic
+  states in quantum electrodynamics}},
+  \href{https://doi.org/10.1063/1.532264}{\emph{J. Math. Phys.} {\bfseries 39}
+  (1998) 1788} [\href{https://arxiv.org/abs/arXiv:9711066}{{\ttfamily
+  arXiv:9711066}}].
+
+\bibitem{McCarthy1}
+P.~J. McCarthy, \emph{{Representations of the Bondi-Metzner-Sachs group I.
+  Determination of the representations}},
+  \href{https://doi.org/10.1098/rspa.1972.0157}{\emph{Proc. R. Soc. A}
+  {\bfseries 330} (1972) 517}.
+
+\bibitem{Hawking_1976}
+S.~W. Hawking, \emph{Breakdown of predictability in gravitational collapse},
+  \href{https://doi.org/10.1103/PhysRevD.14.2460}{\emph{Phys. Rev. D}
+  {\bfseries 14} (1976) 2460}.
+
+\bibitem{Reed_1975}
+M.~Reed and B.~Simon, \emph{{Fourier Analysis, Self-Adjointness}}, vol.~II of
+  \emph{Methods of Modern Mathematical Physics}. Academic Press, San Diego,
+  London, {1975}.
+
+\bibitem{Akhizer_1965}
+N.~I. Akhizer, \emph{{The Classical Moment Problem and Some Related Questions
+  in Analysis}}, Classics in Applied Mathematics. Oliver and Boyd, Great
+  Britain, {1965}.
+
+\end{thebibliography}\endgroup
