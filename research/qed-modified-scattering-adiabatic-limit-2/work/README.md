@@ -1,12 +1,15 @@
 # Exploration record
 
-The entry was read in full at the start of this exploration on 2026-11-15. The revised proposition and the input authority table were also read in full. The old result and its explicitly linked constructive notes were used as starting points; the repaired counterexample was not repeated. The research goal remains active: decide the revised all-order proposition.
+The entry was read in full at the start of this exploration on 2026-11-15 and again on resumed goal turns. The revised proposition and the input authority table were also read in full. The old result and its explicitly linked constructive notes were used as starting points; the repaired sign counterexample was not repeated. The exploration found a different, scheme-independent obstruction: the literal joint-neighborhood domain is not preserved by the first-order profile intertwiner. The [final result](../output/result.md) records that negative well-posedness conclusion; a repaired all-order scattering question remains open here.
 
 ## Result map
 
 | Record | Result | Boundary |
 | --- | --- | --- |
-| [Current result](../output/result.md) | Synthesis of the current evidence | Proposition unresolved; derivations await independent review |
+| [Final result](../output/result.md) | Explicit failure of the stated intertwiner domain invariance and the resulting defect in property (2) | Literal formulation only; no adiabatic divergence or repaired-domain disproof |
+| [Partial scattering report](../output/partial-result.md) | Retained constructive estimates and their scope | Exploratory derivations awaiting review; do not repair the stated domain |
+| [Profile domain counterexample](profile-domain-counterexample.md) | Allowed joint Schwartz bump packet whose first-order image has no massive zero neighborhood | Scheme independent; includes a transverse BRST-closed variant |
+| [Independent domain check](profile-domain-check.md) | Independent smooth-step packet and exact nonzero annihilation integral | Confirms domain failure and separates it from a dynamical disproof |
 | [Soft factor](soft-factor.md) | Equivalence of normalized diagonal-switching convergence and a full distributional point value | No new all-order soft cancellation |
 | [Scaling tail](scaling-tail.md) | Compact-test point value implies Schwartz point value for a fixed tempered coefficient; positive-power rates transfer | Requires the fixed kernel and all compact independent tests; does not directly control moving vectors or massive-state tails |
 | [Profile and sector](profile-sector.md) | Sector BCH identity and third-order profile-difference limit | Compact spectral subclass; second-order normalization and stated relative-dressing convergence |
@@ -19,11 +22,13 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [Fourth-order assembly](fourth-order-assembly.md) | Actual fourth-order adiabatic form limit in the generic two-electron channel | Compact generic external support and low-order normalization; arbitrary Schwartz profile/switching and allowed sector |
 | [Fourth-order channel covariance](profile-fourth-order-channel.md) | Complete fifteen-term profile identity and one-sided radiative limits | Initial compact-Fourier proof, extended in the next record |
 | [Profile tail](profile-fourth-order-tail.md) | Fourth-order covariance with arbitrary Schwartz profiles and switching | Generic compact two-electron channel; no global operator claim |
+| [Full two-electron profile identity](profile-fourth-order-full.md) | All fifteen fourth-order terms through forward transfer and noncompact massive tails | Pure two-electron input; retains diagonal phases and Compton form |
 | [Profile boundary layer](profile-boundary.md) | Nonconvergent zero-energy trace, weighted mode convergence, and a sufficient form-continuity criterion | Identifies the additional estimate needed for general covariance; no QED boundary contact asserted |
 | [Regular-ray photon norm](profile-ray-bound.md) | All-order photon norm bound and boundary-tail exclusion with no photon derivatives | Coherent real-energy signs, non-self colors, compact selected data, regular hard core |
 | [Mixed-photon conormal bound](profile-ray-conormal.md) | Arbitrary real-photon signs, finite boundary-tangent derivative bound, and moving-profile continuity | Non-self regular-hard-core groups and stated norm domain; general state and switching tails remain open |
 | [Mixed-photon massive average](mixed-photon-average.md) | Actual absorbed/emitted Dirac pair, averaged cumulative pole, strict photon L2 bound, and vanishing boundary tail | One active mixed-pair ray; disjoint-ray virtual decorations allowed, interlacing and multiple resonances separate |
 | [Radial photon form](profile-ray-radial.md) | Mixed-sign all-order form bound using only massive and radial derivatives; full prescribed photon/spectator domain and moving profiles | Non-self regular hard group, compact selected massive anchors and injections; hard active photons separate |
+| [Quantitative radial domain](profile-ray-domain.md) | Polynomial energy/gap bounds, coarse finite-cutoff bound, Schwartz switching, and flat-space summation | Stated regular hard kernel; does not infer literal D2 invariance |
 | [Hard complement](fourth-order-hard.md) | Smooth primitive hard-loop dependence on switching after local UV extension | Generic compact physical support, soft tips removed |
 | [Distinct-ray pair](fourth-order-pair.md) | Actual microscopic/mixed/dressing pair matching and finite limit | Distinct rays; same-ray part supplied by the next record |
 | [Self-energy](self-energy.md) | Revised-convention spectral coefficient and finite self/Weyl cancellation | Local self-ray group with compact Fourier switching and smooth hard attachment |
@@ -50,14 +55,20 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [All-order ray forest](all-order-ray-forest.md) | Complete non-self attachment-group cancellation with a gain in every nested scale | Fixed regular hard core, compact selected momenta/injections; not the full QED expansion |
 | [Mixed attachment forest](mixed-ray-forest.md) | Complete paired self/interparticle group with coupled persistent suffixes, local jets, and Gaussian addbacks | Common regular hard core and compact selected massive data; real/ghost half-edges, sectors, and singular hard cores separate |
 | [Mixed real-photon forest](mixed-ray-real.md) | Arbitrary absorption/emission signs with full self/current matching and radial form bounds | Regular hard core and compact massive anchors; sectors and hard active photons separate |
+| [Mixed sector forest](mixed-ray-sector.md) | Exact sector shift, zero sector reference, finite phase retention, and signed-measure closure | Common regular hard core; no coherent-sector-vector norm is assumed |
 | [Hard-threshold transport](hard-threshold-transport.md) | Ray-forest gain with a finite-order hard distribution transported by external recoil coordinates | Clean tangential threshold class; general off-shell and dependent intersections remain open |
 | [Massive-theorem transfer](massive-transfer.md) | Primary massive-proof obstruction, form-valued wave-packet criterion, and microlocal recoil product theorem | Sufficient gates, not established for every hard QED threshold or self composition |
+| [Hard-shell geometry](hard-shell-geometry.md) | Finite positive-energy network rigidity and application to a recoil-cone criterion | One-particle, soft, vacuum, and photon-collinear exceptions retained; scheme/uniformity bridge separate |
+| [Landau wavefront source](hard-landau-source.md) | Primary microlocal theorem, independent-source submersion, and packet pushforward criterion | Ultraviolet-local scheme comparison and shrinking-cutoff estimates remain qualified |
 | [Massive domain tail](domain-tail.md) | Polynomial no-pinch constants and a flatness estimate absorbing inverse separation powers | Extends controlled denominator families; hard/complementary-region bounds remain required |
 | [Massive-state extension](massive-state-extension.md) | Uniform dyadic passage from polynomial compact estimates to all pure massive D2 packets | Requires polynomial constants and inverse-polynomial small-switching radius for each completed group |
 | [Forward angular operator](forward-angular.md) | Exact harmonic spectrum and all finite powers of the diagonal-subtracted angular kernel | Does not identify the complete fourth-order coefficient with its square |
 | [Forward exchange](forward-exchange.md) | Actual cut constraints, attachment sum, and comparable-scale recoil | Complete forward fourth-order result remains open |
 | [Forward nested scale](forward-nested.md) | Transported soft projection and smaller-scale gain for the constrained double-exchange forest | Compact switching tests; other forward graph groups and radiative cut terms remain open |
 | [Forward box](forward-box.md) | Complete two-interparticle-photon reconstruction, finite Gaussian contact, and dispersive exchange limit | Compact massive packets and arbitrary Schwartz switching; vertex/self, vacuum-polarization, and sector groups excluded |
+| [Many-exchange constraint](forward-many-constraint.md) | Arbitrary-color signed-shell denominator theorem with outgoing-complement normalization | Local constrained denominator family; numerator and reconstruction separate |
+| [Many-exchange branch](forward-many-branch.md) | Endpoint count, hard Compton support, and full causal internal-cut insertion estimate | Explicit first internal cut; general hard clusters remain separate |
+| [Many-exchange forest](forward-many-exchange.md) | Arbitrary finite-color local forward forest and exact Gaussian Schur addbacks | No global nonsoft-core theorem is asserted |
 | [Forward polarization](forward-polarization.md) | Complete vacuum-polarization exchange group, including the coinciding real-shell modifier boundary | Compact massive packets and arbitrary Schwartz switching; other fourth-order groups separate |
 | [Forward vertex/self](forward-vertex-self.md) | Hard-loop group limit, constrained vertex atlas, and product-scale jet-subtracted remainder | Complete soft-current reference at comparable transfer/loop/switching scales remains open |
 | [Forward self reference](forward-self-reference.md) | Complete exchange/self-current reconstruction with finite diagonal particle phase and transported shells | Compact two-electron packets; common and hierarchical proofs in the next records |
@@ -74,6 +85,9 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [Fourth-order self domain](fourth-order-domain.md) | Polynomial estimates for current/self, isolated, spectator, and product-self groups | Full pure two-electron D2 extension for these completed groups |
 | [Complete two-electron fourth order](fourth-order-two-electron.md) | Exhaustive cutoff classification and complete switching-independent coefficient | Entire pure two-electron D2 channel, all allowed profiles/switches/sectors; other channels and full identities separate |
 | [Causal remainder](causal-remainder.md) | Exact switching-variation recursion and late-cluster classification | All-order integrable-defect estimate not established |
+| [Neutral Ward port](neutral-ward-detail.md) | Componentwise port momentum gain with independent switching and conserved-current qualification | Smooth Ward-complete hard blocks; filtered two-port jets require matching |
+| [Neutral photon forest](neutral-photon-forest.md) | Stronger all-order joint-zero indices and simultaneous soft-boundary estimates | General nonzero-null shell trace remains separate |
+| [Neutral collinear bridge](neutral-collinear.md) | First three-photon bridge and local degree-four null-shell jet estimate | Explicit derivative-block class; overlapping all-order collinear estimate remains open |
 | [BRST](brst.md) | Exact commutator, intertwiner invariance, and free ghost timelike decay | Complete dressed microscopic-current estimate still missing |
 | [BRST contact](brst-contact.md) | Hard marked-current residue gap and sharp radial contact exclusion criterion | Conditional distribution theorem, not a QED counterexample |
 | [BRST ray power](brst-ray-power.md) | Polylogarithmic marked-current bound and vanishing derivative term at every fixed order | Regular-core distinct-ray graph class; self-ray and hard singularities excluded |
@@ -82,17 +96,16 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [Marked-current chord](marked-current-chord.md) | Logarithmic proper-current bound and vanishing BRST remainder with the mark inside arbitrary chords, both null signs | Complete one-line chord class with regular hard attachment and independent injections; interparticle joins and charged loops separate |
 | [Mixed-forest BRST bound](brst-mixed-ray.md) | Vanishing derivative-switching remainder through self/interparticle forests, marked terminals, and sector-source edges | Regular common hard core, compact massive data, fixed local reconstruction; charged loops and singular hard embeddings separate |
 
-## Current calculation
+## Retained continuation direction
 
-The [complete fourth-order result](fourth-order-two-electron.md) now covers the entire pure two-electron part of D2, including both forward pairings and noncompact massive packets. The [combined attachment forest](mixed-ray-forest.md) also includes self and interparticle photons at every fixed order on a common regular hard core. The next calculations are:
+The literal proposition first needs an explicit domain repair before its all-order form identity is a well-defined target. No repair has been applied to the input. The [complete fourth-order result](fourth-order-two-electron.md) covers the pure two-electron part of D2, and the [combined attachment forest](mixed-ray-sector.md) includes self/interparticle, real-photon, and sector groups on a common regular hard core. For a future repaired-domain task, the useful continuation directions are:
 
-* Complete finite sector-reference reconstruction for the combined forest, beyond its now established real-photon and BRST power estimates.
 * Control closed charged-loop soft components and the massless collinear restrictions they can generate.
-* Extend the radial profile form bound through noncompact massive data and arbitrary switching tails, with quantitative hard-factor hypotheses stated explicitly.
+* Specify and prove the intended invariant state domain, rather than replacing open-neighborhood vanishing by flatness without acknowledgment.
 * Discharge the regular-hard-core and recoil-coordinate hypotheses for general renormalized QED hard subgraphs, and assemble other particle channels and higher orders.
 * Use the exact causal variation recursion to seek an all-order integrable bound, especially for mass-normalized one-electron late clusters and growing relative offsets.
 
-These are research targets, not additional assumptions in the authoritative proposition. The full three-clause all-order assertion remains unresolved. Earlier notes retain the gaps present when they were written; the assembly and this index identify the later results that close particular restricted gaps.
+These are possible targets after a formulation change, not additional assumptions silently imposed on the authoritative proposition. Earlier notes retain the gaps present when they were written; the assembly, final result, and this index identify the later conclusions and their distinct scopes.
 
 ## Source handling
 
