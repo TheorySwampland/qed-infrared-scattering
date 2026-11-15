@@ -42,6 +42,7 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [Forward exchange](forward-exchange.md) | Actual cut constraints, attachment sum, and comparable-scale recoil | Complete forward fourth-order result remains open |
 | [Forward nested scale](forward-nested.md) | Transported soft projection and smaller-scale gain for the constrained double-exchange forest | Compact switching tests; other forward graph groups and radiative cut terms remain open |
 | [Forward radiative cut](forward-radiative.md) | Pole-inclusive shrinking-photon norm bound, vanishing complete one-plus-three cut, and fourth-order Hermitian-part limit | Compact massive packets and compact Fourier switching; dispersive part and unrestricted radiative ratios remain open |
+| [Forward cut tail](forward-cut-tail.md) | Actual one-plus-three cut and fourth-order Hermitian-part limit for arbitrary Schwartz switching | Compact massive packets; no global third-order norm or dispersive fourth-order limit |
 | [Causal remainder](causal-remainder.md) | Exact switching-variation recursion and late-cluster classification | All-order integrable-defect estimate not established |
 | [BRST](brst.md) | Exact commutator, intertwiner invariance, and free ghost timelike decay | Complete dressed microscopic-current estimate still missing |
 | [BRST contact](brst-contact.md) | Hard marked-current residue gap and sharp radial contact exclusion criterion | Conditional distribution theorem, not a QED counterexample |
@@ -52,7 +53,7 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 
 The original fourth-order matching target is now assembled on the restricted support class in [the fourth-order result](fourth-order-assembly.md). The next calculations are:
 
-* Extend the fourth-order result beyond the generic compact external support, especially its forward dispersive part and the Schwartz extension of the forward radiative cut. Profile and switching tails are controlled on the generic channel; the forward Hermitian part is controlled for compact Fourier switching.
+* Extend the fourth-order result beyond the generic compact external support, especially its forward dispersive part and noncompact massive packets. The forward Hermitian part is now controlled for arbitrary Schwartz switching on compact massive packets.
 * Extend the two-loop self-ray matching to an arbitrary-loop mass/defect forest and embed the ray forest into the full renormalized hard/soft decomposition.
 * Extend profile covariance and the BRST-current estimates beyond the controlled channel and regular-core graph classes.
 * Use the exact causal variation recursion to seek an all-order integrable bound, especially for mass-normalized one-electron late clusters and growing relative offsets.

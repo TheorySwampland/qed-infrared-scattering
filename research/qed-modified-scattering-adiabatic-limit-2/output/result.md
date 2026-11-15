@@ -88,7 +88,7 @@ The [two-loop self-ray matching argument](../work/self-ray-matching.md) supplies
 
 The [forward angular operator](../work/forward-angular.md), with its diagonal value subtracted, has spherical-harmonic eigenvalues \(-4\pi H_\ell\). All finite powers act continuously on smooth angular packets. The [microscopic forward analysis](../work/forward-exchange.md) retains the actual mass-shell constraints, identifies the double-exchange attachment identity, and controls comparable-scale recoil. Its [nested-scale refinement](../work/forward-nested.md) retains the transported outgoing momentum and obtains the smaller-scale gain for the constrained two-exchange forest. The angular operator is not asserted to equal the full fourth-order answer.
 
-The [forward-radiative bound](../work/forward-radiative.md) controls the region selected by the first-order state without assuming a smooth Born factor. For emitted photon energy \(O(\epsilon)\), the connected third-order wave function is \(O(\epsilon^{-1}(1+|\log\epsilon|))\), uniformly through the independent forward-transfer scales. The charged one-photon normalization estimate controls the spectator radiative loop; a separate modifier classification completes the bound. Consequently the full relevant \(1+3\) and \(3+1\) cuts vanish for compact massive packets and compact Fourier switching. Writing \(A_{j,\epsilon}=[e^j]S_{\rm mod}\) and \(A_2\) for its strong second-order limit gives
+The [forward-radiative bound](../work/forward-radiative.md) controls the region selected by the first-order state without assuming a smooth Born factor. For emitted photon energy \(O(\epsilon)\), the connected third-order wave function is \(O(\epsilon^{-1}(1+|\log\epsilon|))\), uniformly through the independent forward-transfer scales. The charged one-photon normalization estimate controls the spectator radiative loop; a separate modifier classification completes the bound. Its [Schwartz-tail extension](../work/forward-cut-tail.md) treats the actual cut as a fixed distribution in four independent switching momenta, then sums dyadic switching scales with their derivative losses. Consequently the complete relevant \(1+3\) and \(3+1\) cuts vanish for compact massive packets and every allowed Schwartz switching function. Writing \(A_{j,\epsilon}=[e^j]S_{\rm mod}\) and \(A_2\) for its strong second-order limit gives
 
 \[
 \lim_{\epsilon\downarrow0}
@@ -96,7 +96,7 @@ The [forward-radiative bound](../work/forward-radiative.md) controls the region 
 =-(A_2\Psi\mid A_2\Phi).
 \]
 
-This proves the fourth-order Hermitian-part limit on that class, including forward transfer. It leaves the dispersive part, the arbitrary-Schwartz switching extension of the shrinking-photon norm estimate, and the full radiative limit with unrestricted soft-scale ratios open.
+This proves the fourth-order Hermitian-part limit on that class, including forward transfer. It leaves the dispersive part, extension to noncompact massive packets, and the full radiative limit with unrestricted soft-scale ratios open. The tail argument proves the required cut pairing without claiming a global third-order norm bound.
 
 ## BRST reduction
 
