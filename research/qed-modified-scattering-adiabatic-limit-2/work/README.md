@@ -27,6 +27,8 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [Self-energy](self-energy.md) | Revised-convention spectral coefficient and finite self/Weyl cancellation | Local self-ray group with compact Fourier switching and smooth hard attachment |
 | [Self-energy tail](self-energy-tail.md) | Uniform serial-symbol and Weyl comparison for arbitrary Schwartz switching | Compact separated massive data and regular hard attachment remain required |
 | [Self-phase midpoint](self-phase-midpoint.md) | Exact midpoint endpoint limit and failure of a naive unshifted subtraction | Reference-current calculation, not an alternative EG normalization |
+| [Full-line particle phase](full-line-self-phase.md) | Explicit isolated second-order coefficient \(i/(8\pi)\) from the incoming–outgoing Weyl commutator | Finite universal phase, not a counterexample to any conjectured clause |
+| [Particle-phase source check](self-phase-source-check.md) | Independent position-space coefficient and precise identification of the printed zero-claim discrepancy | Targeted check prompted by a concrete inconsistency; no general review of the unit |
 | [Mass normalization](normalization-scheme.md) | Primary multivariate mass bound, serial-chain consequence, Schwartz tails, and tangential regularity | Independent block/serial variables and compact on-shell base momentum; no finite self/Weyl matching |
 | [Joint normalization](joint-normalization.md) | Relative induction combining the mass bound, pure-photon central condition, field equation, Ward identity, and unitarity | New synthesis awaiting review; does not imply any dressed scattering limit |
 | [Self-ray comparator](self-ray-comparator.md) | Exact Gaussian self/Weyl identity at every fixed order and proper threshold-log recursion | Comparator, not identification of the independently switched microscopic kernel |
@@ -37,6 +39,7 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [Two-loop self-ray matching](self-ray-matching.md) | Complete local two-color self group, defect-jet forest, endpoint addback, and Schwartz switching tails | Regular hard core and compact massive support; not the complete sixth-order coefficient or all-order induction |
 | [Self-mass forest](self-mass-forest.md) | Exact arbitrary-chord quotient count and the self/current jet degrees giving a degree-two defect forest | Conditional lower-forest power theorem; arbitrary-order mixed-branch and local-addback closure remain open |
 | [Microscopic self-jet induction](self-jet-induction.md) | Ward-preserving jet contraction, bulk symmetry classification, complete-family mass recursion, and spatial-band repair | Pure microscopic local closure; analytic forest and mixed/Weyl reconstruction still required |
+| [Colored self-ray reconstruction](self-ray-all-order.md) | Arbitrary-color mixed/Weyl placement closure, interleaved local factors, and finite reference addbacks | Conditional on the full pure microscopic analytic induction; one-ray chord class and regular hard attachment |
 | [Two-soft forest](two-soft-forest.md) | Exact scalar two-ray forest identity and pole-inclusive two-scale bound | Compact switching injections and smooth common hard factor; actual QED matching remains open |
 | [Two-soft Dirac group](two-soft-dirac.md) | Exact gamma-chain recoil and complete colored two-outgoing-ray matching | Local selected order-six group, compact switching and regular Born core |
 | [Many-ray pinch](many-ray-pinch.md) | Arbitrary-finite-graph denominator bound through nested and inner scales | Distinct physical rays, actual branch structure, independent compact injections |
@@ -54,6 +57,8 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [Forward radiative cut](forward-radiative.md) | Pole-inclusive shrinking-photon norm bound, vanishing complete one-plus-three cut, and fourth-order Hermitian-part limit | Compact massive packets and compact Fourier switching; dispersive part and unrestricted radiative ratios remain open |
 | [Forward cut tail](forward-cut-tail.md) | Actual one-plus-three cut and fourth-order Hermitian-part limit for arbitrary Schwartz switching | Compact massive packets; no global third-order norm or dispersive fourth-order limit |
 | [Uniform forward radiation](forward-radiative-uniform.md) | All-ratio logarithmic radiative bound and vanishing sector boundary for the exchange-colored group | Intrinsic one-electron radiative loop excluded |
+| [Marked self ray](marked-self-ray.md) | Logarithmic real-photon bound for the complete one-loop chord self/vertex/Weyl group | Real on-shell marked photon; virtual forward current and closed charged-loop polarization remain separate |
+| [Forward sector assembly](forward-sector.md) | Complete fourth-order sector contribution, including marked polarization and double Compton contraction | Compact massive packets and arbitrary Schwartz switching; sector-free forward coefficient still separate |
 | [Causal remainder](causal-remainder.md) | Exact switching-variation recursion and late-cluster classification | All-order integrable-defect estimate not established |
 | [BRST](brst.md) | Exact commutator, intertwiner invariance, and free ghost timelike decay | Complete dressed microscopic-current estimate still missing |
 | [BRST contact](brst-contact.md) | Hard marked-current residue gap and sharp radial contact exclusion criterion | Conditional distribution theorem, not a QED counterexample |
@@ -65,8 +70,8 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 
 The original fourth-order matching target is now assembled on the restricted support class in [the fourth-order result](fourth-order-assembly.md). The next calculations are:
 
-* Match the remaining joint soft-current reference in the forward vertex/self group and the intrinsic radiative self loop needed by sector terms, then extend to noncompact massive packets. The box, polarization, and full Hermitian-part results are already available on compact packets with arbitrary Schwartz switching.
-* Complete arbitrary-loop mixed/Weyl reconstruction after the microscopic mass/defect forest and local-jet step, then embed these groups into the full hard/soft decomposition.
+* Match the remaining joint soft-current reference in the forward vertex/self group, retaining the finite one-particle phase, then extend to noncompact massive packets. The box, polarization, sector, and full Hermitian-part results are available on compact packets with arbitrary Schwartz switching.
+* Prove the full-energy pure microscopic analytic induction required by the arbitrary-color self-ray reconstruction, then combine self and interparticle groups in the full hard/soft decomposition.
 * Extend the regular-ray conormal profile bound and the BRST charged-block estimates through self-ray groups, hard thresholds, and the unrestricted state domain.
 * Use the exact causal variation recursion to seek an all-order integrable bound, especially for mass-normalized one-electron late clusters and growing relative offsets.
 

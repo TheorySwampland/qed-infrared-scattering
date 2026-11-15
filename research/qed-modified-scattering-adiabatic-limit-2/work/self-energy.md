@@ -22,7 +22,7 @@ The source's [self-energy calculation](../input/arxiv-1906.00940v3/source/ir_pro
 \tag{1}
 \]
 
-The nonlocal logarithmic matrix therefore has a minus sign before its \(\slashed q\) term, whereas the source prints a plus. This is a convention-sensitive source comparison, not a contradiction in the revised proposition. The source's qualitative second-order cancellation of an odd \(s\log|s|\) term survives this coefficient difference.
+The nonlocal logarithmic matrix therefore has a minus sign before its \(\slashed q\) term, whereas the source prints a plus. This is a convention-sensitive source comparison, not a contradiction in the revised proposition. The second-order cancellation of the microscopic dispersive odd \(s\log|s|\) term survives this coefficient difference. It does not remove the incoming–outgoing Weyl commutator retained in [the isolated-line phase calculation](full-line-self-phase.md).
 
 For a direct check independent of a loop regularization, the positive-energy spectral density of the composite \(\slashed A\psi\) is
 
@@ -351,6 +351,6 @@ M_{\epsilon,\rm ren}-C_\epsilon+\frac12C_\epsilon
 
 The displayed endpoint is the reference-model contribution. The actual local self-ray group also has the finite analytic and real-soft remainders described above; no claim that its complete answer equals only \(i\pi C/4\) is made. Every such remainder has a switching-independent limit under the stated compact support and hard regularity conditions.
 
-This proves local switching independence for the external self-energy plus its corresponding same-ray mixed and quadratic Weyl contributions, with a smooth real-soft frequency cutoff and compact Fourier switching support. The source's zero isolated second-order self-energy limit is not used as a factorization assertion. The argument uses the revised Wick contraction, mass-zero normalization, the independent-injection serial estimate, and the exact spectral comparison.
+This proves local switching independence for the external self-energy plus its corresponding same-ray mixed and quadratic Weyl contributions, with a smooth real-soft frequency cutoff and compact Fourier switching support. No zero isolated second-order scattering coefficient is used as a factorization assertion; [the later cutoff-algebra calculation](full-line-self-phase.md) retains a finite scalar phase for the revised modifiers. The argument here uses the revised Wick contraction, mass-zero normalization, the independent-injection serial estimate, and the exact spectral comparison.
 
 The complete fourth-order conclusion still requires assembling these groups with all distinct-ray terms using the actual operator-product weights and prescriptions, handling sector terms, removing the restrictions on the massive support and switching tails, and controlling the complementary hard regions. The all-order proposition remains unresolved.

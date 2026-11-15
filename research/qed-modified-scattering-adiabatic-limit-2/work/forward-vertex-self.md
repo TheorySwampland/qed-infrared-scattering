@@ -2,7 +2,7 @@
 
 The one-loop vertex remainder has a uniform distributional estimate through zero momentum transfer: the two electron denominators have the same Feynman prescription, so coincident incoming and outgoing velocities produce a squared pole, not a pinch. The estimate remains valid after the two external electron mass-shell constraints and the exchanged Born photon are retained. Subtracting the forward jet of this remainder gains the product of the transfer and loop scales.
 
-The actual vertex/self/Weyl group with its loop photon bounded away from zero also has a forward adiabatic limit. Its constant charge jet cancels by the Ward-related kinetic/current insertion before a limit is taken. What remains unproved is the complete soft-loop current reference in the joint transfer/switching boundary. The charge Ward identity fixes its exact zero-transfer fiber, but does not alone give a joint zero jet. The derivations below await independent review.
+The actual vertex/self/Weyl group with its loop photon bounded away from zero also has a forward adiabatic limit. Its constant charge jet cancels by the Ward-related kinetic/current insertion before a limit is taken. What remains unproved is the complete soft-loop current reference in the joint transfer/switching boundary. The charge Ward identity fixes its exact zero-transfer fiber, but does not alone give a joint current jet. The finite isolated particle phase described below must be retained. The derivations await independent review.
 
 ## Group and momentum constraint
 
@@ -201,7 +201,7 @@ The global charge Ward identity gives, with the normalization of the proposition
 \tag{12}
 \]
 
-The normalized one-electron second-order scattering limit is zero. Hence the complete integrated order-two current correction has zero limit. Any continuous zero-transfer charge jet must therefore vanish; it is not an independent finite coupling constant.
+The [direct isolated-line calculation](full-line-self-phase.md), with its [targeted source check](self-phase-source-check.md), gives the finite one-electron coefficient \(c_2=i/(8\pi)\) for the revised explicit modifiers. The printed source's zero conclusion drops the incoming–outgoing Weyl commutator. Equation (12) therefore fixes the complete integrated order-two current correction to \(Q c_2\), rather than zero. Any continuous zero-transfer charge jet must reproduce that scattering phase; it is not an independent finite coupling constant. The current relative to the same scattering factor still has charge \(Q\). A fixed hard photon band has zero spectral weight at the origin, so it carries none of this endpoint phase and the hard-band cancellation in (11) is unchanged.
 
 The finite-switching two-point Ward identity can equivalently be written, in a consistent Fourier convention,
 
