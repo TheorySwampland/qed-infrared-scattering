@@ -8,6 +8,7 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | --- | --- | --- |
 | [Current result](../output/result.md) | Synthesis of the current evidence | Proposition unresolved; derivations await independent review |
 | [Soft factor](soft-factor.md) | Equivalence of normalized diagonal-switching convergence and a full distributional point value | No new all-order soft cancellation |
+| [Scaling tail](scaling-tail.md) | Compact-test point value implies Schwartz point value for a fixed tempered coefficient; positive-power rates transfer | Requires the fixed kernel and all compact independent tests; does not directly control moving vectors or massive-state tails |
 | [Profile and sector](profile-sector.md) | Sector BCH identity and third-order profile-difference limit | Compact spectral subclass; second-order normalization and stated relative-dressing convergence |
 | [Fourth-order profile term](profile-fourth-order.md) | Weighted second-order bilinear bound and convergence with two moving first-order dressing vectors | Compact spectral pieces; one-sided third-order terms and unrestricted tails remain open |
 | [Radiative tree](radiative-tree.md) | Actual third-order adiabatic form limit and soft cancellation in two-electron bremsstrahlung | Compact nonforward massive packets, small emitted-photon support; arbitrary allowed scheme, sector, profile, and switching |
@@ -18,6 +19,7 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [Fourth-order assembly](fourth-order-assembly.md) | Actual fourth-order adiabatic form limit in the generic two-electron channel | Compact generic external support and low-order normalization; arbitrary Schwartz profile/switching and allowed sector |
 | [Fourth-order channel covariance](profile-fourth-order-channel.md) | Complete fifteen-term profile identity and one-sided radiative limits | Initial compact-Fourier proof, extended in the next record |
 | [Profile tail](profile-fourth-order-tail.md) | Fourth-order covariance with arbitrary Schwartz profiles and switching | Generic compact two-electron channel; no global operator claim |
+| [Profile boundary layer](profile-boundary.md) | Nonconvergent zero-energy trace, weighted mode convergence, and a sufficient form-continuity criterion | Identifies the additional estimate needed for general covariance; no QED boundary contact asserted |
 | [Hard complement](fourth-order-hard.md) | Smooth primitive hard-loop dependence on switching after local UV extension | Generic compact physical support, soft tips removed |
 | [Distinct-ray pair](fourth-order-pair.md) | Actual microscopic/mixed/dressing pair matching and finite limit | Distinct rays; same-ray part supplied by the next record |
 | [Self-energy](self-energy.md) | Revised-convention spectral coefficient and finite self/Weyl cancellation | Local self-ray group with compact Fourier switching and smooth hard attachment |
@@ -31,6 +33,7 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [Local ray jet](local-ray-jet.md) | Exact all-order formal endpoint conjugation of matched local kinetic/current jets | Mass mismatch retained explicitly; microscopic expansion and remainder bounds remain required |
 | [Proper self-ray recursion](self-ray-recursion.md) | No pinch after serial amputation and explicit nested mass-subtraction gain | Local proper kernel; finite multi-loop matching remains open |
 | [Two-loop self-ray matching](self-ray-matching.md) | Complete local two-color self group, defect-jet forest, endpoint addback, and Schwartz switching tails | Regular hard core and compact massive support; not the complete sixth-order coefficient or all-order induction |
+| [Self-mass forest](self-mass-forest.md) | Exact arbitrary-chord quotient count and the self/current jet degrees giving a degree-two defect forest | Conditional lower-forest power theorem; arbitrary-order mixed-branch and local-addback closure remain open |
 | [Two-soft forest](two-soft-forest.md) | Exact scalar two-ray forest identity and pole-inclusive two-scale bound | Compact switching injections and smooth common hard factor; actual QED matching remains open |
 | [Two-soft Dirac group](two-soft-dirac.md) | Exact gamma-chain recoil and complete colored two-outgoing-ray matching | Local selected order-six group, compact switching and regular Born core |
 | [Many-ray pinch](many-ray-pinch.md) | Arbitrary-finite-graph denominator bound through nested and inner scales | Distinct physical rays, actual branch structure, independent compact injections |
@@ -41,6 +44,7 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [Forward angular operator](forward-angular.md) | Exact harmonic spectrum and all finite powers of the diagonal-subtracted angular kernel | Does not identify the complete fourth-order coefficient with its square |
 | [Forward exchange](forward-exchange.md) | Actual cut constraints, attachment sum, and comparable-scale recoil | Complete forward fourth-order result remains open |
 | [Forward nested scale](forward-nested.md) | Transported soft projection and smaller-scale gain for the constrained double-exchange forest | Compact switching tests; other forward graph groups and radiative cut terms remain open |
+| [Forward box](forward-box.md) | Complete two-interparticle-photon reconstruction, finite Gaussian contact, and dispersive exchange limit | Compact massive packets and arbitrary Schwartz switching; vertex/self, vacuum-polarization, and sector groups excluded |
 | [Forward radiative cut](forward-radiative.md) | Pole-inclusive shrinking-photon norm bound, vanishing complete one-plus-three cut, and fourth-order Hermitian-part limit | Compact massive packets and compact Fourier switching; dispersive part and unrestricted radiative ratios remain open |
 | [Forward cut tail](forward-cut-tail.md) | Actual one-plus-three cut and fourth-order Hermitian-part limit for arbitrary Schwartz switching | Compact massive packets; no global third-order norm or dispersive fourth-order limit |
 | [Causal remainder](causal-remainder.md) | Exact switching-variation recursion and late-cluster classification | All-order integrable-defect estimate not established |
@@ -53,7 +57,7 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 
 The original fourth-order matching target is now assembled on the restricted support class in [the fourth-order result](fourth-order-assembly.md). The next calculations are:
 
-* Extend the fourth-order result beyond the generic compact external support, especially its forward dispersive part and noncompact massive packets. The forward Hermitian part is now controlled for arbitrary Schwartz switching on compact massive packets.
+* Assemble the remaining forward fourth-order vertex/self, vacuum-polarization, and sector groups, and extend to noncompact massive packets. The exchange-only group and the full Hermitian part are controlled for arbitrary Schwartz switching on compact massive packets; sector/profile terms still need a stronger forward radiative bound.
 * Extend the two-loop self-ray matching to an arbitrary-loop mass/defect forest and embed the ray forest into the full renormalized hard/soft decomposition.
 * Extend profile covariance and the BRST-current estimates beyond the controlled channel and regular-core graph classes.
 * Use the exact causal variation recursion to seek an all-order integrable bound, especially for mass-normalized one-electron late clusters and growing relative offsets.
