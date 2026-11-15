@@ -8,7 +8,7 @@ d=1-v_0+\sum_{h\geq2}(h-1)v_h.
 
 The mass-value zero of each ordinary \(h=0\) block restores one power, so every proper soft face has degree at least one. A microscopic-minus-ray defect needs more: subtract through degree one from a hard two-fermion defect, through degree zero from its one-current defect, and nothing from a hard block with at least two soft photon ports. These are exactly the degrees that give an additional soft power.
 
-The result below is a conditional forest power theorem and an explicit contraction algorithm for arbitrary proper photon-chord words, including nested and rainbow words. It determines the bounds supplied by a completed mass/defect forest. It does **not** infer an all-order microscopic matching theorem from the Gaussian comparator. The full local-jet and mixed-branch closure of that induction remains a separate requirement. All derivations await independent review.
+The result below gives the forest count and contraction algorithm for arbitrary proper photon-chord words, including nested and rainbow words. The analytic input is supplied by [self-ray-analytic.md](self-ray-analytic.md), the local-jet closure by [self-jet-induction.md](self-jet-induction.md), and the mixed reconstruction by [self-ray-all-order.md](self-ray-all-order.md), within their common regular-hard-core chord class. The improved block estimate is positive-energy projected; a complementary port instead uses its adjoining propagator gain, as specified below. No all-order conclusion for the full QED expansion follows from the Gaussian comparator or the count alone. All derivations await independent review.
 
 ## Graph class and analytic input
 
@@ -119,7 +119,7 @@ The resulting bound is consistent with, but more local than, the independent-inj
 
 ## Which defect jet must be subtracted
 
-Let \(\Delta H_{h,R}\) be a hard microscopic-minus-linear-ray defect, after its lower counterterm and defect-jet placements have been retained. A telescoping difference of an exact propagator, Dirac numerator, or complementary energy projector supplies one recoil power at a hard scale. For a comparable hard block the candidate degree is therefore
+Let \(\Delta H_{h,R}\) be the positive-energy projected hard microscopic-minus-linear-ray defect, after its lower counterterm and defect-jet placements have been retained. A telescoping difference of an exact propagator or projected Dirac residue supplies one recoil power at a hard scale. For a comparable hard block the degree is
 
 \[
 \partial_u^j\Delta H_{h,R}
@@ -127,7 +127,7 @@ Let \(\Delta H_{h,R}\) be a hard microscopic-minus-linear-ray defect, after its 
 \tag{6}
 \]
 
-Equation (6) is established at the elementary one-hard-loop level in [the two-loop defect calculation](self-ray-matching.md). At higher order it is an inductive bound for the defect after its lower forests; it must not be asserted for an unsubtracted full microscopic block.
+Equation (6) is established at one hard loop in [the two-loop defect calculation](self-ray-matching.md), and at higher chord orders after full energy integration in [the analytic induction](self-ray-analytic.md). It is not a bound for an unsubtracted full microscopic block. In particular, \(\gamma_\mu P\gamma^\mu=P+3(1-P)\) already leaves a canonical complementary block at one loop. Such a port uses the ordinary full-matrix estimate and gains its additional softer power from \(S_F(p+\ell)(1-P)\), or is killed by an external on-shell projector. For a self block its full-matrix mass zero must also be retained. The improved quotient count therefore applies to the completed physical contraction, not to a bare complementary matrix block.
 
 The minimal useful Taylor degrees are
 
@@ -247,11 +247,11 @@ in independent normalized injections can therefore leave a finite switching-depe
 
 Likewise an unremoved scalar \(\Delta M\) in (12) is a relevant ray potential. Its integral extends along the whole switched half-line and can carry an inverse switching power. It is not an endpoint field redefinition. The local algebra records it explicitly rather than assuming that a constant-coupling mass condition has already canceled every switched placement.
 
-## Largest result and missing induction
+## Result and scope
 
-The unconditional new content is the quotient count (1)–(2), its mass-forest correction (5), the minimal self/current Taylor degrees, and the degree-two implication (7) for a completed defect forest. Under the explicitly stated lower-forest and local-jet closure hypotheses, (8)–(10) give the needed positive smallest-scale bound and a vanishing serial remainder for arbitrary proper chord words. Disjoint proper blocks can then be composed using independent cumulative serial totals.
+The quotient count (1)–(2), its mass-forest correction (5), the minimal self/current Taylor degrees, and the degree-two implication (7) give the stated positive smallest-scale estimate. The companion analytic and jet-induction notes supply the required lower-forest hypotheses in the proper chord class, with complementary ports handled only after attachment. Disjoint proper blocks can then be composed using independent cumulative serial totals.
 
-This does not complete the all-order self-ray matching. The remaining step is to show that the actual arbitrary-color microscopic/mixed/Weyl/counterterm group is closed under precisely this defect forest and that its addbacks satisfy (12) at each order. In a harder mixed placement, recoil of the hard color alone supplies its hard scale, not the smallest scale. The complete softer self-reference must first be subtracted and later added back, with its nonzero finite Gaussian phase retained, as done explicitly at two loops in [self-ray-matching.md](self-ray-matching.md). Completed hard microscopic clusters interleaved with those mixed endpoints require the full local-jet conjugation, not a separate exponentiation of proper self energies.
+The count alone does not complete self-ray matching. The required arbitrary-color microscopic/mixed/Weyl/counterterm closure is supplied separately by [the colored reconstruction](self-ray-all-order.md). In a harder mixed placement, recoil of the hard color alone supplies its hard scale, not the smallest scale. The complete softer self-reference is subtracted and later added back, with its nonzero finite Gaussian phase retained. Completed hard microscopic clusters interleaved with mixed endpoints require the full local-jet conjugation, not a separate exponentiation of proper self energies.
 
 The estimates here apply to a regular hard core and compact independent scale tests. They make no claim about arbitrary singular hard embeddings, forward recoil, the full BRST insertion, or the complete three-clause QED conjecture.
 
