@@ -15,22 +15,34 @@ The entry was read in full at the start of this exploration on 2026-11-15. The r
 | [One soft boundary](one-soft-boundary.md) | Pole-inclusive exact-minus-eikonal estimate, including \(k\sim\epsilon\) | Distinct timelike velocities, independent compact switching injections, smooth hard test |
 | [One soft tail](one-soft-tail.md) | Extension of the model estimate to Schwartz switching tests | Hard-factor derivatives must have polynomial growth; distinct compact velocities and independent injections remain required |
 | [Virtual matching](virtual-matching.md) | Initial separated-ray reduction, finite Gaussian cross phase, and explicit same-ray pinch | Its restricted matching gaps are subsequently addressed by the pair, self-energy, and assembly notes |
-| [Fourth-order assembly](fourth-order-assembly.md) | Actual fourth-order adiabatic form limit in the generic two-electron channel | Compact generic external support, compact Fourier switching, low-order normalization; full \(\mathcal D_2\) and all-order claims remain open |
+| [Fourth-order assembly](fourth-order-assembly.md) | Actual fourth-order adiabatic form limit in the generic two-electron channel | Compact generic external support and low-order normalization; arbitrary Schwartz profile/switching and allowed sector |
+| [Fourth-order channel covariance](profile-fourth-order-channel.md) | Complete fifteen-term profile identity and one-sided radiative limits | Initial compact-Fourier proof, extended in the next record |
+| [Profile tail](profile-fourth-order-tail.md) | Fourth-order covariance with arbitrary Schwartz profiles and switching | Generic compact two-electron channel; no global operator claim |
 | [Hard complement](fourth-order-hard.md) | Smooth primitive hard-loop dependence on switching after local UV extension | Generic compact physical support, soft tips removed |
 | [Distinct-ray pair](fourth-order-pair.md) | Actual microscopic/mixed/dressing pair matching and finite limit | Distinct rays; same-ray part supplied by the next record |
 | [Self-energy](self-energy.md) | Revised-convention spectral coefficient and finite self/Weyl cancellation | Local self-ray group with compact Fourier switching and smooth hard attachment |
+| [Self-energy tail](self-energy-tail.md) | Uniform serial-symbol and Weyl comparison for arbitrary Schwartz switching | Compact separated massive data and regular hard attachment remain required |
 | [Self-phase midpoint](self-phase-midpoint.md) | Exact midpoint endpoint limit and failure of a naive unshifted subtraction | Reference-current calculation, not an alternative EG normalization |
 | [Two-soft forest](two-soft-forest.md) | Exact scalar two-ray forest identity and pole-inclusive two-scale bound | Compact switching injections and smooth common hard factor; actual QED matching remains open |
+| [Two-soft Dirac group](two-soft-dirac.md) | Exact gamma-chain recoil and complete colored two-outgoing-ray matching | Local selected order-six group, compact switching and regular Born core |
+| [Many-ray pinch](many-ray-pinch.md) | Arbitrary-finite-graph denominator bound through nested and inner scales | Distinct physical rays, actual branch structure, independent compact injections |
+| [All-order ray forest](all-order-ray-forest.md) | Complete non-self attachment-group cancellation with a gain in every nested scale | Fixed regular hard core, compact selected momenta/injections; not the full QED expansion |
+| [Massive domain tail](domain-tail.md) | Polynomial no-pinch constants and a flatness estimate absorbing inverse separation powers | Extends controlled denominator families; hard/complementary-region bounds remain required |
+| [Forward angular operator](forward-angular.md) | Exact harmonic spectrum and all finite powers of the diagonal-subtracted angular kernel | Does not identify the complete fourth-order coefficient with its square |
+| [Forward exchange](forward-exchange.md) | Actual cut constraints, attachment sum, and comparable-scale recoil | Complete forward fourth-order result remains open |
+| [Forward nested scale](forward-nested.md) | Transported soft projection and smaller-scale gain for the constrained double-exchange forest | Compact switching tests; other forward graph groups and radiative cut terms remain open |
 | [Causal remainder](causal-remainder.md) | Exact switching-variation recursion and late-cluster classification | All-order integrable-defect estimate not established |
 | [BRST](brst.md) | Exact commutator, intertwiner invariance, and free ghost timelike decay | Complete dressed microscopic-current estimate still missing |
+| [BRST contact](brst-contact.md) | Hard marked-current residue gap and sharp radial contact exclusion criterion | Conditional distribution theorem, not a QED counterexample |
+| [BRST ray power](brst-ray-power.md) | Polylogarithmic marked-current bound and vanishing derivative term at every fixed order | Regular-core distinct-ray graph class; self-ray and hard singularities excluded |
 
 ## Current calculation
 
 The original fourth-order matching target is now assembled on the restricted support class in [the fourth-order result](fourth-order-assembly.md). The next calculations are:
 
-* Extend the restricted fourth-order result to arbitrary Schwartz switching tails and then to the external regions excluded by the generic support assumptions.
-* Match the explicit two-soft forest kernel to the actual QED numerator and mixed-modifier expansion, and treat same-ray and overlapping soft groups.
-* Control the remaining one-sided third-order terms in fourth-order profile covariance. The second-order coefficient between two moving first-order dressing vectors is now controlled on compact spectral pieces.
+* Extend the fourth-order result beyond the generic compact external support, especially forward self/vertex groups and the soft-forward radiative cut. Profile and switching tails are now controlled on the generic channel.
+* Complete mass-normalized same-ray multi-soft matching and embed the all-order regular ray forest into the full renormalized hard/soft decomposition.
+* Extend profile covariance and the BRST-current estimates beyond the controlled channel and regular-core graph classes.
 * Use the exact causal variation recursion to seek an all-order integrable bound, especially for mass-normalized one-electron late clusters and growing relative offsets.
 
 These are research targets, not additional assumptions in the authoritative proposition. The full three-clause all-order assertion remains unresolved. Earlier notes retain the gaps present when they were written; the assembly and this index identify the later results that close particular restricted gaps.
@@ -39,4 +51,4 @@ These are research targets, not additional assumptions in the authoritative prop
 
 Only this research unit and temporary paths are writable for this task. The old unit is read-only. No `AGENTS.md`, `AGENTS2.md`, authoritative input, or old-unit file was modified. Independent review was kept out of the initial exploration as directed by the entry; algebraic derivations and analytic estimates are recorded with their assumptions rather than promoted to a full theorem for QED.
 
-A bounded web search for all-order Duch/Dollard/adiabatic results did not supply an additional theorem usable here. The research conclusions above rely on the pinned local input and explicit derivations, not on an exhaustive new literature assessment.
+The initial bounded search for a matching all-order Duch/Dollard theorem supplied no such result. Additional primary mathematical and field-theory sources are cited in the derivations that use them. These targeted source checks are not an exhaustive new literature assessment of the conjecture.

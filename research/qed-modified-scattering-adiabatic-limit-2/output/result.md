@@ -41,7 +41,7 @@ A same-ray model has an explicit \(1/t\) pinch, with \(t=\epsilon/r\), so the di
 
 ## Fourth order on generic electron packets
 
-The [fourth-order assembly](../work/fourth-order-assembly.md) gives an actual switching-independent limit between compact two-electron packets with all four velocities separated and both forward exchange channels excluded. It allows every profile and sector input, uses a scheme satisfying the stated low-order vacuum/photon conditions and the revised electron mass normalization, and currently restricts switching functions to compact Fourier support. It does not cover all particle contents or the full \(\mathcal D_2\) domain.
+The [fourth-order assembly](../work/fourth-order-assembly.md) gives an actual switching-independent limit between compact two-electron packets with all four velocities separated and both forward exchange channels excluded. It allows every profile, switching function, and sector input, and uses a scheme satisfying the stated low-order vacuum/photon conditions and the revised electron mass normalization. The [self-ray tail estimate](../work/self-energy-tail.md) removes the earlier compact-Fourier switching restriction. This does not cover all particle contents or the full \(\mathcal D_2\) domain.
 
 The derivation combines four pieces:
 
@@ -52,11 +52,23 @@ The derivation combines four pieces:
 
 The [midpoint phase calculation](../work/self-phase-midpoint.md) records a useful failed shortcut: a naive unshifted subtraction of a smeared ray's self phase can create finite switching-shape dependence. The self-ray proof instead compares mass-normalized causal symbols; it does not alter the prescribed modifier.
 
+The actual fourth-order profile covariance identity is also established on this channel, with the same scheme for both profiles. The [coefficient calculation](../work/profile-fourth-order-channel.md) accounts for all fifteen terms of the exact cutoff identity. Its [tail extension](../work/profile-fourth-order-tail.md) covers arbitrary Schwartz profiles and switching functions by controlling the massive-dependent relative photon modes and the Born photon-spectator contraction. No global third- or fourth-order operator limit is assumed.
+
 ## Route beyond one soft photon
 
-The [two-soft forest calculation](../work/two-soft-forest.md) derives an exact inclusion–exclusion remainder for a scalar two-ray kernel with four independent switching injections. In ordered scales \(|k_1|\sim tr\), \(|k_2|\sim r\), its double-shell contribution is \(O(tr)\), including cumulative propagator poles and the switching boundary. This controls singly-soft and jointly-soft regions for that kernel. Actual QED numerator and modifier matching, same-ray groups, and unrestricted switching tails at this level remain open.
+The [two-soft forest calculation](../work/two-soft-forest.md) derives an exact inclusion–exclusion remainder for a scalar two-ray kernel with four independent switching injections. In ordered scales \(|k_1|\sim tr\), \(|k_2|\sim r\), its double-shell contribution is \(O(tr)\), including cumulative propagator poles and the switching boundary. The [Dirac extension](../work/two-soft-dirac.md) retains gamma ordering and hard recoil and matches the complete two-colored-photon group joining two outgoing rays, including mixed Wightman and Coulomb terms. This is one local order-\(e^6\) group with compact switching tests, not the complete sixth-order coefficient.
+
+The [many-ray denominator lemma](../work/many-ray-pinch.md) applies to any fixed finite number of photons joining distinct rays, with only same-side velocity separation. It covers nested scales, incoming and outgoing prescriptions, actual mixed branches, independent compact switching injections, and inner photon origins. A geometric argument excludes the relevant conormal pinch and gives uniform distribution seminorm bounds.
+
+The [all-order ray forest](../work/all-order-ray-forest.md) supplies the corresponding infrared gains for the complete non-self attachment group on a fixed regular hard kernel. It derives the soft-subset projection from the ordered Dirac chains, subtracts the unintegrated Gaussian reference, and obtains a positive power of every nested scale. This is an arbitrary-finite-order local group theorem with compact selected momenta and switching tests. It does not cover self-ray loops, singular hard kernels, arbitrary hard momentum-delta embeddings, or the complete sector and external-particle expansion.
+
+The [massive-domain estimate](../work/domain-tail.md) makes the denominator constants polynomial in massive energy and inverse same-side separation. A normal Taylor estimate shows that the prescribed \(\mathcal D_2\) wave functions absorb every such power, even without a uniform width of their zero neighborhood. This extends the controlled normalized denominator families; a full scattering extension still needs bounds for the hard factors and the complement of the parameter-dependent soft region.
 
 A different [causal deformation route](../work/causal-remainder.md) gives an exact marked-vertex recursion, including quadratic density terms. Its stationary-phase calculation identifies the marginal late clusters: on compact \(\mathcal D_2\) packets, regular bounded clusters with multiple active massive particles on either side decay rapidly, but a one-electron bilocal cluster can retain a \(t^{-3}\) term. Thus the free one-current asymptote alone cannot supply an all-order Cook estimate.
+
+## Forward region
+
+The [forward angular operator](../work/forward-angular.md), with its diagonal value subtracted, has spherical-harmonic eigenvalues \(-4\pi H_\ell\). All finite powers act continuously on smooth angular packets. The [microscopic forward analysis](../work/forward-exchange.md) retains the actual mass-shell constraints, identifies the double-exchange attachment identity, and controls comparable-scale recoil. Its [nested-scale refinement](../work/forward-nested.md) retains the transported outgoing momentum and obtains the smaller-scale gain for the constrained two-exchange forest. The complete modified second-order cut is finite by the known strong limit. Other forward graph groups and the required soft-forward radiative estimate remain unresolved; the angular operator is not asserted to equal the full fourth-order answer.
 
 ## BRST reduction
 
@@ -64,10 +76,12 @@ The explicit revised oscillator conventions give an exact cutoff identity expres
 
 An external radial-angular Schwartz ghost packet decays as \(t^{-2}\) along a massive trajectory, including packets nonzero at zero photon energy. This proves uniform form bounds for isolated half-line and sector ghost insertions. Their actual derivative-switching versions are \(O(\epsilon)\), improving to \(O(\epsilon^2(1+|\log\epsilon|))\) for even switching on compact velocity sets. See the [BRST derivation](../work/brst.md).
 
-The unresolved estimate concerns the complete dressed microscopic-current bracket. Its coefficients must be \(o(\epsilon^{-1})\) as forms. The free ghost decay estimate does not alone control products with cutoff-dependent scattering coefficients.
+The [marked ray power bound](../work/brst-ray-power.md) gives \(O((1+|\log\epsilon|)^N)\) for a ghost insertion in the specified smooth-core, distinct-ray attachment class with \(N\) paired soft photons. The actual derivative source supplies an additional \(\epsilon\), so its BRST remainder vanishes. This estimate includes the tested ghost's zero-energy region and allowed sector-velocity coincidences; microscopic self-ray and singular hard subgraphs remain excluded.
+
+For the full series, the [contact analysis](../work/brst-contact.md) identifies two missing statements: exclusion of degree-\(-1\) marked-current residues at nonzero ghost momentum, and a radial scaling bound excluding zero-energy derivative-delta contacts. Existence of the unmarked scattering-form limit and the Ward identity alone do not supply either statement. The complete dressed microscopic-current estimate is still unproved.
 
 ## Remaining advance
 
-The next constructive targets are to extend the restricted fourth-order result through its remaining support and switching restrictions, and to match the two-soft forest subtraction to the actual higher-order QED/Dollard expansion. Forward hard singularities, unrestricted external momentum tails, same-ray multi-soft groups, and overlapping regions require additional work. The causal recursion offers a complementary route to a uniform all-order estimate.
+The next constructive targets are the remaining forward/external-momentum regions, mass-normalized same-ray multi-soft groups, and attachment of the regular ray forest to general renormalized hard subgraphs. The common smooth-core and fixed-ray-parameter hypotheses must be discharged rather than assumed for the full QED coefficient. The causal recursion offers a complementary route to a uniform all-order estimate.
 
 An all-order conclusion still requires one consistent scheme, the complete soft-region estimates at every order, passage through profile boundary layers, and the dressed-current BRST estimate. The known first- and second-order theorem and the partial results here do not establish that conclusion. The [work record](../work/README.md) identifies the available derivations and the next calculations.

@@ -1,6 +1,6 @@
 # Fourth-order limit on generic four-electron packets
 
-The fourth-order modified scattering form has a switching-independent adiabatic limit between compact two-electron packets supported away from every same-side coincidence and every forward incoming–outgoing transfer, for switching functions of compact Fourier support. The result combines the microscopic hard complement, distinct-ray soft groups, mass-normalized same-ray groups, and sector conjugation. It concerns this particle channel and support class; it is not the full fourth-order statement on \(\mathcal D_2\), and it does not decide the all-order proposition.
+The fourth-order modified scattering form has a switching-independent adiabatic limit between compact two-electron packets supported away from every same-side coincidence and every forward incoming–outgoing transfer, for every allowed Schwartz switching function. The result combines the microscopic hard complement, distinct-ray soft groups, mass-normalized same-ray groups, and sector conjugation. It concerns this particle channel and support class; it is not the full fourth-order statement on \(\mathcal D_2\), and it does not decide the all-order proposition.
 
 This is the research team's synthesis of the linked derivations, **awaiting independent review**. No separate independent review has been performed.
 
@@ -15,7 +15,7 @@ Let \(\Psi_{\rm in}\) and \(\Psi_{\rm out}\) have two electrons and no photons o
 
 and for the other incoming–outgoing transfers obtained by exchanging the labels. The outgoing same-side pair is also separated. Such supports can be chosen around an ordinary nonforward elastic Møller configuration and are compatible with fermionic antisymmetrization. No exact conservation relation is imposed on a wave function; the full momentum delta is retained and tested.
 
-Fix any allowed real Schwartz profile \(\eta\), any sector input from the proposition, and a real Schwartz \(g\) with \(g(0)=1\) and \(\widetilde g\in C_c^\infty\). Use a scheme satisfying A.1–A.10 and the known second-order vacuum and photon normalization conditions, together with zero on-shell electron mass correction in the revised Dirac convention. The latter is \(c_1=0\) in [the direct self-energy calculation](self-energy.md); the printed reference logarithmic matrix is not substituted for that revised calculation.
+Fix any allowed real Schwartz profile \(\eta\), any sector input from the proposition, and a real Schwartz \(g\) with \(g(0)=1\). Use a scheme satisfying A.1–A.10 and the known second-order vacuum and photon normalization conditions, together with zero on-shell electron mass correction in the revised Dirac convention. The latter is \(c_1=0\) in [the direct self-energy calculation](self-energy.md); the printed reference logarithmic matrix is not substituted for that revised calculation.
 
 Under these assumptions,
 
@@ -25,11 +25,11 @@ Under these assumptions,
 \tag{1}
 \]
 
-exists and is the same for every switching function in the stated compact-Fourier class. Its value may depend on the profile, sector, and permitted finite normalization constants. The theorem asserts convergence, not an explicit closed formula for that value.
+exists and is the same for every allowed switching function. Its value may depend on the profile, sector, and permitted finite normalization constants. The theorem asserts convergence, not an explicit closed formula for that value.
 
 ## Exhaustion of the coefficient
 
-The modifiers preserve every massive momentum. A microscopic term that leaves an electron as a spectator therefore cannot meet these supports when the switching momenta are sufficiently small. Compact Fourier support makes that exclusion exact for sufficiently small \(\epsilon\).
+The modifiers preserve every massive momentum. A microscopic term that leaves an electron as a spectator therefore cannot meet these supports when the actual switching momenta are sufficiently small. First localize those momenta to a fixed neighborhood of zero. The exclusion is exact there; its complement is \(O(\epsilon^N)\) for every fixed \(N\) by tempered-distribution localization. This argument applies to arbitrary Schwartz switching, as detailed in [the self-energy tail extension](self-energy-tail.md).
 
 For the sector-free product \(A_\epsilon=D_{o,\epsilon}S^T(g_\epsilon)D_{i,\epsilon}\), the surviving fourth-order terms are consequently:
 
@@ -53,7 +53,7 @@ For a box, partition the loop integral into disjoint soft neighborhoods of its t
 | Primitive hard complement and local hard counterterm | Propagator intersections are transverse away from the removed tips and physical threshold; ultraviolet subtraction gives summable dyadic tails and smooth switching dependence | [Hard complement](fourth-order-hard.md) |
 | Soft photon with two distinct external rays | Exact Dirac endpoint reduction and Gaussian matching include microscopic Feynman, mixed Wightman, Weyl, and Coulomb terms; their reference leaves a finite advanced cross phase | [Distinct-ray matching](fourth-order-pair.md) |
 | Remainder of the distinct-ray replacement | Exact-minus-eikonal kernel gains one soft power, including all poles and \(|k|\sim\epsilon\); hard delta shift is controlled after massive testing | [One-soft estimate](one-soft-boundary.md), [switching tail](one-soft-tail.md) |
-| Same-ray external self-energy and its mixed/Weyl terms | Mass normalization allows hard-factor freezing; the full causal threshold symbol matches a half-ray spectral model whose real and finite switching-dependent parts cancel exactly | [Self-ray group](self-energy.md) |
+| Same-ray external self-energy and its mixed/Weyl terms | Mass normalization allows hard-factor freezing; the full causal threshold symbol matches a half-ray spectral model whose real and finite switching-dependent parts cancel exactly; uniform Schwartz estimates remove the insertion-tail restriction | [Self-ray group](self-energy.md), [switching tail](self-energy-tail.md) |
 
 The distinct-ray proof uses formal labels on ray endpoints. Coefficients with two different labels and coefficients with one repeated label partition the soft photon contractions. Thus the pair and self groups do not count the same term twice. The two possible soft corners of a box are covered by the disjoint momentum partition, with the original graph weight retained. Direct and exchange Born pairings carry their original fermion signs throughout.
 
@@ -79,7 +79,7 @@ At order four,
 \tag{2}
 \]
 
-On the present support, the final term and the non-Born components of the double commutator leave a massive spectator and vanish. The hard Born component commutes with \(r_\epsilon\): it has no active photon and preserves total charge, while the sector's massive dependence is only through that charge. Photon spectator terms in this component give the same commutation. The only sector correction left to control is the single commutator with the radiative third-order coefficient.
+On the present support and after actual-injection localization, the final term and the non-Born components of the double commutator leave a massive spectator and vanish. The localized-away part tends to zero superpolynomially. The hard Born component commutes with \(r_\epsilon\): it has no active photon and preserves total charge, while the sector's massive dependence is only through that charge. Photon spectator terms in this component give the same commutation. The only sector correction left to control is the single commutator with the radiative third-order coefficient.
 
 The [uniform radiative estimate](radiative-uniform.md) controls this term before taking any limit. After massive testing, the complete emitted or absorbed one-photon coefficient of \(A_\epsilon^{[3]}\) is bounded by a constant at small photon energy, uniformly in \(\epsilon\). Its microscopic and dressing eikonal denominators have the same boundary prescription and opposite coefficients; their paired numerator is a smooth first-order difference in \(k-q_{\rm soft}\). Thus the estimate includes the inner region and is stronger than separate \(C/(r+\epsilon)\) bounds on the uncancelled terms.
 
@@ -94,8 +94,10 @@ The inner region \(r\lesssim\epsilon\) contributes \(O(\epsilon)\); fixed nonzer
 
 ## Boundary of the result
 
-The support assumptions are materially stronger than \(\mathcal D_2\). They exclude cross-channel equal velocities and forward transfer, not merely same-side coincidence. The proof treats two-electron external states with no photons or ghosts, and only a single perturbative order. Compact Fourier support for switching is retained because the complete self-ray argument has not yet been extended uniformly to arbitrary switching tails.
+The support assumptions are materially stronger than \(\mathcal D_2\). They exclude cross-channel equal velocities and forward transfer, not merely same-side coincidence. The proof treats two-electron external states with no photons or ghosts, and only a single perturbative order. The [uniform self-ray tail estimate](self-energy-tail.md) removes the earlier compact-Fourier switching restriction without changing these external-state restrictions.
 
 No full fourth-order profile covariance or BRST identity follows solely from (1). Those identities involve other particle contents when their intertwiners or charges act on the test vectors. The broader estimates in the unit give routes toward some of those terms, but are not silently included in this theorem.
 
-The next extension should address either the remaining forward/external-momentum regions and switching tails at order four, or the actual QED realization of the [two-soft forest kernel](two-soft-forest.md). At all orders a single scheme, all soft regions, profile boundary layers, and the dressed BRST-current estimate still require a unified argument.
+The subsequent [channel covariance calculation](profile-fourth-order-channel.md) and its [Schwartz-tail extension](profile-fourth-order-tail.md) prove the actual fourth-order profile identity on this same generic external channel, for arbitrary allowed profiles and switching. That conclusion uses additional radiative and relative-mode estimates, not existence alone.
+
+The next extension should address either the remaining forward/external-momentum regions at order four, or the actual QED realization of the [two-soft forest kernel](two-soft-forest.md). At all orders a single scheme, all soft regions, profile boundary layers, and the dressed BRST-current estimate still require a unified argument.
