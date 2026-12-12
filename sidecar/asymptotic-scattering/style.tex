@@ -33,11 +33,19 @@
   \IfFileExists{yurie-thm.sty}{\usepackage{yurie-thm}}{\def\PortableTheorem{}}
 \fi
 \ifdefined\PortableTheorem
+  \usepackage{aliascnt}
+  \newtheoremstyle{reviewmath}{\parskip}{\parskip}{\itshape}{}{\bfseries}{.}{ }{}
+  \newtheoremstyle{reviewnote}{\parskip}{\parskip}{\normalfont}{}{\bfseries}{.}{ }{}
+  \theoremstyle{reviewmath}
   \newtheorem{definition}{Definition}[section]
-  \newtheorem{theorem}[definition]{Theorem}
-  \newtheorem{lemma}[definition]{Lemma}
-  \newtheorem{statement}[definition]{Statement}
-  \theoremstyle{remark}
+  \newcommand{\SharedTheorem}[2]{%
+    \newaliascnt{#1}{definition}%
+    \newtheorem{#1}[#1]{#2}%
+    \aliascntresetthe{#1}}
+  \SharedTheorem{theorem}{Theorem}
+  \SharedTheorem{lemma}{Lemma}
+  \SharedTheorem{statement}{Statement}
+  \theoremstyle{reviewnote}
   \newtheorem*{remark}{Remark}
   \newtheorem*{fact}{Fact}
   \theoremstyle{plain}
