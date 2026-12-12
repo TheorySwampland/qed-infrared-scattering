@@ -1,0 +1,51 @@
+\Opener{Mathematical physics \enspace / \enspace Scattering theory}
+\kicker{Abstract}In four-dimensional perturbative QED with a massive electron, the two half-line photon clouds of a charged particle are separately sensitive to the switching radius. We give a proposed all-order proof that varying the switch in the entire Dollard-modified series yields an integrable error. On a uniform test domain the profile intertwiners act coefficientwise, even when the separation of massive momenta tends to zero at infinity. A simultaneous causal normalization fixes neutral low-momentum terms and one mass value on the charged line. The proof compares the remote timelike evolution with a Gaussian on particle trajectories. Away from these trajectories it uses photon estimates at fixed total momentum and a common dilation of long massive cuts. We obtain a candidate construction of switching-independent forms, their profile covariance and descent to the free BRST quotient for the specified graded Wick convention. No summation of the perturbation series is used.
+
+\kicker{Scope}This manuscript presents a proof for scrutiny. The all-order conclusion has not been independently certified. The model, the domain and the signs are fixed in Section~\ref{sec:proof}. Theorem~\ref{thm:domain} can be read independently of the large-distance estimates.
+
+\begingroup
+\setlength{\parskip}{0pt}
+\tableofcontents
+\endgroup
+\clearpage
+
+\shorttitle{The scattering problem}
+\section{The problem and the argument}\label{sec:introduction}
+
+A photon of energy comparable to the inverse duration of an experiment can resolve the way the interaction is switched off. In a scattering problem with a charged external line, sending that duration to infinity also changes the photon cloud that belongs to the external state. A limit of the microscopic amplitude by itself would miss this second dependence. The relevant comparison varies the microscopic coupling and the two asymptotic couplings together. There is a fourth variation when a reference charge distribution is used to specify the sector.
+
+The starting point is the modification of asymptotic dynamics for the Coulomb interaction by Dollard~\cite{dollard} and its application to QED by Kulish and Faddeev~\cite{kf}. Duch~\cite{duch} formulates such a comparison for the switched Bogoliubov series in causal perturbation theory~\cite{eg}. His Conjecture~5.12 treats scattering and interacting fields. Theorem~6.1 treats the first two scattering orders in the conventions of that paper, with additional normalization at second order. The review~\cite[Sections~4.3 and~5]{review} describes the all-order problem.
+
+We study the scattering question in the version of 16 November 2026 of Problem~109 in the Theoretical Physics Research Atlas~\cite{atlas}. Three choices matter. First, the open set around coincident massive momenta must work for every massless variable. Second, the incoming and outgoing cutoff Coulomb exponents have equal signs, while the corresponding relative exponents have opposite signs. Third, extracting odd fields from different Wick monomials carries the signs of the free product at separated points. We specify the convention in (S1) and test it on a product of two even bilinears. These choices define the statement addressed here. Equivalence with the full domain or every printed convention in~\cite{duch} is left open.
+
+\subsection{What has to decay}
+
+Write $M_{\eta}(g_{R})$ for the modified series, $g_{R}(x)=g(x/R)$ and $R>1$. Fix the sector, a profile $\eta$, an order $n$ and two test packets. The quantity to estimate is
+\begin{equation*}
+  \left.\frac{d}{dz}\right|_{z=0}
+  \bigl(\Psi\mid [e^{n}] M_{\eta}(g_{R}+z h_{R})\Psi'\bigr),
+  \qquad g(0)=1,\qquad h(0)=0 .
+\end{equation*}
+The proposed bound is $O(R^{-\gamma})$ for some $\gamma>0$, locally uniform in the sense of bounded Schwartz families of $g,h$. Choosing $h(y)=-y\cdot\partial g(y)$ differentiates in $\log R$. Choosing $h=g_{1}-g_{0}$ and interpolating the base point between the two switches tests independence of the switch. Thus a single estimate supplies both assertions. It does not compare two profiles. Such a comparison requires a separate estimate on packets which themselves depend on $R$.
+
+An unmodified charged line already illustrates the distinction. Let $w=(1,\beta)$ with $|\beta|<1$ and $g_{w}(u)=g(uw)$. The leading second-order term before dressing contains
+\begin{equation*}
+  \frac{w^{2}}{2}\int_{H_{0}}\bigl|\widetilde{g}_{w}(w\cdot K)\bigr|^{2}\,d\mu_{0}(K)
+  =\frac{1}{8\pi^{2}}\int_{0}^{\infty}u\bigl|\widetilde{g}_{w}(u)\bigr|^{2}\,du .
+  \tag{I1}
+\end{equation*}
+Here the tilde on $g_{w}$ is the one-dimensional Fourier transform. The angular integral of $w^{2}/(1-\beta\cdot\omega)^{2}$ is $4\pi$. The right side is scale invariant but changes with the shape of $g_{w}$. Section~\ref{sec:check} derives this term from the line estimate and computes the finite commutator that survives its cancellation.
+
+\subsection{How the estimates fit together}
+
+The local construction and the large-distance comparison use different inductions. At a fixed number of vertices the causal cuts that determine the low-momentum coefficients involve strictly fewer vertices. This permits a normalization of the neutral kernels before the finite mass value on a charged line is fixed. Conversely the scaling limit of that line determines the Gaussian against which the microscopic evolution has to be compared. Sections~\ref{sec:neutral}--\ref{sec:scheme} give the joint induction. Adjustments independent of the external experiment are essential here.
+
+For the large-distance analysis one cannot assume regular angular dependence of intermediate photons. The two successive resolutions of total four-momentum in Sections~\ref{sec:photon-norm} and~\ref{sec:photon} allow the energy transfers at a cut to have wider supports than the total transfer of the parent block. The estimate keeps the metric contractions until the Ward cancellation. When a long massive cut occurs, taking an absolute value at that stage would erase the oscillation needed in Section~\ref{sec:position}. Those terms are carried with their original phases. A dilation then suppresses them because the massive phases crossing ordered groups have the same sign.
+
+The last comparison is one-sided. The output of a remote timelike factor is an input to what remains, so its error must be small in the finitely many seminorms used there. Section~\ref{sec:timelike} identifies the leading action on such a packet. Section~\ref{sec:limit} differentiates the relative product and treats the sector commutator as an insertion of a classical field. The BRST identity has a different source of smallness. Current conservation cancels its endpoint terms at finite cutoff, leaving an explicit derivative of the switch.
+
+\subsection{Relation to other infrared limits}
+
+The weak adiabatic limit of vacuum Wightman and Green functions~\cite{weak} provides a precedent for the use of causal splitting and low-momentum normalization. Testing between charged packets also requires estimates at the massive shell. White-noise constructions~\cite{white} use Hida operators or generalized scattering operators. To apply those conclusions here one would need an identification with the prescribed finite-cutoff kernels on the domain below.
+
+Memory and asymptotic algebras give another formulation of infrared-finite scattering~\cite{psw,ps}. Other comparisons concern extra soft radiation~\cite{ct}, inclusive quantities~\cite{fs}, the coherent-state generating functional with dressed boundary conditions~\cite{ammon}, and nonrelativistic Coulomb scattering~\cite{pu}. They address different observables, dynamics or prescriptions for the asymptotic states. We make no identification between any of these quantities and the coefficients constructed here.

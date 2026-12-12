@@ -1,0 +1,293 @@
+\partbreak
+\shorttitle{Large spacetime regions}
+\section[Wave packets and exterior vertices]{Estimates for wave packets and exterior vertices}\label{sec:position}
+
+We combine the \hyperref[sec:line]{mass-shell estimate for one charged line} with the \hyperref[sec:photon]{neutral block decomposition} in a matrix element of a single time-ordered product. Distinct vertices may carry different switches, and the packet variables may be entangled. We use two resolutions in position space. The coarser one orders the factors and determines the number of terms in the final bound. The finer one detects rapid decay. Its potentially much larger number of terms enters only the estimate of the discarded contributions.
+
+\subsection[Packet bounds]{Packet bounds and the three estimates}\label{sec:position:bounds-to-prove}
+
+Use the \hyperref[sec:scheme]{scheme constructed above}. Fix the number $n$ of vertices and the particle content on each side. We work with the finite-cutoff coefficient before taking an adiabatic limit. The photon slots, their sides and their particle labels may be specified. At a vertex with a specified free photon, A.5 leaves a current $J^{\mu}$ coupled to its wave, with unrestricted polarization. The two charged ends of a connected component with just one incoming and one outgoing charge are summed over all their possible slots as in (L1). This includes the possibility of both charged fields at the same vertex. An untouched spectator has a single integration between the two wave functions. The only fields on internal lines here are charged fields and photons. A ghost in the BRST calculation contributes an external wave.
+
+Set $R\geq 2$ and $t=R^{-1}$. For every external massless variable of energy $r$ allow the weight
+\begin{equation*}
+\mdmath{
+ w_{R}(r)=(r+t)^{-1}.
+}\tag{P1}
+\end{equation*}
+For clarity, write $P$ for the list of massive spatial momenta on one side and $d_{P}$ for the minimum of one and all pairwise distances in this list, as in \hyperref[sec:domain:a-multiplier-estimate-on-the-massive-shell]{(D3)}. For fewer than two momenta put $d_{P}=1$. For arbitrary nonnegative integers $N,q$ we require each wave function $F_{R}$ to satisfy
+\begin{equation*}
+\mdmath{
+ \left|\partial_{P}^{\alpha}\prod_{j}(r_{j}\partial_{r_{j}})^{\beta_{j}}
+             D_{\omega}F_{R}(P,r,\omega)\right|
+ \leq C\, d_{P}^{q}(1+|P|+|r|)^{-N}
+                     \prod_{j}w_{R}(r_{j}).
+}
+\end{equation*}
+The constant may depend on the displayed orders. Here $D_{\omega}$ is the identity except when angular regularity is expressly required, in which case we allow any fixed smooth tangential differential operator. We call these the packet bounds (P1). A fixed power of $1+\log R$ in each seminorm is harmless. Only finitely many seminorms enter any one estimate with prescribed accuracy. No boundary value on a Cartesian chart at the photon origin is used.
+
+Ordinary packets in $\mathcal{D}_{2}^{\mathrm{u}}$ and their images under finite coefficients of the cutoff modifiers have these bounds, including the angular ones. Indeed (D1) and (D3) absorb all the massive inverse separations, also after differentiating. In the Wick expansion of the modifiers use (D4) to assign one weight to each newly created variable. An annihilated variable meets at most one more weight. The rapid decrease at infinity and
+\begin{equation*}
+\mdmath{
+ \int_{0}^{1}\frac{r\,dr}{(r+t)^{2}}\leq \log(1+R)
+}
+\end{equation*}
+give the logarithmic cost of that shell integration. Each independent variable carries at most two weights throughout the expansion.
+
+Keep all free plane waves separate from the smooth joint spacetime test. Typically this test is a Schwartz function of the $x_{i}/R$. We also use localization at the dyadic radii of individual vertices. More precisely, on $|x_{i}|\asymp L_{i}\geq 1$, the position derivatives are measured as $L_{i}\partial_{x_{i}}$, with $L_{i}=1$ in the unit ball. We require uniform bounds on each fixed product of these derivatives with arbitrary decay in $\max_{i}|x_{i}|/R$. The small additional losses used for smooth cutoffs are quantified below. All estimates are multilinear bounds in finitely many test and packet seminorms. Norms of positions in inequalities are Euclidean.
+
+\begin{theorem}[Estimates for the unmodified pairing]
+Under the preceding hypotheses the following assertions hold at fixed order.
+\begin{enumerate}
+\item \emph{General bound.} For every $\kappa>0$ the paired coefficient is $O(R^{\kappa})$. The test need not be symmetric, and specified external photon attachments are allowed. The bound requires the full charged slot sum described above and makes no claim for an isolated fermion contraction. It requires no angular derivatives. In particular, if two original photons on the same side are restricted to an angle at most $\theta\leq 1$, the bound improves to $O(\theta R^{\kappa})$, with the same massive and radial bounds on that support. Angular derivatives of the restriction may be arbitrarily large.
+\item \emph{Exterior bound.} Suppose the joint test is symmetric in the interaction labels and vanishes unless at least one vertex satisfies
+\begin{equation*}
+\mdmath{
+ |x|\geq R^{1-c},\qquad |x^{0}|-|\vec{x}|\leq \tau |x|.
+}
+\end{equation*}
+Here $\tau$ is the small velocity margin chosen in Section~\ref{sec:position:choice-of-scales}. With the angular bounds in (P1), the coefficient is $O(R^{-\gamma})$ for some $\gamma>0$ whenever $c\geq 0$ is sufficiently small. The exterior includes the spacelike and near-null regions. Smooth transitions on the scale of the radius are allowed.
+\item \emph{A very soft marked leg.} Suppose an external photon wave at one specified active vertex obeys (P1) with arbitrary additional inverse powers of $1+r/t$. Its contribution is $O(R^{-\gamma'})$ for some $\gamma'>0$ if that vertex is exterior at any radius, or if $|x|\leq C R^{1-c}$ for any fixed sufficiently small $c>0$. This estimate requires neither symmetry nor angular derivatives. It permits arbitrary polarization and applies also to a prescribed insertion $t f(tx)J^{\mu}(x)$ for $f$ in a bounded Schwartz family.
+\end{enumerate}
+All positive powers may depend on the order and particle content.
+\end{theorem}
+
+To see the last representation, take $\xi$ smooth and supported in a fixed positive radial annulus, normalized by $\int \xi\,d\mu_{0}=1$. By homogeneity of the shell measure,
+\begin{equation*}
+\mdmath{
+ 1=\int d\mu_{0}(k)\, t^{-2}\xi(k/t).
+}
+\end{equation*}
+Use $t^{-1}\xi(k/t)e^{ik\cdot x}$ as the external wave on the outgoing side and put $e^{-ik\cdot x}$ in the smooth test together with $f(tx)$. The absorbed phase costs $O(t)$ per position derivative and $O(t|x|)$ for one radial Euler derivative. On the spatial truncation below, $r|x|=O(A)$ for this wave, so no high-frequency estimate is needed on the absorbed phase. This realizes the mark at the given slot without summing over the choice of a photon attachment.
+
+The proof first removes the timelike cells. It then suppresses the remaining long massive cuts by a common dilation. The \hyperref[sec:position:completion-of-the-general-estimate]{general bound}, the \hyperref[sec:position:a-soft-external-mark]{soft mark} and the \hyperref[sec:position:a-remote-exterior-cell]{exterior bound} follow in that order.
+
+\subsection[Choice of scales]{Choice of scales}\label{sec:position:choice-of-scales}
+
+In the main estimates put
+\begin{equation*}
+\mdmath{
+ A=R^{a},\qquad B=R^{b},\qquad Z=R^{d},\qquad H=R^{D},
+ \qquad 0<a\ll b\ll d\ll D\ll 1 .
+}\tag{P2}
+\end{equation*}
+The notation $a\ll b$ allows $a$ to be smaller than $b$ divided by any of the finitely many fixed constants required in the proof. Before the exponents are chosen the main estimates cost $(ABZH)^{C}$ times powers of $\log R$. Here and below $C$ may increase from line to line and depends on the fixed counts, independently of the exponents. The multiplicative constants can depend on the chosen exponents. For every prescribed $N$, a rapidly small error is $O(R^{-N})$. We choose the number of integrations by parts for these errors \emph{after} fixing (P2). We will distinguish the fixed initial polynomial cost from the cost per additional derivative. Only the latter must be absorbed at every step.
+
+Use smooth cutoffs to keep massive spatial momenta and photon energies at most $A$, all same-side massive separations at least $A^{-1}$ and the vertices in $|x_{i}|\lesssim RA$, up to fixed transition factors. In addition to fixed rescaled seminorm bounds we allow $A^{C(j+1)}$ for $j$ derivatives of the localized tests and corresponding losses on the packets after extracting (P1). Prefactors may depend on $j$. These losses are included in the estimate before choosing $a$ for the desired accuracy. Any fixed auxiliary momentum bound that is a power of $A$ can be accommodated by decreasing $a$.
+
+To remove the tails, start with the original finite Wick expression. As in the \hyperref[sec:domain:the-finite-cutoff-pairing]{finite-cutoff pairing}, temperedness and shell moments give a fixed polynomial in $R$ multiplying finitely many seminorms, without differentiating the packets. The spatial tail follows from Schwartz decay of the test at the scale $R$. At high energies and near massive coincidences, rapid decrease and (D3) give $A^{-N}$ for arbitrary $N$. Increasing the initial weights and Taylor orders covers differentiated packet bounds and the smooth transitions. A massless spectator contributes at most $O(1+\log(AR))$ by integration of $w_{R}^{2}$ on the retained range. A massive spectator costs a polynomial in $A$. For an angularly restricted pair involving spectators, use Cauchy--Schwarz in the spectator variables or integrate the angular restriction directly. The allowed angular area is $O(\theta^{2})$ at fixed direction of the first member, so at least the factor $\theta$ is retained even in the tail estimate.
+
+For a single spatial momentum write $\beta(P)=P/E_{P}$. On the retained ball $1-|\beta|\gtrsim_{m}A^{-2}$. The minimum eigenvalue of $D\beta$ is $m^{2}/E_{P}^{3}$, so integrating along a chord of the ball gives a velocity separation $\gtrsim_{m} A^{-4}$ for distinct particles on the same side. Both conclusions persist with smaller fixed constants under the small transfers below. We choose $\tau=A^{-10}$ for large $R$, decreasing it by a fixed mass-dependent factor if necessary.
+
+A noncentral cell in the position partition below is called \emph{timelike} if on its whole support
+\begin{equation*}
+\mdmath{
+ |x^{0}|-|\vec{x}|\geq 2\tau |x|,
+}
+\end{equation*}
+with fixed sign of $x^{0}$. Choose overlapping patches so that each cell left unclassified by this criterion is \emph{nontimelike} in the sense that $|x^{0}|-|\vec{x}|\leq 5\tau |x|$ throughout. This is possible since $B^{-1}\ll \tau$ and the relative cell diameter will be $O_{n}(B^{-1})$. Here $\tau$ is much smaller than the massive velocity margin. Separately, in partitioning the switch one may support its exterior part at depth fraction at most $\tau$ and its timelike part at depth fraction at least $\tau/2$. In particular an exterior mark cannot lie in a timelike cell.
+
+\subsection[Position partition and elementary estimates]{Position partition and elementary estimates}\label{sec:position:position-partition-and-elementary-estimates}
+
+\begin{lemma}[Ordered position partition]
+For sufficiently large fixed $M$ depending on $n$, the truncated position space admits a smooth partition with at most $B^{C_{n}}(1+\log R)^{C_{n}}$ patches. On each patch there are a central cell containing the origin, possibly without vertices, and an ordered list of noncentral cells. A single future timelike projection orders the whole list including the central cell. For a scale $Z_{0}=Z B^{-O_{n}(M)}$ fixed on the patch, the central radius is $O(Z_{0})$ and the other radii are $\gtrsim_{n} B^{M}Z_{0}$. A noncentral cell at radius $L$ has diameter $O_{n}(L/B)$ and projection gaps to the other cells $\gtrsim_{n} L/B$. On its own scale $L$, or $Z_{0}$ for the center, each derivative of the partition costs at most a fixed power of $B$. For a symmetric test the partition can preserve symmetry within each cell.
+\end{lemma}
+\begin{proof}
+Include the origin as a reference point. Below $Z$ take $n+1$ disjoint radial gaps of ratio $4B^{M}$ with fixed margins. At most $n$ can contain a vertex. Denote the lower end of an empty gap by $Z_{0}$ and put the points inside this lower radius in the central cell. After a fixed enlargement we may take $Z_{0}\geq Z B^{-M(n+2)}$ for large $R$. In particular $d$ can be chosen large compared with $M(n+2)b$.
+
+For all nonzero pair differences $z$ of the original vertices and the origin, choose the same projection
+\begin{equation*}
+\mdmath{
+ \ell(x)=x^{0}+\vartheta\cdot\vec{x},\qquad
+ |\vartheta|\leq 1/4,\qquad |\ell(z)|\geq c_{n}|z|.
+}
+\end{equation*}
+For each difference the forbidden strip in the ball of $\vartheta$ has relative measure $O(c_{n})$ or is empty. After choosing $c_{n}$ small enough, a fixed finite net suffices with a slightly relaxed constant. Thus $|\ell(x)|\asymp_{n}|x|$ at noncentral points and the central gap persists up to constants.
+
+On each sign of the projection sort the noncentral radii $|\ell(x)|$ and join consecutive radii whose ratio is at most four. The resulting bands can be enlarged smoothly to have spread at most $8^{n}$ and successive ratios at least two across gaps. Record a dyadic scale comparable with each band. Within a band at scale $L$, join consecutive projected points at gaps at most $L/B$. A joined interval has projected length at most $nL/B$, hence full diameter $O_{n}(L/B)$ by the projection inequality. Unjoined intervals have the required gap. Taking consecutive intervals from the outset prevents interlacing. We can replace $L$ on each patch by a comparable fixed lower bound for the cell radii.
+
+Use lattice boxes of side $c'_{n}L/B$ at noncentral points and $c'_{n}Z_{0}$ at central ones, for small fixed $c'_{n}$. Retain only the diameter condition inside each cell. In particular no cutoff is imposed on individual coincident labels. The projection inequality for all pairs was used to choose a box. Only the intercell gaps and the diameter bounds need persist on its enlargement. The strict inequalities at a covering configuration imply the relaxed bounds there. Choose bumps equal to one on the smaller covering boxes, and divide each by the sum. The central gap and bands can first be partitioned with bounded overlap. The transition of a radial cutoff occurs only at a comparable radius. The possible ratios of central scales cost at most $B^{O_{n}(M)}$. Thus order $j$ in the indicated scaled variables costs at most $C_{j}B^{C_{n}(j+1)}$. Each noncentral point contributes $O_{n}(B^{4})$ boxes per scale, and the scales contribute at most powers of $1+\log R$.
+
+For the final symmetrization let $\mathcal{P}$ record the projection, scales, ordered cells of labels and the boxes \emph{as an unordered multiset within each cell}. Sum the preliminary weights over the assignments of those boxes within the cell, and extend the index set by permutations, giving absent indices weight zero. For the resulting partition $\chi_{\mathcal{P}}$ put
+\begin{equation*}
+\mdmath{
+ \overline{\chi}_{\mathcal{P}}(x)
+ =\frac{1}{n!}\sum_{\sigma\in S_{n}}\chi_{\sigma\mathcal{P}}(\sigma x),
+ \qquad
+ \sum_{\mathcal{P}}\overline{\chi}_{\mathcal{P}}=1,\qquad
+ \overline{\chi}_{\sigma\mathcal{P}}(\sigma x)=\overline{\chi}_{\mathcal{P}}(x).
+}
+\end{equation*}
+This preserves all the bounds and makes each weight invariant under permutations within any one of its cells. After the free plane waves have been extracted, a symmetric scalar test therefore remains symmetric in the vertices of each component at fixed remaining arguments. In particular, for a component with label set $I$ and fixed total injection $Q_{I}=\sum_{i\in I}q_{i}$, the first moment of any one injection $q_{j}$ is the zeroth moment times $Q_{I}/|I|$. Indeed the moments are equal by permutation and their sum has multiplier $Q_{I}$. The labels of the two physical photon ports can be held fixed in this argument.
+\end{proof}
+
+\paragraph{Ordered expansion and energy bounds.}
+On each patch A.4 gives an ordered product of complete time-ordered factors, with the latest cell on the left. For a single cell no cut is needed. Apply the graded Wick expansion to the factors and contract between them. Every crossing particle has positive energy and travels from the earlier to the later factor. Equivalently one can insert free-particle completeness and remove the identity lines of spectators. A crossing charge is labelled by its two cells, its momentum and its particle and spin labels. Its places of attachment within those cells are still summed. The \hyperref[sec:position:summation-of-the-charged-slots]{charged slot calculation} below makes this convention explicit.
+
+At a connected numerical component $G$ set
+\begin{equation*}
+\mdmath{
+ D_{G}=\sum_{\mathrm{out}}p-\sum_{\mathrm{in}}p .
+}
+\end{equation*}
+Translating all its vertices together leaves the numerical distribution unchanged and gives the total plane-wave phase $e^{iD_{G}\cdot y}$ for translation by $y$. The different components have independent translation variables even for a joint position test. For a component at scale $L$ the contribution from $|D_{G}|>B^{C}/L$ is rapidly small. After this phase is factored off, translation derivatives act only on the smooth test. Each integration by parts in a direction of maximal discrepancy gains $O(B^{C_{0}}/(L|D_{G}|))$ with $C_{0}$ fixed. Choose the window exponent $C>C_{0}$. The remaining tensor product of numerical distributions requires a fixed number of further derivatives, hence a polynomial in $R$ and shell energies of degree independent of the number of integrations by parts. The central cell admits a width $O(B^{C})$ with scale-one tests.
+
+This argument also controls initially unrestricted shell energies. For any initial segment $\mathcal{I}$ of the time order, the internal edges cancel in $\sum_{G\in\mathcal{I}}D_{G}$. Denote the lines crossing the cut at its end by $E_{\mathcal{I}}$ and the original incident lines by $E_{\mathrm{in}}$. Positivity gives
+\begin{equation*}
+\mdmath{
+ \sum_{e\in E_{\mathcal{I}}}p_{e}^{0}
+ \leq \sum_{e\in E_{\mathrm{in}}}p_{e}^{0}
+            +\sum_{G\in\mathcal{I}}|D_{G}^{0}|.
+}
+\end{equation*}
+Thus when a crossing energy greatly exceeds the total incident energy, some time discrepancy is comparable to the maximum crossing energy or larger. On each dyadic range of that maximum the shell volume is polynomial, absorbed by sufficiently many translations. At the central cell raw derivatives of the original test cost at most fixed powers of $A$ per derivative, and those of the partition cost $B^{C}/Z_{0}\ll 1$. At the other cells $B^{C}/L\ll 1$ for the required derivative costs. Hence smooth independent upper cutoffs at a sufficiently large fixed power of $A$ suffice in the rapid estimates. In an auxiliary partition one may also use a larger fixed power of $B$ when the narrower position scales so require. One can first regularize all shell integrations by separate smooth upper cutoffs, apply the distribution tests at fixed momenta and then use the summable tails to remove the regularization. On compact shell ranges the exchange with testing follows by absolute convergence in the fixed test seminorms. This also justifies the expansion on the enlarged packets, as in the \hyperref[sec:timelike:finite-products]{finite-product argument}. A discrepancy window used in bounding a term imposes no multiplier on a later oscillatory integral.
+
+\paragraph{Three nonstationary phase estimates.}
+The following estimates are applied before taking absolute bounds on the remaining kernels. Smooth cutoffs with fixed transition margins suffice in each case.
+\begin{enumerate}
+\item \emph{External massive wave.} Its phase gradient in spatial momentum at $x$ is $\pm(\beta x^{0}-\vec{x})$. On a cell at radius $L$ the integral is rapidly small outside
+\begin{equation*}
+\mdmath{
+ |\vec{x}-\beta x^{0}|\lesssim L/B^{\epsilon_{0}},
+ \qquad \epsilon_{0}=1/4 .
+}
+\end{equation*}
+Any sufficiently small fixed $\epsilon_{0}>0$ works with $a\ll b$. Use the cell center to choose the smooth complement for the entire cell, since the diameter is $O_{n}(L/B)$. Write $\Phi$ for the phase. Its gradient and each higher derivative are $O_{m}(L)$. The coefficients of $(\nabla\Phi\cdot\nabla)/(i|\nabla\Phi|^{2})$ have derivatives of order $j$ bounded by $C_{j}L^{-1}B^{C(j+1)}$. After $s$ integrations by parts, each term contains $s$ such coefficients sharing at most $s$ further derivatives with the amplitude. Thus the gain is $(L^{-1}B^{C'})^{s}$ including packet derivatives, also for the transported packets treated below. This is a positive power gain since $d\gg b$ with room for the central gap. At a nontimelike cell this excludes every external massive wave. Indeed if $|x^{0}|$ is comparable with $L$, then $|\vec{x}|-|\beta|\,|x^{0}|\gtrsim_{m} L A^{-2}$ by the depth margin. For smaller $|x^{0}|$ the bound follows directly from $|x|\asymp L$.
+\item \emph{Original external photon.} At positive timelike depth $u=|x^{0}|-|\vec{x}|$, the radial phase derivative has magnitude $|x^{0}-\omega\cdot\vec{x}|\geq u$. For $ru\geq B^{C}$, repeated use of $r\partial_{r}$ gives rapid decay without angular differentiation. Smooth dyadic intervals in $r$ give the bound uniformly down to zero. At the outer scale $L\gtrsim R^{1-c}$ and for $r\geq R^{-\nu}$ we can also use all three spatial momentum variables. The contribution is then rapidly small outside
+\begin{equation*}
+\mdmath{
+ |\vec{x}-\omega x^{0}|\lesssim L/B^{1/4}.
+}\tag{P3}
+\end{equation*}
+Here $\nu>0$ denotes a local energy exponent unrelated to the sector measure. We take $c+\nu<1$, leaving room for the small losses in (P2). The gradient in $\vec{k}$ is $\pm(\omega x^{0}-\vec{x})$. Rescaling $\vec{k}$ on each dyadic shell gives a factor $B^{C}/(Lr)$ per integration by parts, and $Lr\gtrsim R^{1-c-\nu}$. Only (P3) requires angular derivatives of the packet.
+\item \emph{Positive-frequency crossing line.} Write $z=y-x$ in the forward order of a chosen projection, $\ell(z)>0$. Suppose $|\vec{z}|-z^{0}\geq h>0$. On a smooth photon shell of radial size $r$ the line gains arbitrary powers of $(rh)^{-1}$. Indeed for radial variable $s$ the angular integral is
+\begin{equation*}
+\mdmath{
+ \int_{S^{2}} e^{is\omega\cdot\vec{z}}\,d\omega
+       =4\pi\frac{\sin(s|\vec{z}|)}{s|\vec{z}|}.
+}
+\end{equation*}
+Both radial phases have derivatives of magnitude $\gtrsim h$. For $z^{0}<0$ this uses $|z^{0}|\leq |\vec{z}|/4$ from the projection. Fixed position derivatives insert momentum monomials, whose angular integrals are obtained by differentiating the same spherical formula. For $rh\leq 1$ the absolute bound suffices. For a massive edge with energy at most $K$, one integrates by parts in its independent spatial momentum. A gradient of size $\gtrsim |z|/K^{C}$ suffices at the scales below. In particular a spacelike displacement in this order gives $|\vec{z}-\beta z^{0}|\gtrsim_{m}|z|/(1+K)^{2}$ by the massive velocity margin. In estimating such a line, retain the positions as variables and use independent radial cutoffs. No other numerical kernel is differentiated in the crossing momentum.
+\end{enumerate}
+
+Every rapid estimate here includes the integrations in the other variables. With the indicated energy and volume restrictions, the remaining integrations, fixed distribution orders and finite sums cost a fixed polynomial in $R$. Test derivatives required by those distributions can be taken after the integrations by parts. They hit phases and smooth factors a fixed number of times, independently of the number of repetitions. We can therefore choose that number last.
+
+\subsection[Timelike cell elimination]{Timelike cell elimination}\label{sec:position:timelike-cell-elimination}
+
+Process timelike cells in decreasing absolute value of the midpoint of their projected intervals. Equivalently we interleave the positive and negative lists, going inward on each. At a positive cell all later cells still present are nontimelike. At a negative cell the analogous statement concerns earlier cells. An end is called \emph{effective} if it comes from an original packet, possibly through cells already removed. Spectators passing through the current cell without an attachment are omitted from its list of ends.
+
+\begin{lemma}[Elimination of a timelike cell]
+Before any cut choices in the \hyperref[sec:photon]{neutral block decomposition}, consider the product of the remaining complete cell kernels. Up to rapidly small terms, the following properties hold at the current timelike cell of radius $L$.
+\begin{enumerate}
+\item Every photon end has energy at most $B^{C}/L$.
+\item There are either no massive ends, or one incoming and one outgoing end of the same species, with spatial momentum difference $O(B^{C}/L)$. The outgoing end at a positive cell is effective on the outgoing side. At a negative cell the incoming end is effective on the incoming side.
+\item Integrating the indicated effective end transports the packet smoothly to the opposite end of the charged component. For $h$ exposed photon ends the tested charged component including this integration costs $B^{C}L^{h}$ in any fixed finite list of the required derivatives, apart from the input packet bounds. The tests may be joint.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+We prove the assertion and the smoothness needed at the next step by induction over removed cells. Consider a positive cell, called the target. Effective outgoing charges there carry the usual plane waves with smooth amplitudes in their spatial momenta. The first nonstationary estimate leaves at most one such charge. Indeed two stationary velocities in the cell would differ by $O(B^{-1/4})$, whereas same-side velocities are separated by $\gtrsim_{m}A^{-4}$. If there are two or more, a smooth partition in the momenta can select a nonstationary leg using the fixed cell center. No such localization need be retained for a single charge. At every later cell still present, the same estimate excludes \emph{all} effective massive ends, incoming or outgoing. Discard those assignments first. By the radial estimate, original photon waves of either side at the target have energy at most $B^{C}/L$ up to rapid errors. Previously removed cells also have only soft photon ends at their own scales, which are $\gtrsim_{n}L$ in radius.
+
+\paragraph{Refinement for propagation.}
+It remains to exclude a hard line from the target to any later cell still present. Such a cell may be much farther out than the target, and its diameter may exceed the target depth. Fix one such line and estimate its high-energy part. Only for this estimate, refine every later unremoved cell on scale
+\begin{equation*}
+\mdmath{
+ l=L/B^{C_{1}},\qquad C_{1}\gg 1 .
+}
+\end{equation*}
+This scale is smaller than the projected gaps of the old cells in question. Inside each such cell use boxes of side a small constant times $l$. Choose a new separating projection there if necessary and join consecutive projected points at scale $l$ as above. The resulting small groups have diameter $O_{n}(l)$ and projection gaps $\gtrsim_{n} l$. Between distinct old cells the original order is unchanged. Thus the refined graph has a time order compatible with every crossing line. Its number of boxes may now be polynomial in $R$.
+
+In each small group leave the numerical factors intact. To refine an old cell while retaining specified external slots, use A.4 there with the graded Wick expansion. Taking the coefficient of the given complementary fields in the translated free-field symbol (S1) assigns those same external fields to the smaller factors and sums the additional contractions between groups. Equivalently one may expand the fixed sub-polynomials on the causal patch. If an old coefficient was connected, retain its connected part by the cumulant subtraction. This refinement is an identity on the patch. It retains the initial labels of the line being estimated without selecting a privileged charged slot in the complementary range.
+
+Write $u(x)=x^{0}-|\vec{x}|$ for retarded depth. Split the photon lines between groups, including lines out of the target, by smooth radial cutoffs at $B^{C_{2}}/L$, with $C_{2}>C_{1}$ sufficiently large. Call the high part hard and count every massive line as hard. In the overlap the low part is bounded above and the high part below by fixed multiples of the threshold. The key inequality for a forward line is
+\begin{equation*}
+\mdmath{
+ |\vec{y}-\vec{x}|-(y^{0}-x^{0})\geq u(x)-u(y).
+}
+\end{equation*}
+If the depth drops by more than a sufficiently large fixed multiple of $l$ between two small groups, the whole pair of boxes has spacelike mismatch $\gtrsim_{n}l$. The third nonstationary estimate gives rapid decay on a hard photon line since $rl\gtrsim B^{C_{2}-C_{1}}$. It also gives rapid decay on a massive line, since the length is at least comparable with $l$ and we may take $d$ much larger than the fixed energy and resolution losses times $b$. The choices can be made with fixed margins because $u$ is Lipschitz. Perform these integrations on the independent crossing momenta \emph{before} imposing any momentum balance windows. Only smooth radial cutoffs are present, with no angular restriction or energy $\delta$ function. The upper energy cutoffs follow from the translation argument with the derivatives and polynomial number of the auxiliary boxes included.
+
+\paragraph{The first edge and the reachable groups.}
+The target retains its original size. Its diameter can be much larger than $l$, so use the lower depth bound of the \emph{whole} target on the first edge. With $L$ a lower bound for its radii, $u(x)\geq 2\tau L$ everywhere on it. If a hard edge reaches a first small group whose minimum depth is below $3\tau L/2$, its maximum depth is at most $3\tau L/2+O_{n}(l)$. The edge then has spacelike mismatch $\gtrsim \tau L$ uniformly and is negligible. On all subsequent steps the loss in depth is only $O_{n}(l)$ per edge and per small group. Since a path has at most $n$ steps and $l\ll \tau L$, all groups reachable from the target along hard lines have depth at least $\tau L$ for large $R$.
+
+Let $\mathcal{G}$ be the set of these later reachable groups, excluding the target itself. Every hard outgoing line to a later refined group leads back into $\mathcal{G}$ by definition. At the groups of $\mathcal{G}$, radial integration by parts makes every original outgoing photon soft, at a cost of at most $B^{C}/L$ in energy since $\tau^{-1}$ is a power of $A$ up to constants. There is no effective outgoing charge. Outgoing ends at already removed cells can only carry photon energies $\leq B^{C}/L$ by the induction hypothesis and the preceding exclusion of effective massive ends. No removed cell of negative sign lies beyond this region. All outgoing energies across the boundary of $\mathcal{G}$ are therefore bounded by $B^{C}/L$ up to rapid errors.
+
+Only now use common translations of the refined groups. Their energy discrepancies are at most $B^{C_{3}}/L$, with $C_{3}$ sufficiently large relative to $C_{1}$. For the specified hard line $e_{*}$ entering $\mathcal{G}$ from the target, summing the energy balances cancels every internal edge. Writing $\partial_{-}\mathcal{G}$ and $\partial_{+}\mathcal{G}$ for the entering and leaving edges and including the external ends, we obtain
+\begin{equation*}
+\mdmath{
+ p_{e_{*}}^{0}
+ \leq \sum_{e\in\partial_{-}\mathcal{G}}p_{e}^{0}
+ \leq \sum_{e\in\partial_{+}\mathcal{G}}p_{e}^{0}
+       +\sum_{G\in\mathcal{G}}|D_{G}^{0}|
+ \leq B^{C_{4}}/L .
+}
+\end{equation*}
+Here $D_{G}$ can be summed over all components of a small group. The first inequality uses nonnegative input energies. Choose $C_{4}$ larger than the previous exponents, including all inherited soft cutoffs. If the specified line exceeds this enlarged window, one of the preceding rapid estimates must apply. In particular a massive line is excluded since $B^{C_{4}}/L\ll m$. With fixed particle and vertex counts there are finitely many line assignments and path lengths. One can increase the fixed exponents successively over the finitely many elimination steps. All boxes of the auxiliary refinement were used solely for the excluded range. In the complementary range keep the original complete cells and no fine partition.
+
+\paragraph{The mass gap and the slot sum.}
+The total outgoing momentum at the target is now a sum of soft momenta of size $O(B^{C}/L)$ and at most one effective massive momentum. Use the translation estimate for the entire target, with the same order of error. If no massive particle leaves, positivity bounds the total incoming energy by $O(B^{C}/L)$. Otherwise let the outgoing massive momentum be $p$. In the rest frame of $p$, the incoming energy is
+\begin{equation*}
+\mdmath{
+ m+O_{m}(A^{C}B^{C}/L)=m+o(1).
+}
+\end{equation*}
+Charge conservation forces at least one massive input, and each costs at least $m$. Thus precisely one enters and has the same charge as the outgoing particle. The remaining photon energy in this frame is $O_{m}(A^{C}B^{C}/L)$. Boosting back costs only another fixed power of $A$, as in the \hyperref[sec:line:induction-off-the-total-diagonal]{single-line argument}. Momentum balance therefore gives the required $O(B^{C'}/L)$ bound both on the total photon energy and on the difference of the massive momenta.
+
+All these conditions concern ends of the whole cell. They are independent of the two slots occupied by the charged fields. Put the same smooth small-transfer and soft-energy cutoffs on every term of this sum, after estimating the complementary ranges. Charge conservation on each connected component puts the two charged ends on the same component. The other components are neutral, including possible vacuum factors. For each such division of the labels the charged component is exactly the complete matrix element (L1) at its own order, with all the CAR signs and with both fields allowed at the same vertex. A specified photon attachment simply selects a current there. One may have estimated individual contractions on the discarded ranges, but the mass normalization in (L3) is used only after summing the charged slots. The cutoffs depend on the cells, particle labels, crossing energies and the transfer at the cell. They impose no angular restriction on a remaining edge and do not distinguish a label inside an unrelated neutral component.
+
+\paragraph{Transport at fixed derivative order.}
+Denote the old effective spatial momentum by $P_{\mathrm{old}}$ and the opposite end by $P_{\mathrm{new}}$. Change variables before differentiating,
+\begin{equation*}
+\mdmath{
+ P_{\mathrm{old}}=P_{\mathrm{new}}+a'/L,\qquad
+ |a'|\lesssim B^{C},\qquad
+ d\mu_{m}(p_{\mathrm{old}})
+     =L^{-3}\frac{d^{3}a'}{(2\pi)^{3}\,2E_{P_{\mathrm{old}}}}.
+}
+\end{equation*}
+Apply (L2)--(L3) with $t_{\mathrm{line}}=1/L$ and the $h$ photon ends as marked currents. Their plane waves enter the scaled test with frequencies bounded by $B^{C}$. The common exponential in (L1) has scaled frequency $\pm L(p_{\mathrm{old}}-p_{\mathrm{new}})$. Its derivatives at fixed $a'$ are polynomially bounded in $A,B$, since
+\begin{equation*}
+\mdmath{
+ L(p_{\mathrm{old}}-p_{\mathrm{new}})
+   =\int_{0}^{1} Dp(P_{\mathrm{new}}+s a'/L)\,a'\,ds .
+}
+\end{equation*}
+Changing from the midpoint momentum in (L1) to either endpoint has the same property. The component bound $B^{C}L^{3+h}$ is multiplied by $L^{-3}$ from the shell measure. The energy factors and the volume in $a'$ cost fixed powers of $A,B$, giving $B^{C'}L^{h}$ with no further power of $L$. This estimate includes any prescribed finite set of derivatives in the transported end. A neutral component with $h$ exposed soft ends costs $B^{C}L^{4-d_{h}}$ by \hyperref[sec:neutral:isotropic-induction]{the isotropic estimate (U7)}, including its single center integral. Since $d_{0}=6$, $d_{2}=4$ and $d_{h}=h$ for even $h\geq 4$, this gains at least $L^{-2}$ relative to $L^{h}$. Odd neutral components vanish. For a joint test, apply successive distribution tests in the separate sets of scaled variables, retaining the requisite finite derivatives in all variables yet to be tested.
+
+\paragraph{Uniform cost of additional derivatives.}
+At a subsequent elimination we may need arbitrarily many integrations by parts in a transported momentum. For that purpose we give a second bound, with a larger fixed initial loss and linear growth of the loss exponent per derivative. This avoids any assumption on how the test order in (L3) grows with the number of parameter derivatives. Keep all earlier small transfers and all original position variables. Differentiation in the new momentum at fixed transfers shifts the common momentum of an entire terminal segment. Differentiating the two charged plane waves separately in the original frame could cost the distance between two distinct vertices in the same cell.
+
+Use Lorentz covariance of the complete connected two-ended kernel \emph{before} making any relative-position shell decomposition. Write $p,p'$ for its endpoint momenta and let $\Lambda(p,p')$ be the canonical boost sending $p+p'$ to rest. Since $(p+p')^{2}\geq 4m^{2}$, the coefficients of the boost, its inverse and the spin transformations are smooth, with polynomial losses in $A$ of degree at most linear in the differentiation order. For example the vector boost uses $v=(p+p')/\sqrt{(p+p')^{2}}$, with spatial block $\mathbf{1}+\vec{v}\vec{v}^{\,T}/(1+v^{0})$ and mixed entries $-\vec{v}$. The spin representation has the same bounds by the canonical spinor formulas. In this frame
+\begin{equation*}
+\mdmath{
+ \Lambda p=(\sqrt{m^{2}+|q|^{2}},q),\qquad
+ \Lambda p'=(\sqrt{m^{2}+|q|^{2}},-q),\qquad
+ q=\tfrac{1}{2}\overrightarrow{\Lambda(p-p')}.
+}
+\end{equation*}
+At zero transfer both momenta in this frame equal $(m,0)$ for every common momentum. Applying the mean-value formula in the spatial transfer, also after common-momentum derivatives, shows that $q$ and the energy excess over $m$ are $O(B^{C}/L)$ up to polynomial losses in $A$. The same is true for all their common-momentum derivatives at fixed transfer. Thus each derivative of either transformed plane wave costs a fixed power of $A,B$ even though the positions are of order $L$ up to a polynomial in $A$.
+
+A derivative of the transformed test acts by a linear vector field on its coordinates with polynomial coefficients in $A$. The original test varies on scale $L$ with the allowed $L/B$ localizations. A differentiated incident soft phase costs a fixed power of $A,B$ since $rL\leq B^{C}$. Apply the fixed tempered seminorm of the numerical distribution in the rest frame to the resulting smooth test. For $j$ additional derivatives a bound of the form
+\begin{equation*}
+\mdmath{
+ C_{j}\,R^{C_{*}} B^{C(j+1)}
+}
+\end{equation*}
+suffices, with $C_{*}$ and $C$ independent of $j$ and the packet weights understood. Indeed the fixed position derivatives in that seminorm hit the transformed test, plane waves and polynomial factors only a fixed number of times. The choice of the differentiated factors can increase $C_{j}$ but does not change the initial power $C_{*}$.
+
+For coupled tests change variables by the corresponding boost in each charged component of the transported segment at once. The other coordinates, in particular those at any remaining end, are independent position variables. A neutral component can depend on the common momentum only through the test. Distinct segments use independent base momenta until matched. The same argument controls radial Euler derivatives of a soft variable on the transported support. A cutoff in the earlier transfer $a'$ is constant for the common shift, and a radial cutoff at energy $B^{C}/L$ has bounded Euler derivatives. This second estimate permits arbitrarily many nonstationary integrations, while the bound from (L3) controls the surviving contribution at a fixed derivative order.
+
+\paragraph{Closing the induction.}
+Over at most $n$ steps the difference between a transported momentum and its original same-side value is bounded by $B^{C}/Z_{0}$. Choose $d$ large relative to the finitely many loss exponents times $b$, so this change is much smaller than the original momentum gap $A^{-1}$ and the velocity separation $A^{-4}$. If an effective leg from the opposite side has already reached the same cell, its momentum is independent before the change of variables. The substitution then closes the charged path and leaves one base momentum integrated against both packets. No differentiation of a $\delta$ function identifying distinct active packet momenta occurs. Spectators common to the two packets from the outset are independent of all active transfers.
+
+For a negative cell reverse the order and use the past depth $-x^{0}-|\vec{x}|$. Refine the earlier unremoved cells, follow hard lines toward the past, and interchange incoming and outgoing in the energy sum. The same proof transports the incoming packet. In particular a charge from the past can join an outgoing particle without ever meeting the central cell. This completes the simultaneous induction on the energy restrictions and smooth transport.
+\end{proof}
+
+The induction uses only effective incident waves whose smoothness has been proved. It never requires an arbitrary output of a hard collision to have this regularity. After removing all timelike cells, an effective external charge either ends in the central cell or belongs to a path already joined. No external charged end remains in a nontimelike cell. A photon end from an eliminated cell at scale $L$ has the scalar majorant
+\begin{equation*}
+\mdmath{
+ m_{L}(r)=B^{C}L\,\mathbf{1}_{\{r\leq B^{C}/L\}},
+ \qquad
+ \|m_{L}\|_{L^{2}(d\mu_{0})}\lesssim B^{C'} .
+}
+\end{equation*}
+Indeed $d\mu_{0}$ has radial factor $r\,dr$, so the norm is bounded independently of $L$ up to the displayed loss. Cauchy--Schwarz gives the same control for a line joining two eliminated cells. The full amplitude can still depend jointly on every intervening variable. Only its upper bound factors over the ends. Whenever later steps use oscillation, retain the actual timelike amplitudes, the small-transfer variables and the soft phases until that argument has been carried out.

@@ -1,0 +1,350 @@
+\partbreak
+\shorttitle{Adiabatic limit and identities}
+\section[Removal of the switching]{Removal of the switching}\label{sec:limit}
+We give the implication from the local estimates to the scattering assertions of Theorem~\ref{thm:main}. Fix the charge-preserving scheme of Section~\ref{sec:scheme}. The argument uses the following results at each fixed perturbative order and for fixed particle counts.
+
+\begin{itemize}
+\item We use the \hyperref[sec:domain]{uniform-domain estimates} (D1)--(D6), including the realization of the intertwiners, the prescribed finite-cutoff testing and the bounds for packets carrying modifiers. The \hyperref[sec:timelike:finite-products]{finite-product argument} permits causal factorization and adjoints on the larger packet space at finite cutoff.
+\item We use the general estimate (P7) on packets with weights (P1) and vanishing jets (D3), its \hyperref[sec:position:a-soft-external-mark]{specified soft leg} and \hyperref[sec:position:a-remote-exterior-cell]{symmetric exterior} estimates, and the \hyperref[sec:timelike:quantitative-passage-through-products]{finite list of seminorms} sufficient at each prescribed loss. This includes the general bound for a specified external photon attachment.
+\item We use \hyperref[sec:timelike]{the one-sided comparison} (T1)--(T6) with its control of finite products. For a marked current we use the same calculation with the current slot of (L2)--(L4) and the corresponding neutral scaling bound. We detail its normalization below.
+\end{itemize}
+
+Throughout this section the conclusions are conditional on these local results. No limit of scattering forms or identity between such limits is assumed. Put $t=R^{-1}$, $g_R(x)=g(x/R)$ and $S=S^{T}$. At a fixed profile $\eta$ write
+\begin{equation*}
+\mdmath{
+M_0(g_R)=D_{+}(g_R)S(g_R)D_{-}(g_R),\qquad
+M_{\eta}(g_R)=U(g_R)M_0(g_R)U(g_R)^{-1}.
+}
+\end{equation*}
+Each factor preserves electric charge. Pairings between distinct charges vanish, so we work in one charge sector at a time. There $\nu=\varrho_0+Q\varrho_1$ is a compactly supported signed measure of finite total variation. The commutator of its smeared photon field with a free photon field is scalar. All inverses below are formal inverses at finite cutoff.
+
+\subsection[Switch variation]{Variation of the full modified series}\label{sec:limit:switch-variation}
+For a switch variation $d$ define $\delta_d X(a)$ as the coefficient of $\lambda$ in $X(a+\lambda d)$. In a product we vary every occurrence of the switch, including those in the modifiers and the sector conjugation.
+
+\begin{theorem}[Switch variation]\label{thm:variation}
+Under the hypotheses above, fix a profile, a sector input, $n\ge 0$ and $\Psi,\Psi'\in\mathcal{D}_2^{\mathrm{u}}$. Let $(g,h)$ run over a bounded family of pairs of real Schwartz functions with $g(0)=1$ and $h(0)=0$. For $h_R(x)=h(x/R)$ there are constants $C<\infty$ and $\gamma>0$ uniform over this family such that, for $R\ge 2$,
+\begin{equation*}
+\mdmath{
+\left|(\Psi\mid [e^n]\delta_{h_R} M_{\eta}(g_R)\Psi')\right|
+       \le C R^{-\gamma}.
+}\tag{V1}
+\end{equation*}
+The exponent and the required seminorm orders may depend on the perturbative order and particle counts.
+\end{theorem}
+
+\begin{proof}
+Suppress the argument $g_R$ and write $\delta=\delta_{h_R}$. The product rule gives
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+\delta M_{\eta}&=U\bigl(\delta M_0+[U^{-1}\delta U,M_0]\bigr)U^{-1},\\
+{}[U^{-1}\delta U,M_0]&=-ie[A_c(h_R),M_0].
+\end{aligned}
+}\tag{V2}
+\end{equation*}
+Indeed, for $X=-ieA_c(g_R)$ the central commutator formula gives $U^{-1}\delta U=\delta X-[X,\delta X]/2$. The second term depends on the massive configuration only through $Q$ and commutes with $M_0$. The linear term leaves a commutator which must be estimated separately.
+
+Apply unvaried outer modifiers to the packets, taking Krein adjoints on the left. By (D3), (D4) and (D6) the resulting packets have the bounds (P1) for massive derivatives, radial Euler derivatives and angular derivatives, up to powers of $1+\log R$. The inverse powers of the massive separations are absorbed by (D3). Ordinary derivatives of each fixed order also have polynomial bounds, as required for the rapidly decreasing errors in (T2).
+
+\subsubsection[Small-radius and exterior parts]{The inner region and the exterior region}\label{sec:limit:small-radius-and-exterior-parts}
+After taking the variation at each $R$, truncate all switches smoothly at $|x|\lesssim RA$, with $A=R^a$ for a small $a>0$, leaving them unchanged up to $RA/2$. In every prescribed scaled seminorm the omitted tails are $O(A^{-N})$ for arbitrary $N$. The finite-product estimates cost only fixed powers of $R$, so the error is rapidly decreasing. We retain the notation $g_R,h_R$ for these truncated tests. No moving cutoff is differentiated. The following decompositions are for sufficiently large $R$. On each remaining compact interval in $R$ the finite-cutoff bounds are uniform. Use also the smooth momentum and energy truncations of Section~\ref{sec:position:choice-of-scales}, retaining $|p_i|\lesssim A$ and massive separations $\gtrsim A^{-1}$ on each packet. They may be imposed after the cutoff modifiers have acted, since those modifiers leave the massive momenta unchanged. Arbitrarily high moments and (D3) give the same rapid tail estimates. These momentum cutoffs are used only for estimates. No intermediate projection is inserted into the operator identities.
+
+Fix a smooth radial function $\chi$ equal to one on the unit ball and zero outside the ball of radius two. For $c>0$ small let $L=R^{1-c}$. The inner variation is
+\begin{equation*}
+\mdmath{
+h_R^{\mathrm{near}}(x)=\chi(x/L)h_R(x)=R^{-c}h_{0,R}(x/L),\qquad
+h_{0,R}(Y)=\chi(Y)\int_0^1 Y\cdot\nabla h(uR^{-c}Y)\,du .
+}
+\end{equation*}
+Here the dot denotes the ordinary coordinate pairing. Taylor's formula and $h(0)=0$ give a bounded family of compact smooth tests $h_{0,R}$. The microscopic insertion costs $R^{-c}$ times the general bound (P7) with arbitrarily small loss. On a noncentral cell meeting its support the derivative scale $1/L$ is at most a constant times the inverse cell radius. In the central cell the crude estimates suffice.
+
+A varied linear modifier has the same gain by the first bound of (D4) at scale $1/L$, since $(r+1/L)^{-1}\le w_R(r)$. This bound needs no normalization at the origin. For the mixed Coulomb term use the \hyperref[sec:domain:a-multiplier-estimate-on-the-massive-shell]{two-scale bound following (D1)}. More explicitly, at proper-time scale $L'\ge 1$ the two switch parameters in (D2) are $h_1=L'/L$ and $h_2=L'/R$. At each cone root the vectors multiplied by these parameters have inverse-polynomial lower bounds on their lengths. The Schwartz bounds absorb powers of the parameters arising from massive differentiation, and for $L'\ge R$ give arbitrary decay in $L'/R$. On the complementary tail both $h_i\le L'=1/d$, so testing with the fixed cone measure gives $O_*(d^j)$ for arbitrary $j$ as in (D2). Thus the integral with measure $\mathrm{d}L'/L'$ costs at most $O_*(1+\log R)$, including the bounded contribution from small proper times. The same estimates hold with the massive derivatives required in (D1). Pairing two weights (P1) in the Weyl products costs at most a logarithm per shell integral. Restoring $R^{-c}$ proves the gain for the inner variation in both terms of (V2).
+
+Split $h_R-h_R^{\mathrm{near}}$ smoothly into a future timelike mark, a past timelike mark and an exterior mark. With $|x|$ denoting the Euclidean norm, take the transition in $(|x^0|-|\vec{x}|)/|x|$ between $\tau/2$ and $\tau$, where $\tau$ is a small fixed multiple of $A^{-10}$. The exterior mark is supported at depth fraction at most $\tau$. The two timelike marks have fraction at least $\tau/2$ and are separated by the sign of $x^0$. One can use smooth cutoffs in $(x^0)^2/|x|^2$, splitting the signs away from $x^0=0$. Each derivative in annular coordinates costs at most a fixed power of $A$.
+
+For an exterior variation $h_{\mathrm{ext}}$ in the microscopic coefficient of order $j\ge 1$ the joint position test, apart from a constant, is
+\begin{equation*}
+\mdmath{
+\sum_{i=1}^{j} h_{\mathrm{ext}}(x_i)\prod_{\ell\ne i}g_R(x_{\ell}).
+}
+\end{equation*}
+The sum over all placements is symmetric and forces at least one exterior vertex at radius $\ge L$. Apply the exterior estimate to this sum. A single summand need not have the symmetry required to cancel the linear term in the two-port kernel.
+
+On the retained massive momenta and the compact support of the sector measure, $1-|\beta|\gtrsim_m A^{-2}$. If $x=z+w u$ with $w=(1,\beta)$ and $x$ is in the exterior support, then
+\begin{equation*}
+\mdmath{
+(1-|\beta|)|u|\le |x^0|-|\vec{x}|+|z^0|+|\vec{z}|
+\le \tau |x|+2|z|,\qquad |x|\le \sqrt{2}|u|+|z|.
+}
+\end{equation*}
+Hence $|z|\gtrsim_m A^{-2}|x|$ for either half-line sign. The Schwartz profile tail and the fixed-cutoff estimates give rapid decay of an exterior mark on any modifier, including a mixed Coulomb term and the sector field. A mark on the wrong timelike half-line also requires a large displacement. For each of the two timelike parts of $\delta M_0$, (T4)--(T6) give cancellation in the pairing with $U,U^{-1}$ still on the outer packets. This proves a positive power gain for the first term of (V2).
+
+\subsubsection[Sector commutator]{The sector commutator}\label{sec:limit:sector-commutator}
+In the second term of (V2) only the remote past timelike mark $h_{-}$ remains, since the sector field is incoming. Put $C=A_c(h_{-})$ and $b_{\mu}(x)=[C,A_{\mu}(x)]$. If $F^{\mu}(k)$ is the coefficient of $a_{\mu}^{*}(k)$ in $C$ with respect to $d\mu_0$, the photon commutator gives
+\begin{equation*}
+\mdmath{
+b_{\mu}(x)=\int d\mu_0(k)\,
+  \bigl(F_{\mu}(k)e^{-ik\cdot x}-\overline{F_{\mu}(k)}e^{ik\cdot x}\bigr).
+}
+\end{equation*}
+In particular $b_{\mu}$ already includes the metric sign and the complex scalar of the commutator. The \hyperref[sec:timelike:returning-to-the-given-half-line-profile]{half-line shell calculation} gives, with a constant $C_0$ independent of $N$,
+\begin{equation*}
+\mdmath{
+|F(k)|\le C_N R^{1+C_0(N+1)(c+a)}\langle Rr\rangle^{-N}.
+}
+\end{equation*}
+Indeed, for $|z|\le R^{1/4}$ the translated test in $u/R$ on the incoming ray vanishes near the endpoint. Its support has length $O(A)$ and each derivative costs at most $R^{C_0(c+a)}$ up to a constant. Since the sector velocities are compact, $k\cdot w\gtrsim r$, and $N$ integrations by parts suffice. The tail in $z$ is rapidly small in every required shell seminorm by fixed-cutoff testing. The sector measure enters these estimates only through integration against its total variation. Taking $N=j+3$ and using $d\mu_0(k)=R^{-2}d\mu_0(Rk)$ proves smoothness and
+\begin{equation*}
+\mdmath{
+|\partial_x^j b_{\mu}(x)|\le C_j R^{-1-j+C'_j(c+a)},\qquad
+C'_j\le C_1(j+1).
+}\tag{V3}
+\end{equation*}
+Each derivative inserts one shell momentum. The linear growth in $j+1$ will allow repeated integration by parts. We use no spacetime decay of $b_{\mu}$.
+
+Charge conservation and the graded Wick expansion A.5 now give
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+{}[C,S(g_R)]={}&ie\sum_{\ell\ge 0}\frac{(ie)^{\ell}}{\ell!}
+ \int d^4x\,g_R(x)b_{\mu}(x)
+ \prod_{j=1}^{\ell}\bigl(d^4x_j\,g_R(x_j)\bigr)\\
+ &\hspace{15mm}{}\times T(J^{\mu}(x),\mathcal{L}(x_1),\ldots,\mathcal{L}(x_{\ell})).
+\end{aligned}
+}\tag{V4}
+\end{equation*}
+Indeed $C$ acts by commutation only on the uncontracted free photons of the complementary normal product. Removing one such photon leaves the current at that vertex. Summing the $\ell+1$ choices in the term of order $\ell+1$ gives the factor in (V4).
+
+The source $g_R b$ need not be localized where $h_{-}$ was supported. Use a second radius $L_1=R^{1-c_1}$ and a separate choice of the auxiliary scales (P2) for the soft leg estimate. In this choice the momentum bound and the depth fraction are
+\begin{equation*}
+\mdmath{
+A_1=R^{a_1},\qquad \tau_1\asymp A_1^{-10},\qquad
+0<a\ll c\ll a_1\ll c_1\ll 1 .
+}
+\end{equation*}
+For large $R$ we have $A_1\ge 8A$. The larger momentum and energy cutoffs may be taken equal to one on the original retained supports, including their transition regions. In particular the original lower bound $d_P\gtrsim A^{-1}$ is stronger than $d_P\ge A_1^{-1}$, and the switch support $|x|\lesssim RA$ lies inside the larger position cutoff. This enlargement introduces no new term in (V4).
+
+Use the inner cutoff $\chi(x/L_1)$. Split its complement into three parts by the previous depth construction with $\tau_1$ in place of $\tau$. Denote these three cutoffs, each including $1-\chi(x/L_1)$, by $\chi_{\mathrm{ext}},\chi_{+},\chi_{-}$. Thus
+\begin{equation*}
+\mdmath{
+\chi(x/L_1)+\chi_{\mathrm{ext}}(x)+\chi_{+}(x)+\chi_{-}(x)=1 .
+}
+\end{equation*}
+All four terms partition the same finite coefficient. On the inner and exterior terms apply the specified soft leg estimate, writing
+\begin{equation*}
+\mdmath{
+g_R(x)b_{\mu}(x)=t f_{\mu}(tx),\qquad
+f_{\mu}(Y)=R\,g_R(RY)b_{\mu}(RY).
+}
+\end{equation*}
+Insert $1=\int t^{-2}\xi(k/t)\,d\mu_0(k)$ with $\xi$ smooth in a fixed positive radial annulus and of integral one. Use $t^{-1}\xi(k/t)e^{ik\cdot x}$ as the specified external wave, absorbing $e^{-ik\cdot x}$ in the position test. A position derivative of the latter phase costs $O(t)$, a radial Euler derivative $O(t|x|)$. On the cells meeting the radial transition, derivatives of the cutoff in cell coordinates cost only constants, since their radius is comparable to $L_1$. The depth cutoff costs fixed powers of $A_1$ per derivative. For the remaining test, (V3) costs at most $R^{C(j+1)(c+a)}$ in each fixed scaled seminorm of derivative order $j$. Since $a,c\ll a_1$, these costs fit within the allowed $A_1^{C(j+1)}$ losses. The soft estimate therefore gives a positive power gain at the second radius. This use of the soft estimate does not require averaging a distinguished current over the interaction slots.
+
+For the two remaining timelike terms put $b_{s,\mu}^{g}=\chi_s g_R b_{\mu}$, $s=\pm$. Define the massive multipliers using the full switch,
+\begin{equation*}
+\mdmath{
+I_s=\int d^4x\,g_R(x)J_s^{\mu}(\eta;x)b_{\mu}(x).
+}\tag{V5}
+\end{equation*}
+In the following formula the error is measured coefficientwise in the original pairings, including the surrounding modifiers. We claim that for some $\gamma_1>0$,
+\begin{equation*}
+\mdmath{
+{}[C,S(g_R)]=ie I_{+} S(g_R)+ie S(g_R)I_{-}+O(R^{-\gamma_1}).
+}\tag{V6}
+\end{equation*}
+
+Write $\delta^{J}_{d}S(a)$ for the right side of (V4) with $g_R b_{\mu}$ replaced by a vector test $d_{\mu}$ and all other switches replaced by $a$. For the source $d=b_s^g$ choose $f$ as in (T4), agreeing with $g_R$ in a thickened causal future of the marked support for $s=+$ or past for $s=-$. Take the term linear in the new source in the causal factorization of the series with interaction $a\mathcal{L}+\lambda d_{\mu}J^{\mu}$. By A.4,
+\begin{equation*}
+\mdmath{
+\delta^{J}_{d}S(g_R)=
+\begin{cases}
+\bigl(\delta^{J}_{d}S(f)\bigr)S(f)^{-1}S(g_R), & s=+,\\
+S(g_R)S(f)^{-1}\delta^{J}_{d}S(f), & s=-.
+\end{cases}
+}
+\end{equation*}
+The compactly supported test $d$ may be complex by linearity. In rescaled coordinates $d(RY)$ has size $R^{-1}$ with a loss at most $R^{C(j+1)(c_1+c+a)}$ for $j$ derivatives. Here $a_1\ll c_1$ absorbs the cost of the second depth cutoff into the $c_1$ term. Hence the source has the regularity of a timelike test in (T2) after removing $R^{-1}$.
+
+In the proof of (T2) the distinguished slot carries an unpaired current. In a charged component it adds one factor $R$ in (L2), paid for by $R^{-1}$ from the test. The leading kernel (L4) contributes $iq_i w_i^{\mu}$ at the marked time. No photon pairs with this slot. In a purely neutral component with $h$ current ports the isotropic bound is $R^{4-d_h}$ up to the allowed losses. Since $d_h+h-4\ge 2$ for each nonzero component, counting one $R$ per port still leaves a gain of at least $R^{-2}$. The source changes only the smooth position test. The translation estimates in each cell are unchanged, and the marked time adds no shell frequency in the joint Fourier estimate used to remove the transfer windows. Inverting each spatial transfer again sets the intercept on the line to zero. Summation over the choice of charge and the placements of the marked label, with the exponential factors of (V4), therefore replaces $\delta^{J}_{d}S(f)$ at leading order by
+\begin{equation*}
+\mdmath{
+ie I_s^{\mathrm{ray}}G(f),\qquad
+I_s^{\mathrm{ray}}=\sum_i q_i\int_{\mathbb{R}}du\,w_i^{\mu}b_{s,\mu}^{g}(w_i u),
+\qquad w_i=p_i/p_i^0 .
+}
+\end{equation*}
+This multiplier commutes with $G(f)$. In the indicated relative product the comparison for the inverse gives $G(f)^{-1}$, cancelling $G(f)$ and leaving $ie I_s^{\mathrm{ray}}$ on the left of $S(g_R)$ in the future and on the right in the past. These comparisons apply on the corresponding outer packet, using the finite-product version of (T2). The remaining $S(g_R)$ is estimated by (P7). No limit in a constant external field is involved.
+
+To compare the ray multiplier with (V5), write $\mathbb{R}_s=\{u\in\mathbb{R}\mid su\ge 0\}$. The full integral has the form
+\begin{equation*}
+\mdmath{
+I_s=\sum_i q_i\int d^4z\,\eta(z)\int_{\mathbb{R}_s}du\,
+ w_i^{\mu}(g_R b_{\mu})(w_i u+z).
+}
+\end{equation*}
+First replace $g_R b$ here by $b_s^g$. Compared with $I_s^{\mathrm{ray}}$ this translates the test by $z$, since $\int\eta=1$ and only the indicated half-line meets the unshifted support. For $|z|\le R^{1/4}$ the relevant $u$ interval has length $O(RA)$. Taylor's formula costs one factor $|z|$ and a derivative of $b_s^g$ of size at most $R^{-2+C(c_1+c+a)}$. Integration against the profile and the rapid bound for the complementary tail give an error $O(R^{-1+C(c_1+c+a)})$. This holds with any fixed finite list of massive derivatives, increasing $C$ as necessary. Each derivative through the argument produces at most one $u$ and one test derivative. Derivatives of $w_i$ are polynomially bounded.
+
+Next restore the part omitted by $\chi_s$. On the supports of $\chi_{\mathrm{ext}}$ and $\chi_{-s}$, the velocity margin and $\tau_1\ll A^{-2}$ force $|z|\gtrsim_m A^{-2}L_1$. Their contributions are rapidly small, also after the required derivatives. For the inner cutoff $\chi(x/L_1)$ the interval on a translated line has length $O(L_1)$. For $|z|\le R^{1/4}$ it has $|u|\lesssim L_1$. Factors of $u$ from massive derivatives are therefore paid for by $L_1^{-1}$ for a derivative on the radial cutoff, or by $R^{-1}$ up to the losses of (V3) for a derivative on $g_R b$. The tail in $z$ can again be estimated separately. For each fixed derivative order $j$ the omitted short part is thus bounded by
+\begin{equation*}
+\mdmath{
+C_j L_1 R^{-1+C_j'(c+a)}=C_j R^{-c_1+C_j'(c+a)}.
+}
+\end{equation*}
+In particular the short transition introduces no derivative loss proportional to $c_1$ and uses no depth cutoff. These multiplier bounds on the retained packets and (P7), with the choices below, prove (V6).
+
+Since $[C,A_s(g_R)]=I_s$ commutes with the linear exponent and $C$ commutes with the Coulomb multiplier,
+\begin{equation*}
+\mdmath{
+{}[C,D_s(g_R)]=-ie I_s D_s(g_R).
+}
+\end{equation*}
+Thus, suppressing the common argument again,
+\begin{equation*}
+\mdmath{
+{}[C,M_0]=D_{+}\bigl([C,S]-ie I_{+}S-ie S I_{-}\bigr)D_{-}.
+}
+\end{equation*}
+Both leading terms in (V6) cancel in their original order. No multiplier has been moved through the microscopic series. In this calculation an atom of the sector measure may coincide with a physical velocity. The separation estimates for the Wick-ordered Coulomb terms involve distinct physical particles only.
+
+\subsubsection[Order of the estimates]{Order of the estimates}\label{sec:limit:order-of-the-estimates}
+We specify the choices that give a strictly positive final exponent. At $n=0$ the coefficient is constant. For $n\ge 1$ only finitely many particle counts and orders occur in the products. Let $\alpha_*=\min(1,\min_{1\le j\le n}\alpha_j)>0$ from (L3), and take the least of the relevant positive neutral exponents in (N1). These numbers can be fixed before the derivative orders.
+
+\begin{enumerate}
+\item First choose a receiving loss $0<\kappa<\alpha_*/8$ in (P7) for the middle coefficient $B_R$ of $S(g_R)$ after the one-sided comparison. The \hyperref[sec:timelike:quantitative-passage-through-products]{finite-seminorm estimate} has the form
+\begin{equation*}
+\mdmath{
+|B_R(F,H)|\le C_{\kappa}R^{\kappa}p_{J,R}(F)p_{J,R}(H).
+}
+\end{equation*}
+Here $p_{J,R}$ denotes the \hyperref[sec:domain:the-error-on-wave-packets]{seminorm of (D6)} with (P1), polynomial weights, massive, Euler and angular derivatives, and inverse-gap weights up to a finite order $J$. It dominates the seminorm $p_J$ used in the comparison, which needs no angular derivatives. In this estimate one need only take enough integrations by parts and tail moments to beat the initial polynomial loss. Fix the receiving scales and hence $J$ first.
+
+\item Work back through the finite products in (T2) from this output list to the required input lists. Apart from the rapidly decreasing terms, each comparison error contains a gain of at least $R^{-\alpha_*}$ before losses. Use a separate $B_T=R^{b_T}$ for the timelike calculation. Take $b_T$ small enough that the finite losses in powers of $B_T$ leave room for the shape and gap losses, keeping their sum of exponents below $\alpha_*/2$. Choose $c_1$ sufficiently small compared with $b_T$ for the source comparison and the translation error. In particular the allowed timelike support and derivative bounds cover the test at radius $L_1$. The losses proportional to $c$ and $a$ can be made smaller still. For rapid errors use the ordinary polynomial bounds for the actual finite products. Only packets with separated massive momenta are acted on by the singular multipliers for point charges on rays.
+
+\item Keep a support margin between the packets produced and those accepted by the receiving estimate. With the initial transition included in $|p_i|\le A$, $d_P\ge A^{-1}$, the total transport is $O(B_T^{C}/R)=o(A^{-1})$. Thus the good output has $|p_i|\le 2A$ and $d_P\ge(2A)^{-1}$. The receiving cutoff may be taken equal to one on $|p_i|\le 3A$, $d_P\ge(3A)^{-1}$, or one may use the already fixed receiving scale $A_{\mathrm{rec}}\ge 8A$ for large $R$. The weight $d_P^{-J}$ then costs at most $(2A)^J$ on the good output, covered by choosing $a$ small. There is no need to prove rapid smallness on an overlapping cutoff transition.
+
+\item With $c_1$ fixed, choose a separate hierarchy (P2) for the soft estimate, with losses smaller than the gains at that radius. This fixes $a_1\ll c_1$ before $c$ and $a$. For the omitted short part of (V5) use a separate (P7) with loss below $c_1/2$. That term multiplies a fixed packet carrying cutoff modifiers, so the required derivative orders can be fixed independently of the output of (T2). In the exterior estimate use separate scales for the preliminary angular cap bound and for its complement, as in Section~\ref{sec:position:a-remote-exterior-cell}. Now choose $c\ll a_1$ sufficiently small for those estimates, the first timelike variation and the finitely many orders of (V3) needed for the soft and short-part bounds. For the rapid tails, (V3) costs only a fixed multiple of $c+a$ in the exponent per additional derivative. The depth and radius cutoffs have the corresponding annular bounds. These per-derivative costs may be kept smaller than the gains per integration by parts, independently of the number of repetitions.
+
+\item Finally apply (P7) to the inner part of $h_R$ with its own loss below $c/2$. This application also needs no packet produced by (T2). Take $0<a\ll c$ sufficiently small for all the preceding bounds and margins. For this fixed $a$ the original packet and switch tails are removable by taking sufficiently many moments and using (D3).
+\end{enumerate}
+
+Take the minimum of the remaining positive powers over the finite sum, decreasing it slightly to absorb logarithms. Only finitely many switch seminorms enter each bound, uniformly over the indicated family. This proves (V1) without changing any parameter of the renormalization scheme.
+\end{proof}
+
+\subsection[Limit and switching independence]{Existence and switching independence of the limit}\label{sec:limit:limit-and-switching-independence}
+\begin{lemma}
+The finite-cutoff realization and (V1) imply (1). For each fixed order, switch and test pair the error in the limit is $O(R^{-\gamma})$ for some $\gamma>0$.
+\end{lemma}
+
+\begin{proof}
+Write $F_g(R)=(\Psi\mid[e^n]M_{\eta}(g_R)\Psi')$. The finite-cutoff testing bounds justify differentiation, since each coefficient is a continuous polynomial in the switch. For the ordinary Euler vector field set $h(y)=-\sum_{\mu=0}^{3}y^{\mu}\partial_{\mu}g(y)$. Then $h(0)=0$ and
+\begin{equation*}
+\mdmath{
+R\frac{d}{dR}F_g(R)=(\Psi\mid[e^n]\delta_{h_R}M_{\eta}(g_R)\Psi').
+}
+\end{equation*}
+Integrating (V1) with the logarithmic measure gives, for $R'\ge R\ge 2$,
+\begin{equation*}
+\mdmath{
+|F_g(R')-F_g(R)|\le C\int_R^{R'}u^{-\gamma}\frac{du}{u}
+\le \frac{C}{\gamma}R^{-\gamma}.
+}
+\end{equation*}
+This proves the Cauchy property and the stated rate. For two switches $g_0,g_1$ join them by $g_{\lambda}=(1-\lambda)g_0+\lambda g_1$ for $0\le\lambda\le1$. This is a bounded family with value one at zero. Differentiation in $\lambda$ uses the direction $g_1-g_0$, which vanishes there. Integrating the uniform estimate (V1) on the segment gives $|F_{g_1}(R)-F_{g_0}(R)|\to0$. Thus the limit $B_{\eta}^{[n]}(\Psi,\Psi')$ exists independently of the switch. It is sesquilinear by passage to the limit at fixed arguments.
+\end{proof}
+
+\subsection[Profile covariance]{Profile covariance}\label{sec:limit:profile-covariance}
+\begin{lemma}
+With the packet estimates (D6) and (P7), the fixed-vector limits of (1) obey the profile identity (2).
+\end{lemma}
+
+\begin{proof}
+Put $\epsilon=t$ in the relative operators $\mathcal{R}_{s,t}(\alpha,\beta)=P_{s,t}(\alpha)P_{s,t}(\beta)^{-1}$ of Section~\ref{sec:domain:the-sector-and-the-scalar-phase}. The exact cutoff identity is
+\begin{equation*}
+\mdmath{
+M_{\eta'}(g_R)=\mathcal{R}_{+,t}(\eta',\eta)M_{\eta}(g_R)\mathcal{R}_{-,t}(\eta,\eta').
+}
+\end{equation*}
+Taking the Krein adjoint of the left factor puts $\mathcal{R}_{+,t}(\eta,\eta')$ on the first packet. Both relative factors on packets now have the same profile order $(\eta,\eta')$. By (D1), (D4) and (D5) the limiting coefficients are those of $V_s(\eta,\eta')$, with the plus sign in front of the scalar Weyl exponent and the Coulomb sign $s$.
+
+To justify the replacement inside the full pairing, recall the size of the error in (D6). The profile difference has mean zero. Taking $\zeta=1$ in (D4) bounds the photon error, including the required massive, angular and Euler derivatives, by
+\begin{equation*}
+\mdmath{
+C\langle P\rangle^{M}\langle r\rangle^{-N}\,t\,w_R(r).
+}
+\end{equation*}
+A creation term therefore gains $t$ relative to (P1). An annihilation term integrates two weights against $d\mu_0$ with rapid decay, costing at most a logarithm. The scalar errors are $O(t(1+\log R))$ in the massive multiplier estimates with inverse separations absorbed by (D3). These relative factors and cutoff modifiers preserve the massive zero neighborhood. Telescoping a fixed coefficient gives an error $O(t(1+\log R)^M)$ in the weighted seminorms required for (P7), allowing an increase in $M$ for the unvaried cutoff modifiers on both sides. The arbitrary moments in these estimates also control the tails of the auxiliary truncations.
+
+Apply (P7) to the unmodified middle $S(g_R)$ with $0<\kappa<1$. The total replacement error is $O(R^{-1+\kappa}(1+\log R)^M)$ and tends to zero. Only now use (1), with the fixed vectors supplied by (0), to obtain
+\begin{equation*}
+\mdmath{
+B_{\eta'}^{[n]}(\Psi,\Psi')=
+ \sum_{i+j+\ell=n}
+ B_{\eta}^{[j]}\!\left([e^i]V_{+}(\eta,\eta')\Psi,\,
+ [e^{\ell}]V_{-}(\eta,\eta')\Psi'\right).
+}
+\end{equation*}
+Thus the limiting form is evaluated only on fixed arguments of the original domain. No continuity of this form on varying packets is assumed.
+\end{proof}
+
+\subsection[BRST compatibility]{BRST compatibility and descent}\label{sec:limit:brst-compatibility}
+\begin{lemma}
+With (D4), (D6) and the general bound (P7), the limits of (1) satisfy (3) and descend to $(\mathcal{D}_2^{\mathrm{u}})^{\mathrm{phys}}$.
+\end{lemma}
+
+\begin{proof}
+Write $Q_B=Q_{\mathrm{BRST}}$. For the photon operators the commutators are
+\begin{equation*}
+\mdmath{
+{}[Q_B,a_{\mu}^{*}(k)]=-k_{\mu}c_1^{*}(k),\qquad
+{}[Q_B,a_{\mu}(k)]=k_{\mu}c_1(k),\qquad
+{}[Q_B,A_{\mu}(x)]=i\partial_{\mu}c(x).
+}
+\end{equation*}
+The even massive operators commute with $Q_B$. As in (V4), commuting through A.5 leaves one current at the marked slot. This time the coefficient is $ie\cdot i=-e$ times a derivative of the ghost. Integrating by parts gives a plus sign, and A.10 gives zero divergence of the current product because each remaining interaction is neutral. There is no ghost contraction with an interaction. Thus
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+{}[Q_B,S(g_R)]={}& e\sum_{\ell\ge0}\frac{(ie)^{\ell}}{\ell!}
+ \int d^4x\,(\partial_{\mu}g_R)(x)c(x)
+ \prod_{j=1}^{\ell}\bigl(d^4x_j\,g_R(x_j)\bigr)\\
+ &\hspace{15mm}{}\times T(J^{\mu}(x),\mathcal{L}(x_1),\ldots,\mathcal{L}(x_{\ell})).
+\end{aligned}
+}\tag{V7}
+\end{equation*}
+All these identities hold for the finite Wick pairings by the same Schwartz testing used in the finite-cutoff realization.
+
+Write $L=UD_{+}$ and $P=D_{-}U^{-1}$ at $g_R$. The combined currents of their linear exponents are
+\begin{equation*}
+\mdmath{
+K_{+}=J_{+}+\underline{J},\qquad
+K_{-}=J_{-}-\underline{J}.
+}
+\end{equation*}
+Differentiating along the half-lines gives $\partial_{\mu}J_s^{\mu}=sQ\eta$ and $\partial_{\mu}\underline{J}^{\mu}=-Q\eta$, since $\nu(H_m)=Q$. Hence both combined currents have zero divergence. In particular the endpoint contributions cancel at finite cutoff. The commutator of $Q_B$ with a linear exponent involves only the ghost and massive densities, so it commutes with every dressing exponent. The Coulomb multipliers commute with $Q_B$. Using $(-ie)i=e$ before integration by parts gives
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+{}[Q_B,L]&=-e L\int d^4x\,(\partial_{\mu}g_R)(x)K_{+}^{\mu}(x)c(x),\\
+{}[Q_B,P]&=-e\left(\int d^4x\,(\partial_{\mu}g_R)(x)K_{-}^{\mu}(x)c(x)\right)P.
+\end{aligned}
+}
+\end{equation*}
+
+Now $\partial_{\mu}g_R(x)=t(\partial_{\mu}g)(x/R)$. In the pairing for (V7) the active ghost contracts with an external wave. At fixed Lorentz and ghost indices this gives a shell wave at a specified current slot, with just a constant matrix factor from the ghost anticommutator. It satisfies the packet estimates (P1) even without an infrared pole. Other ghost variables are spectators. The general bound, which allows a specified photon attachment and does not require symmetric switching tests, therefore applies to this term including the outer modifiers.
+
+For the two half-line terms remove the same factor $t$ and apply the first bound of (D4) with the Schwartz switch $\partial_{\mu}g$, which needs no normalization at zero. The resulting ghost creation and annihilation kernels obey (P1) with the required massive derivatives. Acting on a packet preserves those bounds up to logarithms, exactly as for (D6), including integration of the compact signed sector measure in total variation. Applying (P7) to the middle coefficient, and absorbing logarithms by first choosing a smaller loss, gives for every $\kappa>0$
+\begin{equation*}
+\mdmath{
+\bigl|(\Psi\mid [e^n][Q_B,M_{\eta}(g_R)]\Psi')\bigr|
+ \le C_{\kappa}t R^{\kappa}.
+}
+\end{equation*}
+Take $\kappa<1$. The commutator tends to zero in this pairing. The free charge preserves both test domains and is Krein self-adjoint in their pairings. Move it to the test vectors at finite cutoff and use (1) on the two fixed pairs to conclude
+\begin{equation*}
+\mdmath{
+B_{\eta}^{[n]}(Q_B\Psi,\Psi')=B_{\eta}^{[n]}(\Psi,Q_B\Psi').
+}
+\end{equation*}
+The form therefore vanishes if one argument belongs to $\ker Q_B$ and the other to $Q_B\mathcal{D}_2^{\mathrm{u}}$. Restricting both arguments to closed vectors of ghost number zero proves independence of the representatives in the physical quotient.
+\end{proof}
+
+Together with the realization in Section~\ref{sec:domain}, these implications yield all four clauses of Theorem~\ref{thm:main} whenever the stated local estimates hold for the single scheme fixed before the external data.

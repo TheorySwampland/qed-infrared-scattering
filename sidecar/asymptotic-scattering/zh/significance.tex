@@ -1,0 +1,49 @@
+\Opener{\InfoLabel}
+\shorttitle{\InfoLabel}
+\kicker{待审结果}论文针对四维时空中电子质量 $m>0$、光子无质量的 QED，提出一个贯穿所有微扰阶数的因果重整化方案。所求极限是每对测试向量上的复数极限，同时要给出改变光子云时的显式变换律，使散射形式能下降到物理商空间。全阶证明仍待独立审阅。
+
+\section*{问题的重要性}
+
+带电粒子会与能量任意低的辐射相互作用。缓慢关断相互作用也会改变伴随带电粒子的光子云。即使固定微扰阶数，微观散射系数仍可能记住关断耦合的方式。论文以单个带电粒子为例，说明修饰前的系数中有一项在伸缩开关时不变，却依赖于开关函数沿该粒子轨道的形状。采用文中的归一化，这种依赖相消后，两条半直线在单电荷的二阶矩阵元中留下有限相位 $i/(8\pi)$。
+
+修正渐近动力学的思路可追溯到 Dollard 和 Kulish、Faddeev。Duch 在因果微扰论中提出带开关的比较，并处理了散射的前两阶~\cite{shortduch}。这里问的是，能否在选择任何外部实验数据之前，就为各阶固定同一套处方。真空关联函数的弱绝热极限~\cite{shortweak}~不能控制带电壳上项。包容概率中的相消也不能确定一个形式的相位。
+
+\section*{候选证明推进了什么}
+
+设 $g_{R}(x)=g(x/R)$、$h_{R}(x)=h(x/R)$，其中 $g,h$ 为实 Schwartz 函数，$g(0)=1$。修饰级数 $M_{\eta}$ 在相互作用两侧各放一个半直线修饰算符，再用参考电荷分布对应的算符作共轭。对每一阶 $n$、每个积分为一的实 Schwartz 轮廓 $\eta$ 以及每对波包，取 $h(0)=0$，核心估计为
+\begin{equation*}
+ \left|\left.\frac{d}{dz}\right|_{z=0}
+     (\Psi\mid[e^{n}]M_{\eta}(g_{R}+z h_{R})\Psi')\right|
+ \leq C R^{-\gamma},\qquad \gamma>0 .
+\end{equation*}
+开关在各个因子中同时变化。估计对 Schwartz 有界族一致，因此既使对数半径导数可积，又能控制不同形状的开关之间的插值。轮廓依赖则保留下来，由显式的交织算符描述。
+
+测试空间要求波包在带质量动量重合集的某个开邻域上消失，这同一个邻域适用于所有光子和鬼场变量。它可以在大动量处变窄。论文另行证明轮廓算符保持此域，且满足合成律与伴随律。这使各阶的轮廓比较都能在同一测试域上表述。
+
+\clearpage
+\section*{数学上的困难}
+
+\kicker{同一套归一化}因果递归固定中性核的低动量多项式项和带电线上的一个质量值。Ward 恒等式控制电流插入，宇称和质量条件消去缩放论证中剩余的对角歧义。费米符号由分离点的通常分次 Wick 收缩确定。文中用具体算例说明，从偶乘积中抽取奇场时不能一概略去符号。
+
+\kicker{长距离估计}中间光子态可能集中在极窄的锥内。固定总四动量的估计允许这种集中，并在取绝对值之前保留极化分量之间的相消。含有长程带质量传播的项仍保留相位。消去外部带电轨道后，这些相位在共同伸缩下同号，因而可以获得衰减。类时比较还要把单侧波包的误差控制到足以重新放回完整配对的程度。
+
+\kicker{另外两项相消}改变参考分布的耦合会产生一个交换子。其电流插入主项按指定的左右次序与两侧修饰算符相消。另一方面，流守恒消去自由 BRST 交换子中的端点项。余下的开关导数给出 $R^{-1}$，足以抵消未修饰波包估计中任意小的幂次损失。
+
+\section*{适用范围与核验状态}
+
+研究对象是~2026~年~11~月~16~日的统一域修订命题~\cite{shortatlas}。结论限于指定相位和 Wick 约定下的散射条款。由此不能推出与更大测试域等价、级数可和、非微扰散射算符存在或相互作用场的结论。维数、自旋、测试域和系数处方都不可忽略。其他红外有限振幅的构造~\cite{shortps}~采用了不同的渐近数据。
+
+由局部估计推出散射极限的步骤已单独陈述。独立审查宜着重于多层光子窗宽下的 (N1)、真实带质量切割的 (P6) 和乘积中传递误差的 (T2)。目前的依据为纸面论证，未声称经 Lean 编译或 Comparator 验收。
+
+\begingroup
+\small
+\begin{thebibliography}{4}
+\raggedright
+\setlength{\itemsep}{1pt}
+\setlength{\parsep}{0pt}
+\bibitem{shortduch} P.~Duch, \emph{Infrared problem in perturbative quantum field theory}, \arxiv{1906.00940v3}, Sections~5--6.
+\bibitem{shortweak} P.~Duch, \emph{Weak adiabatic limit in quantum field theories with massless particles}, \arxiv{1801.10147v2}.
+\bibitem{shortatlas} Theoretical Physics Research Atlas, \href{\domlink}{Problem 109, uniform-domain revision}, \texttt{a722fedb}.
+\bibitem{shortps} K.~Prabhu and G.~Satishchandran, \emph{Infrared finite scattering theory: amplitudes and soft theorems}, \arxiv{2402.18637v3}.
+\end{thebibliography}
+\endgroup

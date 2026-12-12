@@ -1,0 +1,49 @@
+\partbreak
+\shorttitle{Conclusion and phase check}
+\section{Completion of the argument and a phase check}\label{sec:check}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+First use Theorem~\ref{thm:domain}. It gives (0), the prescribed testing and the absolute convergence in (1) at every positive cutoff, as well as (D6) for comparing different profiles. These facts precede the construction of the scheme.
+
+At vertex number $n$, assume that the neutral estimates and the charged-line estimates have been obtained for smaller numbers. The proper cuts in Section~\ref{sec:neutral} then give the isotropic jets needed in Section~\ref{sec:scheme}. The extension there enforces A.1--A.10. With the lower-order charged estimates, the annular bound of Section~\ref{sec:line} gives the finite mass value before its subtraction. Equation (S11) fixes it. The rest of the proof of (L3) and the neutral bounds now apply at order $n$. Starting with the free vertex, this defines a single sequence of products. Only its low-order restrictions enter a given coefficient, and later choices do not change them.
+
+Apply the fixed-total-momentum bound of Section~\ref{sec:photon-norm} to the first part of Lemma~\ref{lem:photon-decomposition}. Its second part enters (P4)--(P6) with its actual phases. Together with (L3) for complete charged endpoints these yield (P7), the soft-leg estimate and the exterior estimate. In the timelike comparison the loss exponent of this receiving estimate is chosen first. Hence (T2) can be used inside the finite products in (T4). The cancellation (T6) and the marked-current comparison then give all the inputs of Theorem~\ref{thm:variation}. This proves (V1) for the sequence already fixed.
+
+Integration of the logarithmic radius derivative and interpolation between switches finish (1). The error in (D6) multiplied by the loss in (P7) tends to zero for any fixed $0<\kappa<1$, which justifies the pullback in (2). The same choice absorbs the derivative in (V7) and the corresponding half-line terms. The finite-cutoff Ward argument gives (3). Every application is at fixed order on fixed external vectors, even where the intermediate packets vary with $R$.
+\end{proof}
+
+\subsection{The surviving phase of an isolated charge}
+
+It is useful to distinguish deletion of the diagonal in $C_{s}$ from deletion of a commutator between the two half-lines. We give a direct check within the preceding construction. Take one electron or one positron on each side, compact smooth momentum packets in a fixed chart and no other particles. For the scheme with the central neutral normalization and (L7), the second-order form on this channel is
+\begin{equation*}
+ B_{\eta}^{[2]}(\Psi,\Psi')=\frac{i}{8\pi}(\Psi\mid\Psi').
+ \tag{I5}
+\end{equation*}
+
+To see this, let $O=A_{+}(g_{R})$ and $I=A_{-}(g_{R})$. The Coulomb sums in the two modifiers are empty. On the microscopic side the vacuum component tends to zero by the degree-six bound. For the connected component set $h=0$, $n=2$ in (L4). The spatial transfer integral fixes the intercept at zero. The two time integrals on the line give $|\widetilde{g}_{w}(w\cdot K)|^{2}$, with identical values for the two frequency orientations. The factor $(iq)^{2}$ cancels the photon metric sign. Dividing by $2!$ gives precisely (I1), acting by multiplication on the massive momentum. The use of (L3) here is justified by the joint center decay at the end of Section~\ref{sec:line} and compactness of the massive chart.
+
+For clarity, the creation wave in $O+I$, with the charge sign suppressed, is
+\begin{equation*}
+ Rw^{\mu}\int d^{4}z\,\eta(z)e^{ik\cdot z}
+               \int_{\mathbb{R}}du\,g(wu+z/R)e^{iRk\cdot w u}.
+\end{equation*}
+Put $K=Rk$. Taylor expansion in $z/R$ and $K\cdot z/R$ and integration by parts in $u$ give $Rw^{\mu}\widetilde{g}_{w}(w\cdot K)+O_{N}(\langle K\rangle^{-N})$. Indeed the integral on the full line has no boundary term, $w\cdot K\geq c|K|$ on the chart, and all moments of $|\eta|$ are finite. The error has shell norm $O(R^{-1})$ because $d\mu_{0}(k)=R^{-2}d\mu_{0}(K)$.
+
+The single microscopic vertex has the same wave to this accuracy on the paired packets. For emission at fixed outgoing spatial momentum $P$ set the incoming momentum to $P+b/R$. The four components of the scaled mismatch are $K^{0}+R(E_{P}-E_{P+b/R})$ and $\vec{K}-b$. As $|\nabla E|\leq v_{*}<1$ on the convex hull of the chart, their Euclidean norm dominates $c(|K|+|b|)$. Replacing the normalized spin current, packet and energy difference by their leading terms thus costs at most $O_{N}(\langle K\rangle^{-N})$ after integrating in $b$. The leading spatial Fourier inversion gives the wave just found. Absorption follows by adjunction. Other massive particle counts cannot contribute to a mixed term since the exterior factors preserve them. Each single half-line or reference wave has norm $O(\sqrt{1+\log R})$ by (D4), so the errors still tend to zero in the mixed terms.
+
+Consequently (I1) agrees up to $o(1)$ with the photon vacuum expectation of $-(O+I)^{2}/2$. The linear difference between the microscopic and full-line waves also makes the sector conjugation term $o(1)$. In the order of (I3), expansion of the three remaining exponentials gives
+\begin{equation*}
+ [e^{2}]\exp(-ieO)\exp\bigl(ie(O+I)\bigr)\exp(-ieI)
+        =\tfrac{1}{2}[O,I].
+\end{equation*}
+In the rest frame of the charge put $a=z^{0}-z'^{0}$, $r=|\vec{z}-\vec{z}'|$. The $A_{0}$ commutator is $i\,\operatorname{sgn}(x^{0}-y^{0})\delta((x-y)^{2})/(2\pi)$. At unit switching the two nonnegative proper times with sum $\tau$ give the following weight in $[O,I]$, integrated against the product of the boosted profiles,
+\begin{equation*}
+ \frac{i}{2\pi}\int_{0}^{\infty}\tau\,\operatorname{sgn}(\tau+a)
+       \delta((\tau+a)^{2}-r^{2})\,d\tau
+ =\frac{i}{2\pi}\,\frac{(r-a)_{+}-(-r-a)_{+}}{2r}.
+\end{equation*}
+At finite switching the sum of absolute root contributions is bounded by $C(1+|a|/r)$, integrable against the absolute profile product. Dominated convergence applies before averaging under $z\leftrightarrow z'$. The fraction then averages to $1/2$. The profile integrals are one, proving (I5). A constant of this kind is invisible to an estimate on the switch variation alone.
+
+\subsection{Scope of the result}
+
+The convergence claimed here is scalar and coefficientwise, after dressing and at fixed external vectors. In particular we have not asserted an extension to arbitrary Fock vectors, convergence of a series in $e$, a nonperturbative unitary scattering operator, asymptotic completeness, a result for interacting fields or equality with inclusive cross sections. The argument does not require a topology on a space of limiting forms. It relies on the explicit common domain for the profile transformations and on the quantitative, finite-order estimates for moving packets. The most sensitive steps for independent examination are the simultaneous photon bounds across different widths, the retention of phases under dilation and the transport of packet errors in the one-sided comparison.

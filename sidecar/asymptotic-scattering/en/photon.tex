@@ -1,0 +1,285 @@
+\partbreak
+\shorttitle{Neutral decomposition}
+\section[Decomposition of a neutral block]{Decomposition of a neutral block with the massive cuts retained}\label{sec:photon}
+The \hyperref[sec:photon-norm]{fixed-total estimate} applies to a cut carrying only photons. We now use it at successive relative distances inside a neutral block tested on a large spacetime scale. Whenever a massive particle crosses one of the cuts, we retain the actual oscillatory integral for the \hyperref[sec:position:elimination-of-long-massive-cuts]{common dilation argument}. Throughout this construction the numerical kernels act on tests. Only exterior particles and free cut lines are put on shell. The norm estimate requires no angular derivatives of intermediate photon states.
+
+\subsection[The decomposition lemma]{The decomposition lemma}\label{sec:photon:interface}
+Fix upper bounds on the number of vertices and particles. Constants may depend on these bounds and on $m$. Write $R\geq 2$ for the outer radius and put
+\begin{equation*}
+\mdmath{
+1\ll B=R^{b},\qquad 1\leq H=R^{D},\qquad 0<b\ll D .
+}
+\end{equation*}
+We allow energies up to $B^{C_0}$ and inverse lengths between $R^{-C_0}$ and $1$, with $C_0$ fixed. Choosing $D$ small and then $b$ small compared with $D$ makes the loss $(BH)^{C}$ in the main estimates at most an arbitrarily small power of $R$. Fixed powers of $\log R$ are included in $B^{C}$ with a constant depending on $b$. A rapid error is $O(R^{-N})$ for any preassigned $N$. The test seminorms needed for that error may depend on $N$. The exponents of the main bounds are independent of $N$.
+
+Use the normalization of Section~\ref{sec:scheme}. Consider a connected \hyperref[sec:neutral:notation-and-hypothesis]{neutral coefficient} with $m_1$ incoming and $m_2$ outgoing photon ports. These counts include photons exposed by Wightman contractions at an earlier causal split. At width $R^{-C_0}\leq t\leq 1$, test the vertex positions on scale $1/t$ about a common center. The rescaled smooth tests may have polynomial losses in $B$, with a fixed additional power of $B$ per derivative. In the application the center is at distance at most $B^{C}/t$ from the origin. We allow joint tests with spectator parameters. Separate the exterior plane waves from the smooth test and include the center integration in the coefficient. In norm bounds we suppress the phase of a common translation.
+
+Use the measures, weights $D_j$, fibers and normalization $s^{-4}$ of \hyperref[sec:photon-norm:positive-norms-and-scale]{the fixed-total estimate (F1)--(F5)}. Write $P,Q$ for the respective incoming and outgoing photon totals and $E=P^0+Q^0+t$.
+
+\begin{lemma}[Neutral block decomposition]\label{lem:photon-decomposition}
+A block of even valence $h=m_1+m_2\geq 4$ has an exact expansion into two classes of terms.
+\begin{enumerate}
+\item After the metric contractions and Ward substitutions specified below, the terms of the first class admit nonnegative kernel bounds $K_{\alpha,t}$, common to the admissible joint tests with bounded rescaled seminorms. Here $\alpha$ labels the branches, including dyadic choices. For almost every pair of totals, up to rapid tails, we obtain
+\begin{equation*}
+\mdmath{
+\sum_{\alpha}\|K_{\alpha,t}(Q,P)\|_{\mathcal{H}_{m_1}(P)\to\mathcal{H}_{m_2}(Q)}
+ \leq C(BH)^{C}t^{-4}\mathbf{1}_{\{|P-Q|\leq B^{C}t\}}
+ \sqrt{D_{m_1}(P;t)D_{m_2}(Q;t)} .
+}\tag{N1}
+\end{equation*}
+The sum of these positive kernels acts on the full product $L^2$ spaces with norm at most $C(BH)^{C}$. The right side of (N1) can be multiplied by $\min(1,E)^{\rho}$ for some $\rho>0$. Alternatively, restricting one specified photon to energy $r\leq\lambda$ gives the factor $\min(1,\lambda+t)^{\rho}$, possibly with a smaller exponent. The bounds allow on-shell shifts of the exterior arguments by $O(t)$ and enlargement of the test windows by fixed powers of $B$. Enlarge the energy restriction by the same uncertainty.
+
+In a transition with a single photon on one side, insertion of $g_t(w)=\sqrt{t/(w^0+t)}$ on one chosen crossing leg gives an additional factor $\sqrt{t}$ in (N1). One may simultaneously restrict a \emph{different} leg to be soft.
+
+\item Each term of the second class retains at least one explicit massive positive-frequency cut at separation $\gtrsim H$. It is a chronologically ordered product of lower kernels with the original smooth position test, smooth relative-position partitions, and on-shell lines between the factors. Any Ward derivative acts on a smooth position multiplier present before the affected kernel was split. The extra multipliers in the exposed photon momenta are smooth under their simultaneous positive dilation. Their dilation derivatives of order $j$ cost at most $B^{C(j+1)}$ times the initial polynomial bounds. No narrow localization in the massive cut momenta is imposed.
+\end{enumerate}
+Keep vacuum and two-port components whole. A vacuum component is $O(B^{C}t^2)$ including the center volume. A two-port component obeys (N1) with the stated gains. For a joint test symmetric in that component's own vertices, the basic bound gains a factor $t$ even in the $1\to 1$ channel. Odd valences vanish. All bounds multiply finite seminorms of the rescaled tests.
+\end{lemma}
+
+We construct the expansion first, then prove the uniform bound on the first class and its refinements. The distinction between an exact operation on a kernel and a subsequent estimate is essential whenever one descendant contains a massive cut.
+
+\subsection[Cut construction]{Cut construction}\label{sec:photon:cut-construction}
+Suppose first that $m_1,m_2\geq 2$. Keep the center separate and partition the relative positions smoothly into a core of diameter $\lesssim L_0$ and dyadic annuli outside it, where
+\begin{equation*}
+\mdmath{
+L_0=\max(H,1/E).
+}
+\end{equation*}
+Smooth overlapping dyadic windows in $E$, or a smooth scale comparable to the displayed maximum, avoid discontinuous choices in momentum. If the relative support lies in the core, no annuli are needed. On an annulus of inverse diameter $s$, the independent relative momentum windows have width $s$ and are centered at the corresponding signed shell momenta or at zero for unmarked slots. Every relative partition commutes with the center integration, so the total window keeps width $t$. Beyond diameter $1/t$ one may set $s=t$ and use a homogeneous causal partition there, or use the support bound $B^{C}/t$ and enlarge the apertures. Thus on nonempty annuli
+\begin{equation*}
+\mdmath{
+t\leq s\lesssim\min(E,1/H)
+}
+\end{equation*}
+up to the allowed aperture factors. In particular we may keep the whole test in the core when $1/t\leq H$ and use temperedness on that scale.
+
+When $E\leq 1/H$, the core has relative width $E$ and centers $O(E)$. After extraction of the center integral the absolute reduced bound is $B^{C}E^4$ for $h\geq 4$, by \hyperref[sec:neutral:isotropic-induction]{the isotropic estimate (U7)}. This applies to the full kernel on a relative test including the core cutoff. It requires no vanishing of Taylor coefficients of a separately truncated graph. For $E\geq 1/H$, temperedness on a core of size $H$ gives $(BH)^{C}$. Any fixed positive power of $\min(1,E)$ may be kept at the cost of a fixed power of $H$. The elementary fiber masses give the corresponding bounds in (N1).
+
+On each annulus make the following choices before estimating any norm.
+\begin{enumerate}
+\item Put $E_s=P^0+Q^0+s$. If $P^2\lesssim E_s s$ or $Q^2\lesssim E_s s$, with a threshold dominating the window constants, use the complete neutral tensor with the annulus multiplier. On the total window both inequalities hold with enlarged constants. Positivity of the individual energies puts all legs in a common tube about a null ray, or in an isotropic ball when the energy is small. By \hyperref[sec:neutral:main-estimate]{the boost estimate (U2)} and the two fiber masses, the reduced fixed-total norm is bounded by
+\begin{equation*}
+\mdmath{
+B^{C} E_s^{2+h/2}s^{2-h/2}(E_s s)^{(h-4)/2}
+    =B^{C}E_s^h .
+}
+\end{equation*}
+This is the \hyperref[sec:photon-norm:near-null-total-and-the-parent-singleton-boundary]{near-null case of the fiber estimate}. It gives a positive power of the total energy since $s\lesssim B^{C}E$. The same argument applies directly to the whole block at width $t$ whenever the corresponding condition holds at that width.
+
+\item Elsewhere use causal factorization into two nonempty groups. On the unit annulus in relative positions choose a future timelike projection in which the projected diameter is bounded below. Indeed, for a displacement $z$ realizing the diameter, $\sup_{|\vartheta|\leq 1/4}|z^0+\vartheta\cdot\vec{z}|=|z^0|+|\vec{z}|/4$. Order the projected vertices. The largest consecutive gap is at least the projected diameter divided by the number of gaps. Split there. The strict separation persists on a neighborhood with a smaller constant. Compactness gives a finite smooth partition and a uniform positive gap in units of the diameter. Every displacement between the groups has at least this projected separation. For a causal displacement the order of a timelike projection agrees with its time orientation.
+
+Use A.4 and the exact connected Wick expansion. If a massive particle crosses this cut, keep the resulting term in the second class. For an earlier point $x$ and a later point $y$ both the electron and positron contractions carry the phase $e^{-ip\cdot(y-x)}$ with $p\in H_m$. The projected separation is $\gtrsim H$. The original signs, spin factors, position tests and phases of the entire term are retained. For a cut carrying only photons the lower numerical components are complete neutral kernels with marked currents. The \hyperref[sec:photon-norm:kernel-and-induction-hypothesis]{count of component conservation deltas} applies.
+
+\item If a layer needs a contraction gain in \hyperref[sec:photon-norm:composition-away-from-null-total-momentum]{the composition estimate (F6)}, choose one crossing edge $w$. Use the \hyperref[sec:photon-norm:singleton-and-soft-transition]{null basis of (F8)} at a single-photon transition. For the leading direction $w^{\mu}/w^0$, apply A.10 to the complete opposite current kernel \emph{before} any further split of that kernel. This identity has no contact terms because the other slots are neutral. Write $T_{\mu}$ for this current kernel and $x$ for the current position. With $\varepsilon=\pm 1$ the position-space identity is
+\begin{equation*}
+\mdmath{
+\frac{w^{\mu}}{w^0}
+ \left\langle T_{\mu},e^{i\varepsilon w\cdot x}\Phi\right\rangle
+ =
+ \frac{i\varepsilon}{w^0}
+ \left\langle T_{\mu},e^{i\varepsilon w\cdot x}\partial^{\mu}_x\Phi\right\rangle .
+}
+\end{equation*}
+This follows by integration by parts. The slot $x$ carries only the displayed wave, so the derivative of the remaining smooth multiplier costs $O(B^{C}s)$. Make the division only for $w^0\gtrsim s$, using a smooth cutoff. At smaller energies $g_s(w)$ is bounded below. The remaining projections are algebraic. No derivative of a wave packet is needed.
+
+If both ends are single-photon transitions, pair their tensor components by the metric directly. Keep any transition with an empty or single-photon side whole. Recurse as needed on lower components having at least two photons on each side. Each split strictly decreases the vertex count. If any subsequent cut contains a massive line, retain the whole branch in the second class, including every derivative already transferred to the position test.
+\end{enumerate}
+
+The transition type and the choice of an incident crossing edge depend only on discrete labels. For a dyadic partition the scale of each term is fixed, and its dependence on the momenta occurs through smooth multipliers. Use overlapping smooth functions of energy divided by its scale and of the ratios $P^2/(E_s s)$ and $Q^2/(E_s s)$, normalized by their respective thresholds. Under simultaneous positive dilation of the photon momenta each invariant square scales quadratically. The normalized ratios have bounded dilation derivatives on their transition regions, uniformly even at small angular separation. The null basis can be taken in finitely many angular charts and is unchanged under dilation. There is no narrow cutoff in the difference of nearly equal massive energies.
+
+A Ward derivative costs the width $s$ at the split where the identity was applied. Earlier position multipliers have inverse lengths at most this large up to aperture factors. Later relative partitions are introduced after that derivative has been taken. These facts give the claimed bounds on the multipliers of a second-class term. In particular neither the narrower total width $t$ nor any later relative width is substituted for that $s$.
+
+\subsection[Relative normalization and apertures]{Relative normalization and apertures}\label{sec:photon:relative-normalization-and-apertures}
+For the estimates we can pass between the full test including the absolute center and the \hyperref[sec:photon-norm:kernel-and-induction-hypothesis]{reduced pairing} $M_t$ multiplied by $t^{-4}\mathbf{1}_{\{|P-Q|\leq B^{C}t\}}$, up to rapid tails. Indeed let $\Delta=Q-P=O(B^{C}s)$ at width $s$. A relative test can be supplemented with a center test $\chi(sX)e^{-i\Delta\cdot X}$, where $\int\chi=1$. Its phase cancels the common plane wave. The resulting pairing is exactly $s^{-4}$ times the relative pairing, and the rescaled derivatives of the added test are bounded up to aperture factors. Conversely the center integral yields this volume with Fourier decay in the total discrepancy. No auxiliary center test occurs in a Ward operation or in a retained massive remainder.
+
+At a cut of common relative width $s$, the relative momenta of the components and all but one of their totals give linear coordinates of fixed nonzero Jacobian. At fixed shell momenta the independent relative variables are tested on a joint Schwartz function translated by the shell momenta. The component deltas evaluate the other coordinates. A smooth multiplier on an annulus in relative position changes the relative width to $s$ by \hyperref[sec:photon-norm:smooth-shell-and-tail-estimates]{rescaling on the annulus}. Later partitions act on subsets of the remaining coordinates.
+
+Choose one vertex as an anchor at each node of the decomposition. One child inherits its parent's anchor. Use a single absolute center at the root, $c_0-1$ child-center differences at a split with $c_0$ components, and internal differences in each child. Multiply the root center by $t$ and the new differences by $s$ to normalize them. Including the root at the first split, the volume factor is
+\begin{equation*}
+\mdmath{
+t^{-4}s^{-4(c_0-1)}
+   =(s/t)^4\prod_{j=1}^{c_0}s^{-4}.
+}
+\end{equation*}
+This accounts for the precise factor $(s/t)^4$ in the fixed-total estimate (F6) when restoring a full kernel per child. Individual child centers can be much farther than $O(1/s)$ from the origin. Translate each child as a whole and extract its common phase. Keep that phase out of the differentiated child test. At the next split repeat the procedure on the child variables, having already accounted for translation at the preceding width.
+
+Equivalently one takes the Fourier transform of a smooth test in nested rescaled differences and a single center, integrating by parts in these independent coordinates. The change from vertex positions to this system is triangular up to permutation and fixed linear combinations. A derivative in a shorter relative coordinate changes a normalized ancestor coordinate by at most a ratio of lengths, bounded up to aperture factors. The center transform of a parent test thus belongs to a bounded family of relative tests with any fixed extra seminorms required by the lower induction. Sibling center coordinates and their relative tests may be left as parameters until their own integrations. This applies with a separate root for each top component tested against the same spacetime function.
+
+\paragraph{Fourier tails.}
+We discard momenta outside enlarged windows only in estimates. Before any improvement, temperedness with a fixed distribution order gives polynomial growth in $R$ and the shell energies. At each split the total positive energy crossing the cut is bounded by the energy entering its earlier group plus the sum of the absolute injection energies. Iterating this inequality bounds the unrestricted volume of the cut integrations by a polynomial in the exterior energies and the discrepancies. Thus fixed extra decay in the discrepancies suffices for absolute integration.
+
+A discrepancy larger than $B^{j}s$ on any component gives rapid decay by Fourier transformation in its center. Translating all vertices of that component together leaves smaller relative partitions unchanged. A differentiated earlier cutoff costs its inverse length times a fixed power of $B$. The depth of the construction is bounded. More explicitly, suppose $L$ additional rescaled derivatives of the smooth test cost at most $C_L B^{a_0+a_1L}$. After a fixed number of derivatives for the polynomial volumes, $L$ further integrations by parts on the tail give a bound of the form
+\begin{equation*}
+\mdmath{
+C_L R^{C_1}B^{a_0-(j-a_1)L}
+}
+\end{equation*}
+with $C_1$ independent of $L$. Choose $j>a_1$ and then, at fixed $b>0$, choose $L$ for the desired rapid error. These extra seminorms enter only the error. The equivalent dyadic summation is given in \hyperref[sec:photon-norm:smooth-shell-and-tail-estimates]{the shell estimate}. The actual terms passed to the common dilation keep their full smooth position tests and original phases.
+
+\paragraph{Choice of apertures.}
+First fix the position derivative bounds. Next choose the enlarged windows $B^{j}s$ for tails and inherited shifts at all levels. Finally choose a larger threshold $B^{j'}E_s s$ for the near-null branch, with $j,j'$ fixed exponents that may vary between the finitely many levels. A displacement $O(s)$ changes a total square by $O(E_s s)$. Take enough overlap to cover all admitted displacements. On the near-null branch the tube estimate covers all these centers. On the other branch keep the lower threshold larger than the total perturbation in the Schur argument, including spectator shifts. Thresholds on physical photon momenta cause no additional position derivatives.
+
+To apply the boost bounds on the enlarged tubes, take effective width $u=B^{C}s$ and energy parameter $\max(E_s,u)$. Returning to the original test widths costs fixed powers of $B$ from the determinants and finite-order derivatives. For the two-port remainder in \hyperref[sec:neutral:main-estimate]{the neutral estimate (U3)}, if the enlarged width is comparable to or larger than the energy, use the isotropic remainder of order six. If $u\gtrsim 1$, then $1/s\lesssim B^{C}$, and temperedness gives the required bounds at a polynomial cost. These choices cover the finitely many aperture enlargements throughout the induction.
+
+\subsection[Joint tests and positivity]{Joint tests and positivity of the envelope}\label{sec:photon:joint-tests-and-positivity-of-the-envelope}
+We now specify the order of contractions, suprema and integrations. A bound on the norm of each signed operator would leave open whether the same estimate survives smoothing the spectators.
+
+\paragraph{Energy on a fiber.}
+We record a scalar estimate that will allow a restriction on one photon of the positive kernel.
+Under the normalized fiber measure associated with $d\Phi_l(Z)$ for $l\geq 2$ and future timelike $Z$, a specified photon satisfies
+\begin{equation*}
+\mdmath{
+\Pr(k^0\leq\lambda)\lesssim_l\min(1,\lambda/Z^0).
+}\tag{N2}
+\end{equation*}
+In the rest frame of $Z$, the energy fraction $z=2k\cdot Z/Z^2$ equals $1$ for $l=2$ and otherwise has density proportional to $z(1-z)^{l-3}$ on $(0,1)$. The direction is uniform at fixed $z$. For a boost of speed $v$, the energy becomes $zZ^0(1+v\cos\theta)/2$. The conditional probability is at most $C\min(1,\lambda/(zZ^0))$, uniformly in $v$. Indeed for $v\leq 1/2$ the energy is bounded below by $zZ^0/4$, and otherwise the allowed interval in $\cos\theta$ has length at most $4\lambda/(zZ^0)$. Integrability of $1/z$ gives (N2).
+
+\begin{lemma}[Uniform bound for the first class]
+The first-class terms satisfy (N1) and its total-energy refinement with nonnegative kernels uniform under the stated shifts and joint tests. At a single-photon transition the total-energy refinement is compatible with the additional factor $\sqrt{t}$ from a marked crossing leg.
+\end{lemma}
+
+\begin{proof}
+We induct on the vertex count. In normalized real coordinates $z$, put
+\begin{equation*}
+\mdmath{
+q_J(\phi)=\max_{|\alpha|\leq J}\sup_{z}
+               (1+|z|)^J|\partial^{\alpha}\phi(z)|.
+}
+\end{equation*}
+Use smooth tests of compact support with room for enlargement, or the corresponding rapidly decreasing tests. For a reduced terminal functional $T_k$ at fixed shell tuple $k$, take
+\begin{equation*}
+\mdmath{
+M(k)=\sup_{q_J(\phi)\leq 1}|T_k(\phi)| .
+}
+\end{equation*}
+Here $J$ is sufficiently large and finite. For the tests with aperture losses, a bound $q_j(\phi)\leq C_j B^{a_0+a_1j}$ through $j=J$ contributes only a fixed power of $B$ to the main estimate. On a Fourier tail the same bound is used through a larger order depending on the requested decay. One can also use the explicit scalar bounds for the isotropic, boosted or compact region. Include all enlarged centers for which that branch is selected. Sum the absolute values of the finitely many tensor terms in the basis appropriate to the terminal estimate. In particular, near the light cone we estimate the complete tensor in a single boosted basis before undoing the boost.
+
+At an empty or single-photon side we use the \hyperref[sec:photon-norm:singleton-and-soft-transition]{full terminal estimates (F7)--(F10)} without a relative split. In a transition $1\leftrightarrow l$ with $l\geq 3$, the reduced norm divided by the square-root weights is bounded by $B^{C}E^{l+1}$. For $1\to 1$ the corresponding bound is $B^{C}E^2$. Inserting $g_t(w)$ costs at most a further factor $B^{C}\sqrt{t/E}$ in either bound, by (F10) on the many-particle side or directly on the single-photon side. Thus a positive power of $E$ remains after extracting $\sqrt{t}$. Here $E$ is the energy scale of this particular transition. For an empty side, $E\lesssim B^{C}t$ and the reduced norm after division by the weights is $O(B^{C}t^2)$ or smaller. This too suffices for both gains. Together with the core and near-null bounds, these estimates give all terminal cases.
+
+For a selected edge use the null basis directed along $w$. In this basis the leading, transverse and opposite null components at a single-photon transition have relative bounds $1,g_s(w),g_s(w)^2$. If both ends have this form, the metric pairs opposite null components or two transverse components, giving $g_s(w)^2$. Allocate one $g_s(w)$ to each end. When just one end needs a gain, the leading direction is contracted with the opposite full current by the Ward operation above. For $w^0\gtrsim s$ this costs $O(B^{C}s/w^0)=O(B^{C}g_s(w)^2)$, while the other projections already give at least one $g_s(w)$. The differentiated test is normalized at the present scale before the opposite child is estimated. Only after this linear combination do we sum the absolute values of the resulting terms, keeping their allocated gains.
+
+For two functionals bounded respectively by $M_i(k_i)q_{J_i}$, successive testing of a joint function $\Phi(z_1,z_2)$ gives
+\begin{equation*}
+\mdmath{
+|(T_{k_1}\otimes T_{k_2})(\Phi)|
+    \leq M_1(k_1)M_2(k_2)\,q_{J_1+J_2}(\Phi).
+}
+\end{equation*}
+In fact derivatives in $z_1$ commute with testing in $z_2$, and $(1+|z_1|)^{J_1}(1+|z_2|)^{J_2}\leq (1+|z|)^{J_1+J_2}$. The differentiations are on the joint test. They never act on the scalar bounds $M_i$. Derivatives in smooth spectator parameters can be kept outside by increasing the joint seminorm. At fixed crossing momenta and fixed component totals, evaluation in the independent component-total variables has the same property after rescaling and accounting for the Fourier volumes. Partial Fourier transformation in the independent centers is continuous on Schwartz space, so it requires only a fixed increase of the seminorm order. This procedure involves no differentiation in shell coordinates, even at the tip of the light cone.
+
+For a photon cut of a parent block, take as reduced bound the sum, over the finite contraction terms and cut assignments, of
+\begin{equation*}
+\mdmath{
+s^{-4(c_0-1)}
+ \int\prod_{e}d\mu_0(w_e)
+ \prod_{j=1}^{c_0}\left[
+ \mathbf{1}_{\{|\Delta_j|\leq B^{C}s\}} M_j(k_j,w)
+ \right].
+}\tag{N3}
+\end{equation*}
+Here $k_j$ is the tuple of exterior legs of child $j$, $w$ denotes the crossing momenta, and $\Delta_j$ is the child's net four-momentum discrepancy. Each $M_j$ includes its allocated gains and enlarged apertures. The parent center factor $t^{-4}\mathbf{1}_{\{|P-Q|\leq B^{C}t\}}$ is still outside. For a Ward gain assign the factor to the single-photon end, using the normalized differentiated test on the opposite child. A smooth cutoff in $w^0/s$ separates the range of division by $w^0$.
+
+Apply the tensor inequality inside the integral before using the triangle inequality. This gives (N3) for every joint test in the unit ball of a single enlarged parent seminorm, with any prescribed finite number of spectator derivatives. Repeating the argument in disjoint variables covers several blocks tested against one spacetime function. Near a null parent total we use the scalar bound on the complete annulus in place of (N3). That bound concerns the whole tensor and does not estimate the sum of absolute values of the lab components of a prior cut.
+
+To take a supremum over the $O(t)$ shifts of the parent momenta, first use the union of overlapping branch windows. In (N3) hold $w$ fixed. The shifts then enlarge each child window by at most the sum of the exterior displacements. Denote the nonnegative bracket in (N3) by $F_j$ and the product of the cut measures by $d\mu(w)$. If $k'$ ranges over the allowed shifts, then
+\begin{equation*}
+\mdmath{
+\sup_{k'}\int d\mu(w)\prod_{j} F_j(k'_j,w)
+  \leq\int d\mu(w)\prod_{j}\sup_{k'_j} F_j(k'_j,w).
+}
+\end{equation*}
+The right side allows the child shifts independently. The same integral of enlarged child bounds therefore dominates all shifted kernels. At the coarser relative width $s$ one may likewise shift the arguments of the width-$s$ child bounds by $O(s)$. In this operation the narrower parent window of width $t$ remains on the original exterior totals.
+
+At a single-photon terminal the selected $w$ is unchanged. The angle bound $B^{C}g_s(w)$ in the null-basis estimate (F8) persists for the shifted single photon because positivity and the enlarged total window give the same bound on the opposite light-cone coordinate. If the displacement is comparable to the single photon energy, all incident energies are $O(B^{C}s)$, so enlarging the scalar constant suffices. The other gains in (N3) depend only on the crossing momenta held fixed in this step and on energy scales comparable up to aperture factors. The overlap chosen above covers the transition to the near-null case. Measurability follows from the explicit scalar bounds and positive integrals, or by taking countable dense test families in slightly enlarged windows.
+
+We can now apply \hyperref[sec:photon-norm:spectator-and-common-intermediate-space]{spectator smoothing (F14)} to these positive kernels. Each spectator of one layer is active in the other by connectedness. The enlarged active bound dominates the old argument at every intermediate momentum in the smoothing ball. The smoothing kernel has integral at least one in either direction, and the exterior wave functions retain their arguments. The selected crossing edge stays fixed. This pointwise domination precedes disintegration.
+
+By the threshold choice, the input, intermediate and output invariant squares are comparable on this branch. The intermediate state has at least two photons. The \hyperref[sec:photon-norm:a-tensor-product-estimate]{layer estimates (F12)--(F13)} lose at most $B^{C}s^{-1/2}$ per layer. In every layer requiring compensation, the direct empty-side gain or the single-photon gain on the chosen edge supplies $\sqrt{s}$. Thus each layer contributes at most $C(BH)^{C}s^{-4}$ on its total window. The one intermediate four-momentum integration gives volume $O(B^{C}s^4)$. Restoring the factor $(s/t)^4$ and the narrower parent window gives (N1) by (F6).
+
+For the total-energy gain, positivity, the component windows and $s\lesssim B^{C}E$ bound each intermediate total energy and every child energy scale by $O(B^{C}E)$. Use the lower total-energy gain on any one active component. As shown at the terminals, it remains available even on the factor supplying the layer gain. The remaining factors use their ordinary bounds. At each scale the number of choices is bounded. Each dyadic sum costs only a logarithm, and the depth is bounded by the vertex count. Summing the positive bounds completes the induction with a fixed $\rho>0$. No pointwise bound on the complete high-energy coefficient was assumed in advance of treating the massive remainders.
+\end{proof}
+
+\subsection[One prescribed soft photon]{One prescribed soft photon}\label{sec:photon:one-prescribed-small-photon}
+A cloud bounded by $1/(r+R^{-1})$ can have nonvanishing norm even in a shrinking radial interval. Indeed $\int_0^{1/R}r(r+R^{-1})^{-2}\,dr=\log 2-1/2$. We use the energy distribution (N2) to obtain decay from the attached block.
+
+\begin{lemma}[Restriction of a specified leg]
+Restrict one exterior photon to energy at most $\lambda$, and put $u=\min(1,\lambda+t)$. Then (N1) gains $u^{\rho}$ for some $\rho>0$, including in the presence of the single-photon contraction gain on a different leg.
+\end{lemma}
+
+\begin{proof}
+If the specified leg is alone on its side, the total window gives $E\lesssim B^{C}u$, so use the total-energy gain. An empty opposite side already forces $E\lesssim B^{C}t$. In the remaining cases, whenever a scalar bound is available, apply (N2) to the many-particle fiber containing the specified leg. The restriction multiplies the square root of the fiber mass by the square root of the probability bound. When this side has energy less than a sufficiently small fixed fraction of $E$, the total window again gives $E\lesssim B^{C}t$.
+
+Consider the transition $1\leftrightarrow l$, $l\geq 3$, with a marked crossing leg $w$ distinct from $k$. When both are on the many-particle side, the normalized fiber expectation satisfies
+\begin{equation*}
+\mdmath{
+\mathbb{E}_{Z}\!\left[g_t(w)^2\mathbf{1}_{\{k^0\leq\lambda\}}\right]
+ \lesssim_l \frac{t}{t+Z^0}\bigl(1+\log(1+Z^0/t)\bigr)
+                 \min(1,\lambda/Z^0).
+}
+\end{equation*}
+For $w^0\leq Z^0/2$, condition on $w$. The remaining $l-1\geq 2$ photons have the ordinary normalized phase measure at $Z-w$, with energy at least $Z^0/2$. Apply (N2) there and then \hyperref[sec:photon-norm:singleton-and-soft-transition]{the fiber average (F10)} to $g_t(w)^2$. For $w^0>Z^0/2$, use $g_t(w)^2\lesssim t/(t+Z^0)$ and apply (N2) directly. If $w$ is the single photon on its side, its weight is constant on the other fiber. These arguments require no independence of $k$ and $w$.
+
+The positive energy powers already obtained at a single-photon terminal absorb the inverse square root of energy from (N2) in addition to the one from (F10). The same calculation without $g_t$ works for a near-null terminal with $m_1,m_2\geq 2$, since only one of the two square roots of fiber masses is restricted. Shifting an exterior argument by the admitted uncertainty replaces $\lambda$ throughout these bounds by at most $\lambda+O(B^{C}t)$.
+
+For the core and the remaining annuli, suppose $u<1$. If $E\leq B^{C}u^{1/2}$, the total-energy gain suffices. Otherwise, taking the aperture constant sufficiently large, both sides have energy $\gtrsim E$ by the narrower total window. Applying (N2) at the original width $t$ before spectator smoothing gives a factor $O(B^{C}u^{1/4})$ in the norm of a scalar bound. On the core the reduced scalar bound is $B^{C}E^4$ when $E\leq 1/H$ and at worst $(BH)^{C}\max(1,E^{-M})$ for fixed $M$ otherwise. In the latter range the inverse energy costs at most $H$. Thus the core admits the desired gain.
+
+On a relative annulus the reduced positive cut bound admits a crude scalar estimate $B^{C}s^{-M}$ for some fixed $M$. Indeed the relative radius is $O(B^{C}/s)$. In an already divided term all lower factors have relative positions within this bound. All later inverse widths and $H$ are at most $O(B^{C}/s)$ on this annulus. Use their finite tempered seminorms, the positive-energy volume bound and the finite number of factors. Each Ward denominator costs at most a fixed power of $1/s$ up to aperture factors. This estimate can be applied directly to the positive integrals of the terminal bounds, before inserting any spectator smoothing. Choose
+\begin{equation*}
+\mdmath{
+0<\eta<\frac{1}{8(1+M)} .
+}
+\end{equation*}
+If $s\geq u^{\eta}$, the preceding probability factor leaves at least the gain $u^{1/4-\eta M}$ up to polynomial losses in $B$.
+
+If $s<u^{\eta}$, the specified leg is active in a lower component. Smoothing a spectator in the other layer moves this argument by $O(s)$. Dominate its old restriction by allowing energy $\lambda+O(B^{C}s)$ on the active component. Its inductive gain is bounded by
+\begin{equation*}
+\mdmath{
+\min(1,\lambda+C B^{C}s)^{\rho_{\mathrm{lower}}}
+       \lesssim B^{C}u^{\eta\rho_{\mathrm{lower}}}.
+}
+\end{equation*}
+This leg is distinct from the newly chosen crossing edge, if any, at the split. Hence all gains needed for the layer Schur bounds remain available. Apply (F12)--(F14) of the fixed-total estimate as before, with arbitrary other spectators and joint tests. Reducing the exponent finitely many times proves the claim.
+\end{proof}
+
+\subsection[The symmetric two-port estimate]{The symmetric two-port estimate}\label{sec:photon:the-symmetric-two-port-estimate}
+\begin{lemma}[Two-port cancellation]
+Keep a complete two-port component with its physical plane waves separated. Suppose the joint scalar test is symmetric under permutations of this component's own vertices at fixed remaining arguments. Then (N1) for this component gains a factor $t$ up to the allowed losses.
+\end{lemma}
+
+\begin{proof}
+For an empty side use the soft terminal bound. For a $1\to 1$ transition with $E\lesssim B^{C}t$, the isotropic estimate already suffices. Suppose $E\gg B^{C}t$ and write $p,p'$ for the incoming and outgoing null momenta. On the total window $d=p'-p=O(B^{C}t)$. In \hyperref[sec:neutral:main-estimate]{the neutral estimate (U3)}, any set with an odd number of current slots contains exactly one of these two ports. With the axis along $p$, the sum of the plus components at the center has magnitude comparable to $E$, even after the small interaction injections. The order-six remainder beyond the degree-four Taylor polynomial, transformed back to the original frame, is bounded after relative testing by
+\begin{equation*}
+\mdmath{
+B^{C}(E/t)(Et)^3=B^{C}E^4t^2 .
+}
+\end{equation*}
+
+To evaluate the polynomial, use the signed shell momenta $-p,+p'$ and the injections $q_i$ at the $n$ vertices. Take their signs as they enter the Fourier arguments of the kernel, so that $\sum_i q_i=-d$. Take the reference point $-p,+p$ with zeros elsewhere. The displacement from it is $q_i+\mathbf{1}_{\{i=i_{\mathrm{out}}\}}d$ in slot $i$, where $i_{\mathrm{out}}$ denotes the outgoing port. These displacements sum to zero. All are of size $O(B^{C}t)$ in the tested estimate, with Schwartz tails controlled as above.
+
+The constant term vanishes since each possible contraction has a factor $p^2$. Lorentz covariance and parity restrict the linear term to the form
+\begin{equation*}
+\mdmath{
+p_{\mu}p_{\nu}\left(\sum_{i} c_i\,p\cdot q_i+c_{\mathrm{out}}\,p\cdot d\right).
+}
+\end{equation*}
+Indeed any other contraction of three copies of $p$ with one displacement and two free indices contains $p^2$. On the affine hyperplane of fixed injection sum, the integration measure and the scalar test are permutation symmetric. Here we use the full injection test, or a symmetric cutoff in all $n$ slots when estimating a tail. Each $q_i$ in this linear pairing therefore has the same integral as the average $-d/n$. Both exterior momenta are null, so
+\begin{equation*}
+\mdmath{
+2p\cdot d=(p')^2-p^2-d^2=-d^2 .
+}
+\end{equation*}
+Thus the linear term after testing is $O(B^{C}E^2t^2)$. Terms with two or more displacements obey the same bound directly. Together with the remainder this gains a power of $t$ after division by the product of square-root weights, comparable here to $tE$.
+
+This argument applies at fixed spectator arguments and survives their integration by linearity. It uses the symmetry of the injection test before any position split inside the component and before taking absolute values of the linear terms. When a switching variation can occupy different slots, sum those positions first. The extra cancellation requires on-shell momenta and the stated symmetry. If a prior Ward derivative breaks the symmetry, only the ordinary bound (N1) is invoked.
+\end{proof}
+
+\subsection[Composition of the bounds]{Composition of the bounds}\label{sec:photon:how-the-norm-is-used}
+\begin{proof}[Proof of Lemma~\ref{lem:photon-decomposition}]
+The cut construction is an identity obtained by smooth partitions, causal factorization, the connected Wick expansion and the full-current Ward identity. Its second class retains the actual massive phases and signed coefficients for the common dilation. For the first class the preceding bounds give (N1) with the stated gains. Weighted Schur with weights $\sqrt{D_j}$ and \hyperref[sec:photon-norm:positive-norms-and-scale]{the total-window integral (F2)} gives the ordinary product-$L^2$ bound, with the factor $t^{-4}$ canceled by the window volume. The same reasoning retains the gain for one prescribed soft photon.
+
+The complete two-port case follows from the terminal estimates and the symmetry argument. For a vacuum component the isotropic degree six of \hyperref[sec:neutral:isotropic-induction]{(U7) in the neutral scaling estimate} gives $O(B^{C}t^6)$ before the center volume $t^{-4}$, hence $O(B^{C}t^2)$ in all. Charge conjugation makes the odd components vanish.
+\end{proof}
+
+A finite chronologically ordered network of first-class blocks can now be estimated by composing their nonnegative $L^2$ bounds. At each step tensor with identities on spectators. Multiple edges may join a pair of blocks, and the chronological order excludes directed cycles. Fixed particle counts absorb the finite index sums. Bounds on packets may be products of one-variable $L^2$ functions. Either external side may also carry a joint $L^2$ function, for example a pair with an angular restriction. The position test need not factor, since the joint seminorm argument bounds the pairing pointwise by this network.
+
+If a marked contraction joins two blocks of different scales, apply the same Ward substitution on the complete opposite endpoint before its expansion. The derivative cost is set by the position scale of that endpoint. A much shorter length there can entail a larger cost, as accounted for in \hyperref[sec:position:a-remote-exterior-cell]{the exterior estimate}. Formula (N3) serves only as a positive bound in the \hyperref[sec:position]{proof of (P7)}. No Fourier window introduced for estimation, supremum over nearby arguments or spectator smoothing is applied to an actual massive remainder.

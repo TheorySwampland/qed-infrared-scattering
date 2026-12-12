@@ -1,0 +1,435 @@
+\partbreak
+\shorttitle{统一测试域}
+\section[统一测试域与相对修饰算符]{统一测试域与相对修饰算符}\label{sec:domain}
+
+本节采用文献 \cite{atlas} 的符号约定和统一测试域。以下直接证明这个域的不变性，无需将文献 \cite[定理~5.10]{duch} 应用于该域。
+
+\begin{theorem}\label{thm:domain}
+对任意 $m>0$ 和任意容许的扇区输入，轮廓交织算符满足 (0)，其中包括复合律与 Krein 伴随恒等式，且各阶系数均与 $Q_{B}$ 和 $Q_{\mathrm{gh}}$ 对易。对满足 A.1--A.10 的任意方案，(1) 中有关有限截断的断言逐阶成立。这些结论无需额外的归一化条件。
+\end{theorem}
+
+统一测试域有两个关键性质。首先，带质量动量重合集的同一个零邻域适用于所有无质量变量，因而对一个光子动量积分后仍然有效。其次，邻域的宽度允许在无穷远处趋于零。为处理任意小的间距，先证明 Coulomb 乘子关于带质量动量的各阶导数都能用动量与间距倒数的多项式控制。本节末尾给出相对修饰算符作用在波包上的误差估计。\hyperref[sec:limit:profile-covariance]{轮廓协变性的证明}还将用到独立的散射系数估计。
+
+\subsection[质量壳上的乘子估计]{质量壳上的乘子估计}\label{sec:domain:a-multiplier-estimate-on-the-massive-shell}
+
+出射电流取 $s=+1$，入射电流取 $s=-1$。本节记 $\epsilon=R^{-1}\in(0,1)$、$g_{R}(x)=g(\epsilon x)$、$\ell_{\epsilon}=1+\log R$。除非另有说明，均假定 $g(0)=1$。对 $p_{i}=mv_{i}=(E_{i},\mathbf{p}_{i})$，记 $a=v_{1}\cdot v_{2}$。估计中一律用欧氏范数，并记 $\langle x\rangle=(1+|x|^{2})^{1/2}$。在 $\mathbf{p}_{1}=\mathbf{p}_{2}$ 以外，令
+\begin{equation*}
+\mdmath{
+\Lambda=\left(2+|\mathbf{p}_{1}|^{2}+|\mathbf{p}_{2}|^{2}
+                  +|\mathbf{p}_{1}-\mathbf{p}_{2}|^{-2}\right)^{1/2}.
+}
+\end{equation*}
+对于双粒子核，$F=O_{*}(b)$ 表示每个导数 $\partial_{(\mathbf{p}_{1},\mathbf{p}_{2})}^{\alpha}F$ 的绝对值都不超过 $C_{\alpha}\Lambda^{N_{\alpha}}b$。各指数有限且与截断无关。常数可依赖于质量和有关函数的有限个 Schwartz 半范数。沿两动量之间的线段对 $E(\mathbf{p})$ 使用中值定理，得到
+\begin{equation*}
+\mdmath{
+2m^{2}(a-1)
+=|\mathbf{p}_{1}-\mathbf{p}_{2}|^{2}-(E_{1}-E_{2})^{2}
+\ \ge\ \frac{m^{2}|\mathbf{p}_{1}-\mathbf{p}_{2}|^{2}}
+                  {m^{2}+\max_{i}|\mathbf{p}_{i}|^{2}}.
+}
+\end{equation*}
+特别地，$a-1\gtrsim_{m}\Lambda^{-4}$ 且 $a+1\lesssim_{m}\Lambda^{2}$。
+
+\begin{lemma}
+对实 Schwartz 函数 $f_{1},f_{2}$，令 $M_{i}=\int f_{i}$，将双粒子 Coulomb 积分写成
+\begin{equation*}
+\mdmath{
+\Phi_{s}(f_{1},f_{2},g_{R},p_{1},p_{2})
+=\int D(x_{1}-x_{2})\prod_{i=1}^{2}
+       \bigl[g_{R}(x_{i})j_{s}(f_{i},p_{i};x_{i})\,d^{4}x_{i}\bigr].
+}
+\end{equation*}
+存在两个光滑的 $O_{*}(1)$ 函数，其中 $\mathcal{C}_{s}(f_{1},f_{2})$ 与 $g$ 无关，$G_{s}(g)$ 与 $f_{1},f_{2}$ 无关，且
+\begin{equation*}
+\mdmath{
+\Phi_{s}(f_{1},f_{2},g_{R},p_{1},p_{2})=
+ M_{1}M_{2}\left(\frac{\log R}{4\pi\sqrt{a^{2}-1}}+G_{s}(g)\right)
+ +\mathcal{C}_{s}(f_{1},f_{2})+O_{*}(\epsilon\ell_{\epsilon}).
+}\tag{D1}
+\end{equation*}
+这两个函数还依赖于速度。若 $M_{1}M_{2}=0$，则极限及其关于带质量动量的各阶导数都与开关函数无关。估计不要求相对速度有固定的正下界。
+\end{lemma}
+
+\begin{proof}
+写成 $x_{i}=z_{i}+s\tau_{i}v_{i}$，其中 $\tau_{i}\ge0$。固定 $\epsilon>0$ 后，对正测度 $D(x_{1}-x_{2})\,d^{4}x_{1}\,d^{4}x_{2}$ 的绝对收敛保证可以换元并对固有时积分。事实上，由 $v^{0}\ge1$ 和时间分量上的衰减可得
+\begin{equation*}
+\mdmath{
+\int_{0}^{\infty}(1+\tau)^{j}|(\partial^{\beta}f)(x-s\tau v)|\,d\tau
+   \le C_{j,\beta}\langle x\rangle^{j},
+}
+\end{equation*}
+而 $g_{R}$ 在两个时空变量上都提供任意阶衰减。
+
+取非负光滑函数 $\chi$，其支撑在 $(1,2)$ 中，满足 $\int\chi(t)\,dt/t=1$。对 $u=\tau_{1}+\tau_{2}$ 作如下分解
+\begin{equation*}
+\mdmath{
+1=\chi_{0}(u)+\int_{1}^{\infty}\chi(u/L)\,\frac{dL}{L},
+\qquad
+\chi_{0}(u)=1-\int_{0}^{u}\chi(t)\,\frac{dt}{t}.
+}
+\end{equation*}
+记 $K_{s}(\epsilon)$ 为权函数 $\chi_{0}$ 对应的项，则 $K_{s}(\epsilon)=K_{s}(0)+O_{*}(\epsilon)$。为此，对固定测度作 $x_{1},x_{2}$ 积分，函数 $f_{i}$ 的平移只涉及有界的固有时。对动量求任意固定阶导数，再对 $\epsilon$ 求一次导数，所得 Schwartz 半范数只增加 $\langle v_{1},v_{2}\rangle$ 的多项式因子。
+
+另一项中令 $\tau_{i}=Ltu_{i}$，其中 $u_{1}=b$、$u_{2}=1-b$、$0\le b\le1$。记 $d=L^{-1}$、$h=\epsilon L$、$A=st(bv_{1}-(1-b)v_{2})$。雅可比行列式中的因子 $L^{2}$ 由 $D$ 的齐次性抵消。于是该项为 $\int_{1}^{\infty}\mathcal{J}_{s}(1/L,\epsilon L)\,dL/L$，其中
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+\mathcal{J}_{s}(d,h)=\int &t\chi(t)\,dt\,db\,d^{4}z_{1}\,d^{4}z_{2}\,
+ D\bigl(A+d(z_{1}-z_{2})\bigr)\\
+ &{}\times\prod_{i=1}^{2}\left[f_{i}(z_{i})\,
+              g\bigl(h(stu_{i}v_{i}+dz_{i})\bigr)\right].
+\end{aligned}
+}\tag{D2}
+\end{equation*}
+对 $0<d\le1$ 及 $0\le h\le1/d$，函数 $\mathcal{J}_{s}$、它关于 $d,h$ 的一阶导数和混合导数 $\partial_{d}\partial_{h}\mathcal{J}_{s}$ 都是 $O_{*}(1)$。对每个有限的 $h$，它们都能光滑延拓到 $d=0$。以下分两个区域证明这些断言，并分别估计随动量增长的因子。
+
+记 $Z=(1+|z_{1}|^{2}+|z_{2}|^{2})^{1/2}$。对 $d\Lambda^{6}Z$ 引入光滑截断，其值在不超过 $c_{m}$ 时为一，超过 $2c_{m}$ 后为零，取 $c_{m}>0$ 充分小。在截断的支撑内，按 Minkowski 度规定义的二次式 $Q(b)=(A+d(z_{1}-z_{2}))^{2}$ 与
+\begin{equation*}
+\mdmath{
+t^{2}\bigl(1-2(1+a)b(1-b)\bigr)
+}
+\end{equation*}
+之差的绝对值至多为 $C_{m}c_{m}\Lambda^{-5}$，此界在 $[0,1]$ 上成立。因此 $Q(0),Q(1)\ge1/2$、$Q(1/2)\le-c'_{m}\Lambda^{-4}$，二次项系数为 $2t^{2}(1+a)$。区间内部恰有两个单根。由最小值的估计，两根处都有 $|Q'|\gtrsim_{m}\Lambda^{-2}$。再由端点值和 $\sup|Q'|\lesssim_{m}\Lambda^{2}$，得到 $u_{i}\gtrsim_{m}\Lambda^{-2}$，对两个 $i$ 都成立。于是对 $b$ 的积分化为对两根求和，权重为 $1/(4\pi|Q'|)$。对隐函数求导可知，根和权重的每个固定阶导数都以 $\Lambda,Z$ 的多项式为界。
+
+在根处，由时间分量可得 $|stu_{i}v_{i}+dz_{i}|\gtrsim_{m}\Lambda^{-2}$。因此 $g$ 的 Schwartz 衰减足以吸收求导引入的任意次 $h$ 幂，代价只是 $\Lambda$ 的多项式因子。截断函数的导数也只引入 $\Lambda,Z$ 的幂次。再对两个 Schwartz 函数积分即得此区域的估计，包括 $d=0$ 的情形。
+
+在互补区域，用 $y=z_{1}-z_{2}+A/d$ 替换 $z_{1}$。锥因子变为 $d^{-2}D(y)$，此时锥测度与参数无关，且 $z_{1}=y+z_{2}-A/d$。固定 $y,z_{2},b,t$ 后，除 $D(y)$ 外，其余因子之积对上述参数的各阶导数均以 $C_{N}\Lambda^{K}d^{-K}Z^{-N}$ 为界。此界对任意 $N$ 成立，且 $K$ 与 $N$ 无关。事实上，由于 $h\le1/d$，求导只引入 $d^{-1},\Lambda,Z$ 的幂次，而 $f_{i}$ 的导数仍有任意阶衰减。
+
+各项的支撑都满足 $Z\ge c_{m}/(d\Lambda^{6})$。因此对任意整数 $l\ge0$，有 $Z^{-l}$ 不超过 $C_{l}d^{l}\Lambda^{6l}$。取 $N-l$ 为充分大的固定整数。剩下的 $Z^{-N+l}$ 的积分以 $1+\Lambda/d$ 的某个固定次幂为界，因为 $\langle y,z_{2}\rangle\lesssim_{m}Z(1+\Lambda/d)$，且锥测度 $D(y)\,d^{4}y$ 至多多项式增长。增大 $l$ 即得 $O_{*}(d^{j})$，其中 $j$ 可任意指定。更高的任意有限阶导数也可照此估计。因此互补区域的贡献是光滑余项，在 $d=0$ 处各阶都消失。
+
+当 $d=0$ 时，函数 $f_{i}$ 只通过各自的积分出现。故 $\mathcal{J}_{s}(0,h)=M_{1}M_{2}H_{s}(h)$，其中
+\begin{equation*}
+\mdmath{
+H_{s}(h)=\int t\chi(t)\,dt\,db\,D(A)
+                 g(hstbv_{1})\,g(hst(1-b)v_{2}).
+}
+\end{equation*}
+对 $D(A)$ 用单根公式。二次式在两根处的导数绝对值均为 $2t^{2}\sqrt{a^{2}-1}$。于是 $H_{s}(0)=1/(4\pi\sqrt{a^{2}-1})$，这里用到了 $\chi$ 的归一化。由同样的根估计可得 $H_{s}(h)=O_{*}(\langle h\rangle^{-N})$，其中 $N$ 可任取，且 $H_{s}(h)-H_{s}(0)=O_{*}(h)$ 对 $0\le h\le1$ 成立。令
+\begin{equation*}
+\mdmath{
+G_{s}(g)=\int_{0}^{1}\bigl(H_{s}(h)-H_{s}(0)\bigr)\frac{dh}{h}
+             +\int_{1}^{\infty}H_{s}(h)\frac{dh}{h}.
+}
+\end{equation*}
+则 $\int_{1}^{\infty}H_{s}(\epsilon L)\,dL/L=H_{s}(0)\log R+G_{s}(g)+O_{*}(\epsilon)$。对 $E_{s}(d,h)=\mathcal{J}_{s}(d,h)-\mathcal{J}_{s}(0,h)$，上述导数界给出
+\begin{equation*}
+\mdmath{
+E_{s}(d,0)=O_{*}(d),\qquad
+E_{s}(d,h)-E_{s}(d,0)=O_{*}\bigl(d\min(1,h)\bigr).
+}
+\end{equation*}
+当 $h\le1$ 时，在以 $(0,0)$ 和 $(d,h)$ 为对角顶点的矩形上对混合导数积分。当 $h>1$ 时，只需对 $d$ 的导数积分。两种积分均在 $dh\le1$ 内进行。故积分后的误差为 $O_{*}(\epsilon\ell_{\epsilon})$，因为 $\int_{1}^{\infty}L^{-2}\min(1,\epsilon L)\,dL=\epsilon\ell_{\epsilon}$。取
+\begin{equation*}
+\mdmath{
+\mathcal{C}_{s}(f_{1},f_{2})=K_{s}(0)+\int_{1}^{\infty}E_{s}(1/L,0)\,\frac{dL}{L}
+}
+\end{equation*}
+即得 (D1)，且可在各收敛积分下求导。上式与 $g$ 无关，因为 $g(0)=1$。在 $M_{1}M_{2}=0$ 的情形，固有时分解直接给出了指定的极限，无需另取有限部分。
+\end{proof}
+
+\begin{remark}
+同一证明还给出两端采用不同开关函数 $g_{i}(x_{i}/L_{i})$ 时的 Coulomb 积分界。若 $1\le L_{i}\le R$，开关函数取自有界 Schwartz 族，则该积分为 $O_{*}(\ell_{\epsilon})$，此处不要求在原点归一化。事实上，在 (D2) 中取 $h_{i}=L/L_{i}\le1/d$。在根处，当 $L\ge R$ 时，开关函数对 $L/R$ 提供任意阶衰减，即使对动量求了所需阶数的导数也一样。互补区域仍给出 $O_{*}(L^{-j})$，其中 $j$ 任意。在 $1\le L\le R$ 上积分至多付出一个对数因子，有界固有时部分在同样意义下保持有界。
+\end{remark}
+
+\begin{lemma}
+设 $F(P,r,\omega)$ 为容许的延拓，在带质量动量重合集的某个开邻域 $U_{M}$ 上对所有无质量变量都为零。令 $d_{P}=\min(1,\min_{i<j}|\mathbf{p}_{i}-\mathbf{p}_{j}|)$，带质量粒子少于两个时取值为一。对任意整数 $N,L\ge0$，以及带质量动量导数、径向导数和光滑角向导数的任意乘积 $D_{0}$，有
+\begin{equation*}
+\mdmath{
+|D_{0}F(P,r,\omega)|\le C_{N,L,D_{0}}\,d_{P}^{L}(1+|P|+|r|)^{-N}.
+}\tag{D3}
+\end{equation*}
+常数由 $F$ 的有限个半范数控制，与 $U_{M}$ 的宽度无关。
+\end{lemma}
+
+\begin{proof}
+若 $d_{P}<1$，将最近的一对动量中的一个移至另一个，沿该线段使用 Taylor 公式。重合点处所有导数都为零。位移长度不超过一，线段上的 Schwartz 权重因而可比。若 $d_{P}=1$，直接用通常的半范数即可。
+\end{proof}
+
+即使多对动量同时重合，(D3) 也能吸收 (D1) 及其导数中的多项式因子的任意有限乘积。事实上，在重合集之外，每对动量对应的 $\Lambda$ 都以 $(1+|P|)d_{P}^{-1}$ 的常数倍为界。与 $F$ 相乘后在 $U_{M}$ 上以零延拓，即满足所需的全部半范数界。额外因子 $p_{i}\cdot p_{j}/m^{2}$ 也只有多项式增长。特别地，若 Coulomb 乘子的一端取两个轮廓之差，则作用于 $F$ 后，在延拓的每个 Schwartz 半范数下，收敛误差都是 $O(\epsilon\ell_{\epsilon})$。
+
+\subsection[交织算符的实现]{交织算符的实现}\label{sec:domain:proof-of-the-intertwiner-theorem}
+
+\begin{proof}[定理~\ref{thm:domain} 中交织算符部分的证明]
+给定带质量动量构型 $P$ 和电荷数 $q_{i}=\pm1$，记
+\begin{equation*}
+\mdmath{
+\mu=d\rho=\sum_{i}q_{i}\delta_{p_{i}},\qquad
+\nu=\varrho_{0}+\left(\sum_{i}q_{i}\right)\varrho_{1},\qquad
+\lambda=\mu-\nu.
+}
+\end{equation*}
+测度 $\lambda$ 的总质量为零。将电荷密度 $d\rho$ 对测试函数 $a$ 积分，所得算符记为 $\rho(a)$。对带质量粒子的产生算符 $X_{i}^{*}$，记其电荷数为 $q_{i}$，由 CAR 得
+\begin{equation*}
+\mdmath{
+[\rho(a),X_{i}^{*}(p_{i})]=q_{i}a(p_{i})X_{i}^{*}(p_{i}),\qquad
+\rho(a)\Omega=0.
+}
+\end{equation*}
+因此 $\rho(a)$ 是乘子，其值为 $\int a\,d\mu$。在乘积 $\rho(a)\rho(b)$ 中，Wick 排序删去的收缩项为 $\sum_{i}q_{i}^{2}a(p_{i})b(p_{i})$。普通乘积包含全部对角项，而 Wick 乘积只保留 $i\ne j$ 的项。交织算符逐个带质量动量构型作用，并保持粒子统计对称性。遇到有限个置换项的和时，取相应置换后的各开邻域之交即可。
+
+对 $k=r\theta$、$\theta=(1,\omega)$，令
+\begin{equation*}
+\mdmath{
+K_{f}^{\xi}(k)=\widetilde{f}(k)\int \xi(dp)\,\frac{p}{p\cdot k}
+\qquad (r>0),\qquad K_{f}=K_{f}^{\lambda}.
+}
+\end{equation*}
+上标 $\xi$ 表示这些测度之一或一个单位点质量。由下界 $p\cdot\theta\ge m^{2}/(p^{0}+|\mathbf{p}|)$，可知 $p/(p\cdot\theta)$ 的全部角向导数和带质量动量导数都至多多项式增长。若 $\int f=0$，则由微积分基本定理，$\widetilde{f}(r\theta)/r$ 可光滑延拓到整个实轴，所有径向及角向导数都在无穷远处快速衰减。因此 $K_{f}^{\xi}$ 也满足相同的估计，只多出 $P$ 的多项式因子。扇区测度的紧支撑和有限全变差足以保证这些估计，即使其原子与物理粒子的速度重合也无妨。
+
+给定轮廓 $\alpha,\beta$，对密度积分后的 Weyl 标量核为
+\begin{equation*}
+\mdmath{
+w(\alpha,\beta)=
+ \int d\mu_{0}(k)\,
+ \left(K_{\alpha}^{\lambda}\cdot\overline{K_{\beta}^{\lambda}}
+           -\overline{K_{\alpha}^{\lambda}}\cdot K_{\beta}^{\lambda}\right).
+}
+\end{equation*}
+要在被积函数内先取差。两项中的 $\alpha$ 同时换成 $\alpha-\beta$ 不改变这个差。因此被积函数及其全部带质量动量导数在原点处的增长至多为 $r^{-1}$，对 $P$ 的依赖至多是多项式的，在径向无穷远处则快速衰减。由于壳测度为 $d\mu_{0}=r\,dr\,d\Omega/(2(2\pi)^{3})$，积分绝对收敛。事实上，在两个密度变量都还没有积分时，反对称分子在原点就至少一阶消失。因此可对全变差测度应用 Fubini 定理，即使密度变量重合，得到的仍是指定的纯虚标量。
+
+对光子核 $F$，记
+\begin{equation*}
+\mdmath{
+L(F)=\int d\mu_{0}(k)
+       \bigl(F^{\mu}(k)a_{\mu}^{*}(k)-\overline{F^{\mu}(k)}a_{\mu}(k)\bigr).
+}
+\end{equation*}
+这里取 $F=K_{\alpha-\beta}^{\lambda}$，先取差再形成场算符。产生算符添加一个径向变量和一个角向变量，满足刚才证明的估计，然后作对称化。湮灭算符按壳测度积掉一个变量，并带有由 CCR 给出的固定极化矩阵。输入延拓与核的联合估计允许将保留变量的导数移入积分。对于输出端所需的每个权重，都可在被积掉的半径上留出可积因子 $\langle r_{\mathrm{int}}\rangle^{-4}$，再用输入端的权重吸收 $P$ 的全部多项式因子。这样，保留下来的各径向变量延拓至整个实轴后都满足 Schwartz 估计。
+
+这两种运算都保持带质量动量的零邻域，因为该邻域与每个被积掉的变量无关。由以上估计和 (D3)，也允许乘以 $w$ 以及 Coulomb 相位差。迭代这一论证即可处理任意有限复合。输出在物理半轴上的值只用到输入在物理半轴上的值，故各阶系数在 $\mathcal{D}_{2}^{\mathrm{u}}$ 上的作用都与延拓的选择无关。
+
+下面验证代数恒等式。由光子 CCR 中的负号，在每个带质量动量构型上有
+\begin{equation*}
+\mdmath{
+[L(F),L(H)]=\sigma(F,H)1,\qquad
+\sigma(F,H)=\int d\mu_{0}(k)
+   \bigl(\overline{F}\cdot H-F\cdot\overline{H}\bigr).
+}
+\end{equation*}
+这一交换子与交织算符中的每个因子都对易。在积分内展开两个差，得到
+\begin{equation*}
+\mdmath{
+\sigma(K_{\alpha-\beta}^{\lambda},K_{\beta-\gamma}^{\lambda})
+    =w(\alpha,\gamma)-w(\alpha,\beta)-w(\beta,\gamma).
+}
+\end{equation*}
+因此，形式 Baker--Campbell--Hausdorff 公式中系数为 $e^{2}/2$ 的修正项使合成后的标量相位恰好等于 $(\alpha,\gamma)$ 所需的相位。对 Coulomb 因子，记
+\begin{equation*}
+\mdmath{
+B_{s,\epsilon}(f_{1},f_{2})=
+ \sum_{i\ne j}q_{i}q_{j}(v_{i}\cdot v_{j})\,
+          \Phi_{s}(f_{1},f_{2},g_{R},p_{i},p_{j}).
+}
+\end{equation*}
+这是实函数上的实对称双线性型。因此 $B_{s,\epsilon}(\alpha-\beta,\alpha+\beta)$ 等于两个对角值之差。固定正截断时，这些差相加后中间项抵消。再由 (D1) 可对差取极限，并保留指定的因子 $s\,i e^{2}/2$。全过程无需将两个各自发散的极限相减。
+
+由波包配对的绝对可积性和 Krein 伴随的定义，在公共域上有 $L(F)^{*}=-L(F)$。两个标量指数都是纯虚的，且与线性指数对易。再由 $V_{s}(\alpha,\alpha)=1$，逐阶得到
+\begin{equation*}
+\mdmath{
+V_{s}(\alpha,\beta)V_{s}(\beta,\gamma)=V_{s}(\alpha,\gamma),
+\qquad V_{s}(\alpha,\beta)^{*}=V_{s}(\beta,\alpha)=V_{s}(\alpha,\beta)^{-1}.
+}
+\end{equation*}
+这就证明了 (0)，其中伴随按指定域上的配对理解。
+
+最后，$[Q_{B},a_{\mu}^{*}(k)]=-k_{\mu}c_{1}^{*}(k)$，且 $[Q_{B},a_{\mu}(k)]=k_{\mu}c_{1}(k)$。带质量粒子的密度是偶算符，与 $Q_{B}$ 对易。由于 $k\cdot K_{\alpha-\beta}^{\lambda}=\widetilde{(\alpha-\beta)}(k)\lambda(H_{m})=0$，线性指数也与自由 BRST 荷对易。上述积分没有引入支撑在 $r=0$ 上的分布。鬼数算符同样与各因子对易。特别地，一旦证明轮廓协变性，只要 (3) 对一个轮廓成立，它就对所有轮廓成立。
+\end{proof}
+
+\subsection[有限截断下的配对]{有限截断下的配对}\label{sec:domain:the-finite-cutoff-pairing}
+
+\begin{proof}[定理~\ref{thm:domain} 中有限截断部分的证明]
+固定 $0<\epsilon<1$。函数 $g_{R}(x)v^{\mu}j_{s}(f,p;x)$ 关于 $x$ 具有 Schwartz 正则性。由 (D1) 证明中的时间分量估计，每个带质量动量导数的任一 Schwartz 半范数均以 $\mathbf{p}$ 的多项式为界。对任何固定的有限组半范数，常数关于 $R$ 至多多项式增长，因为 $g_{R}$ 的相应加权界具有这个性质。作 Fourier 变换并限制到 $k=r\theta$ 即得全部径向及角向估计，包括到负半径的光滑延拓。用两个这样的带开关电流测试固定的缓增分布 $D(x-y)$，所得截断 Coulomb 核的导数即使在带质量动量重合处也有多项式界。于是由上面对产生、湮灭及乘法的论证，$U(g_{R}),D_{s}(g_{R})$ 及其逆和 Krein 伴随的每阶系数都保持指定域。
+
+对中间的级数 $S^{T}$，此处只需考察配对。固定阶数后，A.5 将每项写成数值缓增分布 $t(x_{1},\ldots,x_{j})$ 与正规乘积之积。在有限粒子配对中，用 CAR 和 CCR 产生的 $\delta$ 函数作完积分后，每个非零项中，正规乘积的所有产生和湮灭变量都与外部变量相连。旁观者变量可以同时出现在两侧。固定剩余壳变量 $Z'$ 后，时空测试函数由开关函数 $g_{R}(x_{i})$ 和平面波相乘而成，频率为壳动量的线性组合。每个 Schwartz 半范数都不超过 $C_{R}\langle Z'\rangle^{N}$，其中有限指数 $N$ 可依赖于该半范数。由旋量的显式公式，增大幂次即可把旋量也包括在内。壳测度局部有限且至多多项式增长。识别两侧的旁观者变量后，每个独立变量至少出现在一侧，所以两个波包的界相乘足以吸收任意多项式。
+
+对每个收缩项，均可将左侧修饰算符取伴随后移到左矢上，同时将右侧修饰算符作用于右矢。事实上，带质量密度变量沿收缩形成的每条链向外都抵达相应的外部波包。收缩总是从湮灭算符指向更靠右的产生算符，而各个密度已经正规排序，所以这种链不可能闭合。每个辅助光子动量都出现在快速衰减的截断核或波包中。由于修饰算符保持所在一侧的带质量动量构型，核对带质量变量的多项式依赖仍可由波包吸收。标量乘子的积分也满足相同的估计，紧支撑的扇区变量对全变差测度积分。
+
+因此，在辅助壳积分之前，被积函数对每个时空 Schwartz 半范数都绝对可积。积分在完备的 Schwartz 空间中收敛，可与连续泛函 $t$ 交换。于是逐项按指定次序先作分布测试、再作壳积分，测试函数确为 Schwartz 函数，余下的积分绝对收敛。零阶与空乘积也适用同一估计，只需略去时空测试。这样就证明了有限截断下的断言，既无需延拓极限形式，也无需假设 $S^{T}(g_{R})$ 保持带质量动量的零邻域。
+\end{proof}
+
+\subsection[相对修饰算符的定量收敛]{相对修饰算符的定量收敛}\label{sec:domain:quantitative-convergence-of-the-relative-modifier}
+
+下面估计以指定的交织算符替换有限截断下的相对修饰算符所产生的误差。为此，需分别控制线性光子核、标量相位，以及二者对随 $R$ 变化的波包的作用。
+
+\subsubsection[壳上的估计]{壳上的估计}\label{sec:domain:a-shell-estimate}
+
+省略矢量指标，记 $U_{s,\epsilon}(f,p,k)$ 为 $-i$ 乘以 $g_{R}(x)vj_{s}(f,p;x)$ 的 Fourier 变换。这就是修饰算符的线性指数中去掉 $e$ 后的产生项系数。对 $r>0$，记 $b_{v}=v\cdot\theta$、$v=p/m$、$K_{f}^{p}=K_{f}^{\delta_{p}}$。
+
+\begin{lemma}
+取整数 $j,N\ge0$，令 $D'$ 为带质量动量导数与角向导数的任意乘积。下列估计对 $\zeta=0$ 总成立。若 $\int f=0$，则还可取 $\zeta=1$。
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+|D'\partial_{r}^{j}U_{s,\epsilon}(f,p,k)|
+ &\le C\langle\mathbf{p}\rangle^{M}\langle r\rangle^{-N}
+                (r+\epsilon)^{\zeta-1-j},\\
+|D'\partial_{r}^{j}(U_{s,\epsilon}(f,p,k)-sK_{f}^{p}(k))|
+ &\le C\langle\mathbf{p}\rangle^{M}\langle r\rangle^{-N}
+ \begin{cases}
+ \epsilon(r+\epsilon)^{-1-j},&\zeta=1,\\
+ \epsilon r^{-1-j}(r+\epsilon)^{-1},&\zeta=0.
+ \end{cases}
+\end{aligned}
+}\tag{D4}
+\end{equation*}
+第一条估计对原点取值任意的实 Schwartz 开关函数也成立。第二条用到 $g(0)=1$。由连续性，两条估计都可延拓至 $\epsilon=1$。
+\end{lemma}
+
+\begin{proof}
+令
+\begin{equation*}
+\mdmath{
+I_{s}(u,w,v)=\int_{0}^{\infty}e^{isut}g(w+stv)\,dt,
+\qquad u=rb_{v}/\epsilon.
+}
+\end{equation*}
+对固有时作伸缩变换，得到
+\begin{equation*}
+\mdmath{
+U_{s,\epsilon}=-i\epsilon^{-1}v
+     \int e^{ik\cdot z}f(z)I_{s}(u,\epsilon z,v)\,d^{4}z.
+}
+\end{equation*}
+对 $u\ge0$，关于 $w,v$ 求任意固定阶导数后，$\partial_{u}^{j}I_{s}$ 都以 $\langle w,v\rangle$ 的多项式乘以 $\langle u\rangle^{-1-j}$ 为界。当 $u\ge1$ 时，$\partial_{u}^{j}(I_{s}-isg(w)/u)$ 的同类导数还多得一个 $u^{-1}$ 因子。事实上，对频率求 $j$ 次导数后被积函数带有因子 $t^{j}$。分部积分 $j+2$ 次，第一个边界项来自原点处的 $j$ 阶导数，恰为 $\partial_{u}^{j}(isg(w)/u)$。余下各项满足上述改进的估计。由 $v^{0}\ge1$ 和 $g$ 的衰减，所需各导数的绝对积分都有多项式界，这也处理了频率有界的情形。
+
+对 $w$ 在零点作 Taylor 展开，得到
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+U_{s,\epsilon}
+ &=-i\epsilon^{-1}v\widetilde{f}(k)I_{s}(u,0,v)+R_{s,\epsilon},\\
+|D'\partial_{r}^{j}R_{s,\epsilon}|
+ &\le C\langle\mathbf{p}\rangle^{M}\langle r\rangle^{-N}
+                    \epsilon(r+\epsilon)^{-1-j}.
+\end{aligned}
+}
+\end{equation*}
+为验证余项估计，取 $\epsilon\sum_{\mu=0}^{3}z^{\mu}\partial_{w^{\mu}}I_{s}(u,t'\epsilon z,v)$ 在 $0\le t'\le1$ 上的积分。由于 $b_{v}$ 和 $1/b_{v}$ 都以 $\mathbf{p}$ 的多项式为界，故 $\langle u\rangle^{-1}\le C\langle\mathbf{p}\rangle^{M}\epsilon/(r+\epsilon)$，而每次用链式法则对 $I_{s}$ 求径向导数，代价至多为多项式乘以 $(r+\epsilon)^{-1}$。角向和带质量动量导数作用于 $u$ 时只引入 $u$ 的幂次和多项式因子，前者由相应的频率导数吸收。当 $r\ge1$ 时，对 $z^{0}$ 分部积分，既可吸收平面波的角向导数引入的 $r$ 的幂次，又可取得任意阶额外衰减。落在 $f$ 或 $I_{s}$ 上的导数都保持刚才证明的估计。
+
+对主项，$\partial_{r}^{l}\widetilde{f}(r\theta)$ 的所有角向导数在原点附近都是 $O(r^{\max(\zeta-l,0)})$，在无穷远处快速衰减。结合 $I_{s}$ 的第一条估计和乘积法则即得 (D4) 的第一行。当 $u\ge1$ 时，由 $g(0)=1$，边界项给出 $sK_{f}^{p}$。若有 $l\le j$ 次径向导数落在 Fourier 变换上，其余落在 $I_{s}$ 的改进余项上，则除去带质量动量的多项式和任意阶快速衰减因子，径向因子的界为
+\begin{equation*}
+\mdmath{
+r^{\zeta-l}\epsilon^{-1-j+l}u^{-2-j+l}
+       =b_{v}^{-2-j+l}\epsilon r^{\zeta-2-j}.
+}
+\end{equation*}
+由于 $(r+\epsilon)/r\le1+b_{v}$，这就给出 (D4) 的第二行。Taylor 余项 $R_{s,\epsilon}$ 也满足同一估计，必要时在无穷远处多取一阶衰减即可。当 $u\le1$ 时，有 $(r+\epsilon)/\epsilon\le1+1/b_{v}$。这时分别估计 $U_{s,\epsilon}$ 和 $K_{f}^{p}$ 即可，其中除以 $r$ 后的光滑性用于 $\zeta=1$ 的情形。这也说明了两种情形中径向因子不同的原因。
+\end{proof}
+
+对 $\mu,\nu,\lambda$ 积分保持这些估计。记 $U_{s,\epsilon}^{\xi}(f)$ 为对测度 $\xi$ 积分所得的核，省略光子动量变元。
+
+\subsubsection[扇区与标量相位]{扇区与标量相位}\label{sec:domain:the-sector-and-the-scalar-phase}
+
+以下把轮廓 $f$ 显式写在 $U$ 和 $D_{s}$ 的记号中。令
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+P_{s,\epsilon}(f)&=U(f,g_{R})D_{s}(f,g_{R})^{s},\\
+\mathcal{R}_{s,\epsilon}(\alpha,\beta)
+   &=P_{s,\epsilon}(\alpha)P_{s,\epsilon}(\beta)^{-1}.
+\end{aligned}
+}
+\end{equation*}
+于是 $M_{f}(g_{R})=P_{+,\epsilon}(f)S^{T}(g_{R})P_{-,\epsilon}(f)^{-1}$。外侧各因子及其伴随均作用在公共域上。因此可以在形式的两个自变量上分别消去相邻的互逆因子，得到精确恒等式
+\begin{equation*}
+\mdmath{
+M_{\alpha}(g_{R})=
+ \mathcal{R}_{+,\epsilon}(\alpha,\beta)\,M_{\beta}(g_{R})\,
+ \mathcal{R}_{-,\epsilon}(\beta,\alpha).
+}
+\end{equation*}
+右侧相对算符的轮廓次序是反向的。两个相对算符都是形式 Krein 幺正的。因此对左侧取伴随后，作用于两侧波包的算符都采用轮廓次序 $(\beta,\alpha)$。
+
+固定 $s$，简记
+\begin{equation*}
+\mdmath{
+A(f)=U_{-,\epsilon}^{\nu}(f),\qquad
+B(f)=sU_{s,\epsilon}^{\mu}(f),\qquad
+Z(f)=A(f)+B(f).
+}
+\end{equation*}
+在 $r>0$ 处，三者的逐点极限依次为 $-K_{f}^{\nu}$、$K_{f}^{\mu}$ 和 $K_{f}^{\lambda}$。算符 $P_{s,\epsilon}(f)$ 的光子部分是有序乘积 $\exp(eL(A(f)))\exp(eL(B(f)))$。由中心交换子公式，它对 $\mathcal{R}_{s,\epsilon}(\alpha,\beta)$ 的贡献连同 Weyl 标量相位为
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+&\exp\bigl(eL(Z(\alpha-\beta))\bigr)
+ \exp\left(\frac{e^{2}}{2}\,\Xi_{s,\epsilon}(\alpha,\beta)\right),\\
+&\Xi_{s,\epsilon}(\alpha,\beta)=
+ \sigma(A(\alpha),B(\alpha))-\sigma(A(\beta),B(\beta))
+                   -\sigma(Z(\alpha),Z(\beta)).
+\end{aligned}
+}\tag{D5}
+\end{equation*}
+剩下的是 Coulomb 指数因子，其指数为 $s\,i e^{2}B_{s,\epsilon}(\alpha-\beta,\alpha+\beta)/2$。两侧符号的差别来自 $P_{-,\epsilon}$ 定义中的逆算符。
+
+令 $f=\alpha-\beta$。将 (D5) 中的标量改写为
+\begin{equation*}
+\mdmath{
+\Xi_{s,\epsilon}(\alpha,\beta)=
+ \sigma(A(f),B(\alpha))+\sigma(A(\beta),B(f))
+                 -\sigma(Z(f),Z(\beta)).
+}
+\end{equation*}
+现在每一项都含有零均值的轮廓差。将两个自变量都换成各自的逐点极限，误差为 $O(\epsilon\ell_{\epsilon})$，对带质量动量求任意阶导数都只付出多项式因子，在对角线上也没有损失。事实上，由 (D4)，零均值因子的误差以 $\epsilon/(r+\epsilon)$ 为界，另一核以 $1/r$ 为界，这里略去 $P$ 的多项式因子及无穷远处的快速衰减。若误差来自另一核，则用 $\epsilon/(r(r+\epsilon))$ 乘以有界的零均值核。计入壳测度后，两种情形的径向积分都以如下积分的常数倍为界
+\begin{equation*}
+\mdmath{
+\int_{0}^{\infty}\langle r\rangle^{-2}
+                 \frac{\epsilon}{r+\epsilon}\,dr
+       =O(\epsilon\ell_{\epsilon}).
+}
+\end{equation*}
+在极限中，前两项逐点抵消。展开被积函数，交叉项相消，而对任一个轮廓 $b$，由于测度是实的，$\sigma(-K_{b}^{\nu},K_{b}^{\mu})$ 的被积函数为零。最后一项趋于 $w(\alpha,\beta)$。因此，保留全部扇区重合项的普通密度乘积恰好给出指定的标量和符号。结合 (D1) 和 (D3)，各阶相对标量系数作用于容许波包后，在每个 Schwartz 半范数下的收敛误差为 $O(\epsilon\ell_{\epsilon})$。
+
+\subsubsection[波包上的误差]{波包上的误差}\label{sec:domain:the-error-on-wave-packets}
+
+在 $r=\epsilon$ 附近，(D4) 中的普通径向导数可能带来 $R$ 的幂次。为估计散射形式中随截断变化的波包，采用径向 Euler 导数和 \hyperref[sec:position:bounds-to-prove]{(P1)} 中的权重 $w_{R}(r)=(r+\epsilon)^{-1}$。对非负整数 $J$，定义
+\begin{equation*}
+\mdmath{
+p_{J,R}(F)=
+ \max_{N,L,\,\operatorname{ord}D_{0}\le J}
+ \sup_{\substack{d_{P}>0,\ r_{j}>0\\ \omega}}
+ (1+|P|+|r|)^{N}d_{P}^{-L}
+ \prod_{j}w_{R}(r_{j})^{-1}\,
+ |D_{0}F(P,r,\omega)|.
+}
+\end{equation*}
+这里 $0\le N,L\le J$，而 $D_{0}$ 遍历至多 $J$ 个带质量动量导数、径向 Euler 导数 $r_{j}\partial_{r_{j}}$ 和球面旋转向量场的乘积，包括恒等算符。每个球面取三个坐标旋转向量场，它们在每点张成切空间，因而在紧球面上足以控制任意固定的光滑角向微分算子。对于所涉及的有限个粒子和自旋分量，取各分量的最大值。由 (D3)，对任意固定的测试波包，这些半范数关于 $R$ 一致有界。
+
+\begin{lemma}
+取 $X_{\epsilon},Y_{\epsilon}$ 为截断修饰算符、扇区算符、相对算符及交织算符的各阶系数的固定有限乘积。允许空乘积，也可先对级数求逆或取 Krein 伴随，再提取系数。固定粒子组成、阶数 $q$ 和指标 $J$ 后，存在 $J',M,C$，与 $R$ 及输入波包 $F\in\mathcal{D}_{2}^{\mathrm{u}}$ 无关，使得
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+p_{J,R}(X_{\epsilon}F)
+   &\le C\ell_{\epsilon}^{M}p_{J',R}(F),\\
+p_{J,R}\!\left(X_{\epsilon}\,
+     [e^{q}]\bigl(\mathcal{R}_{s,\epsilon}(\alpha,\beta)-V_{s}(\alpha,\beta)\bigr)
+                    Y_{\epsilon}F\right)
+   &\le C\epsilon\ell_{\epsilon}^{M}p_{J',R}(F).
+\end{aligned}
+}\tag{D6}
+\end{equation*}
+对 $X_{\epsilon},Y_{\epsilon}$ 中的截断因子，允许各自采用开关函数 $g_{i}(x/L_{i})$，其中 $1\le L_{i}\le R$，各函数取自有界实 Schwartz 族。同一个 Coulomb 积分的两端也可采用不同尺度。(D6) 中与 $V_{s}$ 比较的相对算符仍使用同一归一化开关函数 $g_{R}$。
+
+两个输出波包都保持原来的带质量动量零邻域。固定输入波包的延拓后，输出波包的各个 Schwartz 半范数关于 $R$ 至多多项式增长，包括涉及普通径向导数的半范数。
+\end{lemma}
+
+\begin{proof}
+估计 (D5) 的光子部分时，先在线性核中取轮廓之差。由 (D4)，作上述带质量动量导数、角向导数和 Euler 导数的任意组合后，核误差 $Z(\alpha-\beta)-K_{\alpha-\beta}^{\lambda}$ 的绝对值不超过
+\begin{equation*}
+\mdmath{
+C\langle P\rangle^{K}\langle r\rangle^{-N}\epsilon w_{R}(r)
+}
+\end{equation*}
+其中 $N$ 可任取。事实上，$(r\partial_{r})^{j}$ 是 $r^{l}\partial_{r}^{l}$ 的线性组合，$l\le j$，且 $r/(r+\epsilon)\le1$。其余线性核由 (D4) 的第一行或零均值极限核的快速衰减得到相同的界，只需去掉因子 $\epsilon$。若某个开关函数的尺度为 $L_{i}$，则使用 (D4) 的第一条估计即可，因为 $(r+L_{i}^{-1})^{-1}\le w_{R}(r)$。产生一个变量只需一个相应权重。湮灭一个变量时至多出现两个权重，分别来自核和输入波包。壳积分至多引入一个对数，因为
+\begin{equation*}
+\mdmath{
+\int_{0}^{\infty}r\langle r\rangle^{-4}w_{R}(r)^{2}\,dr
+       \le C\ell_{\epsilon}.
+}
+\end{equation*}
+
+标量因子使用 (D1) 和 (D5)。每个截断 Coulomb 积分至多带来一个对数。由 (D1) 后的注，两个开关尺度不同时同样如此。每个相对标量误差都提供因子 $\epsilon\ell_{\epsilon}$。带质量动量和间距倒数的多项式，包括对这些因子求导所得的多项式，都可以通过增大输入端的 $N,L$ 来吸收。再增大 $N$，就能在湮灭积分后保留其余变量所需的衰减。因此每步运算只需输入端的有限个半范数。对 (D5) 连同 Coulomb 因子的乘积逐阶相减，依次替换各因子，使每个差项恰含一个线性或标量误差。逐次运用上述估计即得 (D6)。将轮廓次序颠倒即可处理伴随。
+
+普通导数的结论另由有限截断证明中的多项式界及固定交织算符在全实轴径向延拓上的估计推出。若输入波包族的每个通常 Schwartz 半范数已有这样的多项式界，同一论证也适用。这里无需普通径向导数收敛。
+\end{proof}

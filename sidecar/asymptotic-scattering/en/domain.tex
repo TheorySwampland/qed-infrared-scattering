@@ -1,0 +1,435 @@
+\partbreak
+\shorttitle{Uniform test domain}
+\section[The uniform test domain and the relative modifier]{The uniform test domain and the relative modifier}\label{sec:domain}
+
+We use the signs and the common test domain of \cite{atlas}. We prove invariance of this domain directly, without applying \cite[Theorem~5.10]{duch} to it.
+
+\begin{theorem}\label{thm:domain}
+For every $m>0$ and every admissible sector input, the profile intertwiners satisfy (0), including the composition and Krein adjoint identities, and each coefficient commutes with $Q_{B}$ and $Q_{\mathrm{gh}}$. For every scheme satisfying A.1--A.10, the finite-cutoff part of (1) holds at every order. These conclusions require no further normalization.
+\end{theorem}
+
+Two features of the domain are essential. All massless variables share one zero neighborhood of the massive coincidence set, so integrating out a photon preserves this neighborhood. Its width may shrink at infinity. To handle the resulting small separations, we first bound every massive derivative of the Coulomb multiplier by a polynomial in the momenta and the inverse separation. At the end of the section we estimate the error of the relative modifier on wave packets. The \hyperref[sec:limit:profile-covariance]{proof of profile covariance} will combine this estimate with a separate bound on scattering coefficients.
+
+\subsection[A multiplier estimate on the massive shell]{A multiplier estimate on the massive shell}\label{sec:domain:a-multiplier-estimate-on-the-massive-shell}
+
+Let $s=+1$ for outgoing and $s=-1$ for incoming currents. Throughout this section $\epsilon=R^{-1}\in(0,1)$, $g_{R}(x)=g(\epsilon x)$ and $\ell_{\epsilon}=1+\log R$. Unless otherwise indicated $g(0)=1$. For $p_{i}=mv_{i}=(E_{i},\mathbf{p}_{i})$ put $a=v_{1}\cdot v_{2}$. We use Euclidean lengths in the estimates, with $\langle x\rangle=(1+|x|^{2})^{1/2}$. Away from $\mathbf{p}_{1}=\mathbf{p}_{2}$ set
+\begin{equation*}
+\mdmath{
+\Lambda=\left(2+|\mathbf{p}_{1}|^{2}+|\mathbf{p}_{2}|^{2}
+                  +|\mathbf{p}_{1}-\mathbf{p}_{2}|^{-2}\right)^{1/2}.
+}
+\end{equation*}
+For two-particle kernels, $F=O_{*}(b)$ means that every derivative $\partial_{(\mathbf{p}_{1},\mathbf{p}_{2})}^{\alpha}F$ is bounded in absolute value by $C_{\alpha}\Lambda^{N_{\alpha}}b$. The exponents are finite and independent of the cutoff. Constants may depend on the mass and finitely many Schwartz seminorms of the functions involved. Applying the mean value theorem to $E(\mathbf{p})$ along the segment joining the momenta gives
+\begin{equation*}
+\mdmath{
+2m^{2}(a-1)
+=|\mathbf{p}_{1}-\mathbf{p}_{2}|^{2}-(E_{1}-E_{2})^{2}
+\ \ge\ \frac{m^{2}|\mathbf{p}_{1}-\mathbf{p}_{2}|^{2}}
+                  {m^{2}+\max_{i}|\mathbf{p}_{i}|^{2}}.
+}
+\end{equation*}
+In particular $a-1\gtrsim_{m}\Lambda^{-4}$ and $a+1\lesssim_{m}\Lambda^{2}$.
+
+\begin{lemma}
+For real Schwartz functions $f_{1},f_{2}$ let $M_{i}=\int f_{i}$ and write the two-particle Coulomb integral as
+\begin{equation*}
+\mdmath{
+\Phi_{s}(f_{1},f_{2},g_{R},p_{1},p_{2})
+=\int D(x_{1}-x_{2})\prod_{i=1}^{2}
+       \bigl[g_{R}(x_{i})j_{s}(f_{i},p_{i};x_{i})\,d^{4}x_{i}\bigr].
+}
+\end{equation*}
+There exist smooth $O_{*}(1)$ functions $\mathcal{C}_{s}(f_{1},f_{2})$ independent of $g$ and $G_{s}(g)$ independent of $f_{1},f_{2}$ such that
+\begin{equation*}
+\mdmath{
+\Phi_{s}(f_{1},f_{2},g_{R},p_{1},p_{2})=
+ M_{1}M_{2}\left(\frac{\log R}{4\pi\sqrt{a^{2}-1}}+G_{s}(g)\right)
+ +\mathcal{C}_{s}(f_{1},f_{2})+O_{*}(\epsilon\ell_{\epsilon}).
+}\tag{D1}
+\end{equation*}
+Both functions also depend on the velocities. When $M_{1}M_{2}=0$, the limit and all its massive derivatives are independent of the switch. The estimates require no uniform positive lower bound on the relative velocity.
+\end{lemma}
+
+\begin{proof}
+Write $x_{i}=z_{i}+s\tau_{i}v_{i}$, $\tau_{i}\ge0$. For fixed $\epsilon>0$, absolute convergence against the positive measure $D(x_{1}-x_{2})\,d^{4}x_{1}\,d^{4}x_{2}$ justifies the changes of variables and integrations in the proper times. Indeed $v^{0}\ge1$ and decay in the time component give
+\begin{equation*}
+\mdmath{
+\int_{0}^{\infty}(1+\tau)^{j}|(\partial^{\beta}f)(x-s\tau v)|\,d\tau
+   \le C_{j,\beta}\langle x\rangle^{j},
+}
+\end{equation*}
+and the factors $g_{R}$ provide arbitrary decay in both spacetime variables.
+
+Choose a nonnegative smooth $\chi$ supported in $(1,2)$ with $\int\chi(t)\,dt/t=1$. For $u=\tau_{1}+\tau_{2}$ use the partition
+\begin{equation*}
+\mdmath{
+1=\chi_{0}(u)+\int_{1}^{\infty}\chi(u/L)\,\frac{dL}{L},
+\qquad
+\chi_{0}(u)=1-\int_{0}^{u}\chi(t)\,\frac{dt}{t}.
+}
+\end{equation*}
+The term $K_{s}(\epsilon)$ with weight $\chi_{0}$ satisfies $K_{s}(\epsilon)=K_{s}(0)+O_{*}(\epsilon)$. Integrate in $x_{1},x_{2}$ against the fixed measure with the functions $f_{i}$ shifted by bounded proper times. Any fixed number of momentum derivatives and one derivative in $\epsilon$ cost only a polynomial in $\langle v_{1},v_{2}\rangle$ in the resulting Schwartz seminorms.
+
+In the other term set $\tau_{i}=Ltu_{i}$ with $u_{1}=b$, $u_{2}=1-b$, $0\le b\le1$. Write $d=L^{-1}$, $h=\epsilon L$ and $A=st(bv_{1}-(1-b)v_{2})$. The factor $L^{2}$ from the Jacobian cancels by homogeneity of $D$. This gives $\int_{1}^{\infty}\mathcal{J}_{s}(1/L,\epsilon L)\,dL/L$, where
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+\mathcal{J}_{s}(d,h)=\int &t\chi(t)\,dt\,db\,d^{4}z_{1}\,d^{4}z_{2}\,
+ D\bigl(A+d(z_{1}-z_{2})\bigr)\\
+ &{}\times\prod_{i=1}^{2}\left[f_{i}(z_{i})\,
+              g\bigl(h(stu_{i}v_{i}+dz_{i})\bigr)\right].
+\end{aligned}
+}\tag{D2}
+\end{equation*}
+For $0<d\le1$ and $0\le h\le1/d$, the function $\mathcal{J}_{s}$, its first derivatives in $d,h$ and its mixed derivative $\partial_{d}\partial_{h}\mathcal{J}_{s}$ are all $O_{*}(1)$. For each finite $h$ these functions extend smoothly to $d=0$. We prove these assertions on two regions, keeping track of the polynomial dependence on the momenta.
+
+Set $Z=(1+|z_{1}|^{2}+|z_{2}|^{2})^{1/2}$. Split the integral by a smooth cutoff in $d\Lambda^{6}Z$ equal to one up to $c_{m}$ and zero beyond $2c_{m}$, for a sufficiently small $c_{m}>0$. On its support the quadratic $Q(b)=(A+d(z_{1}-z_{2}))^{2}$ in the Minkowski metric differs from
+\begin{equation*}
+\mdmath{
+t^{2}\bigl(1-2(1+a)b(1-b)\bigr)
+}
+\end{equation*}
+by at most $C_{m}c_{m}\Lambda^{-5}$ on $[0,1]$. Consequently $Q(0),Q(1)\ge1/2$, $Q(1/2)\le-c'_{m}\Lambda^{-4}$ and the leading coefficient is $2t^{2}(1+a)$. There are exactly two simple interior roots. At either root, the depth of the minimum gives $|Q'|\gtrsim_{m}\Lambda^{-2}$. The endpoint values and $\sup|Q'|\lesssim_{m}\Lambda^{2}$ give $u_{i}\gtrsim_{m}\Lambda^{-2}$ for both $i$. Thus the $b$ integral is a sum over roots with weights $1/(4\pi|Q'|)$. Implicit differentiation bounds each fixed derivative of the roots and weights by a polynomial in $\Lambda,Z$.
+
+At the roots the time component gives $|stu_{i}v_{i}+dz_{i}|\gtrsim_{m}\Lambda^{-2}$. The Schwartz decay of $g$ therefore absorbs every power of $h$ produced by differentiation, at polynomial cost in $\Lambda$. Derivatives of the cutoff cost only powers of $\Lambda,Z$. Integration against the two Schwartz functions proves the bounds on this region, including $d=0$.
+
+On the complementary region substitute $y=z_{1}-z_{2}+A/d$ for $z_{1}$. Now the cone factor is $d^{-2}D(y)$ with a fixed measure and $z_{1}=y+z_{2}-A/d$. At fixed $y,z_{2},b,t$ the indicated parameter derivatives of the integrand apart from $D(y)$ are bounded by $C_{N}\Lambda^{K}d^{-K}Z^{-N}$ for every $N$, with $K$ independent of $N$. In fact $h\le1/d$, so differentiation costs only powers of $d^{-1},\Lambda,Z$, while the differentiated functions $f_{i}$ retain arbitrary decay.
+
+Every surviving term is supported where $Z\ge c_{m}/(d\Lambda^{6})$. For any integer $l\ge0$ we can thus bound $Z^{-l}$ by $C_{l}d^{l}\Lambda^{6l}$. Choose $N-l$ to be a sufficiently large fixed integer. The integral of the remaining $Z^{-N+l}$ is bounded by a fixed power of $1+\Lambda/d$, since $\langle y,z_{2}\rangle\lesssim_{m}Z(1+\Lambda/d)$ and the cone measure $D(y)\,d^{4}y$ has polynomial growth. Increasing $l$ gives $O_{*}(d^{j})$ for any prescribed $j$. The argument also works for arbitrary fixed higher derivative orders. Thus this region contributes a smooth remainder flat at $d=0$.
+
+At $d=0$ the functions $f_{i}$ enter only through their integrals. Thus $\mathcal{J}_{s}(0,h)=M_{1}M_{2}H_{s}(h)$ with
+\begin{equation*}
+\mdmath{
+H_{s}(h)=\int t\chi(t)\,dt\,db\,D(A)
+                 g(hstbv_{1})\,g(hst(1-b)v_{2}).
+}
+\end{equation*}
+Evaluate $D(A)$ by the simple-root formula. The absolute value of the derivative of the quadratic at either root is $2t^{2}\sqrt{a^{2}-1}$. Consequently $H_{s}(0)=1/(4\pi\sqrt{a^{2}-1})$ by the normalization of $\chi$. The same root estimates yield $H_{s}(h)=O_{*}(\langle h\rangle^{-N})$ for every $N$ and $H_{s}(h)-H_{s}(0)=O_{*}(h)$ for $0\le h\le1$. Define
+\begin{equation*}
+\mdmath{
+G_{s}(g)=\int_{0}^{1}\bigl(H_{s}(h)-H_{s}(0)\bigr)\frac{dh}{h}
+             +\int_{1}^{\infty}H_{s}(h)\frac{dh}{h}.
+}
+\end{equation*}
+Then $\int_{1}^{\infty}H_{s}(\epsilon L)\,dL/L=H_{s}(0)\log R+G_{s}(g)+O_{*}(\epsilon)$. For $E_{s}(d,h)=\mathcal{J}_{s}(d,h)-\mathcal{J}_{s}(0,h)$, the derivative bounds imply
+\begin{equation*}
+\mdmath{
+E_{s}(d,0)=O_{*}(d),\qquad
+E_{s}(d,h)-E_{s}(d,0)=O_{*}\bigl(d\min(1,h)\bigr).
+}
+\end{equation*}
+For $h\le1$ integrate the mixed derivative over the rectangle with opposite vertices $(0,0)$ and $(d,h)$. For $h>1$ use the $d$ derivative alone. Both integrations stay in $dh\le1$. Hence the error is $O_{*}(\epsilon\ell_{\epsilon})$ after integration, since $\int_{1}^{\infty}L^{-2}\min(1,\epsilon L)\,dL=\epsilon\ell_{\epsilon}$. Taking
+\begin{equation*}
+\mdmath{
+\mathcal{C}_{s}(f_{1},f_{2})=K_{s}(0)+\int_{1}^{\infty}E_{s}(1/L,0)\,\frac{dL}{L}
+}
+\end{equation*}
+proves (D1), with differentiation justified under the convergent integrals. This last expression is independent of $g$ because $g(0)=1$. For $M_{1}M_{2}=0$ the proper-time partition thus evaluates the prescribed limit directly, without any finite-part prescription.
+\end{proof}
+
+\begin{remark}
+The same proof bounds the Coulomb integral with separate switches $g_{i}(x_{i}/L_{i})$, $1\le L_{i}\le R$, by $O_{*}(\ell_{\epsilon})$ for bounded Schwartz families without a normalization at zero. Indeed, use $h_{i}=L/L_{i}\le1/d$ in (D2). At the roots, for $L\ge R$ the switches give arbitrary decay in $L/R$ even after the required momentum derivatives. The complementary region still gives $O_{*}(L^{-j})$ for arbitrary $j$. Integration over $1\le L\le R$ costs at most a logarithm, and the compact proper-time term stays bounded in the same sense.
+\end{remark}
+
+\begin{lemma}
+Let $F(P,r,\omega)$ be an admissible extension vanishing on an open neighborhood $U_{M}$ of all massive coincidences, uniformly in the massless variables. Define $d_{P}=\min(1,\min_{i<j}|\mathbf{p}_{i}-\mathbf{p}_{j}|)$, with value one for fewer than two massive particles. For all integers $N,L\ge0$ and every product $D_{0}$ of massive momentum, radial and smooth angular derivatives,
+\begin{equation*}
+\mdmath{
+|D_{0}F(P,r,\omega)|\le C_{N,L,D_{0}}\,d_{P}^{L}(1+|P|+|r|)^{-N}.
+}\tag{D3}
+\end{equation*}
+The constant is controlled by finitely many seminorms of $F$, independently of the width of $U_{M}$.
+\end{lemma}
+
+\begin{proof}
+If $d_{P}<1$, move one member of a closest pair to the other and apply Taylor's theorem along the segment. At the coincidence every derivative vanishes. The displacement has length at most one, so the Schwartz weights are comparable along the segment. If $d_{P}=1$ the usual seminorm suffices.
+\end{proof}
+
+The bound (D3) absorbs every finite product of the polynomial losses in (D1) and their derivatives, even at several simultaneous coincidences. Indeed each $\Lambda$ is bounded by a constant times $(1+|P|)d_{P}^{-1}$ off the coincidence set. Products with $F$ extend by zero on $U_{M}$ and satisfy all required seminorm bounds. The extra factor $p_{i}\cdot p_{j}/m^{2}$ costs only polynomial growth. In particular a Coulomb multiplier with a profile difference on one leg, applied to $F$, converges with error $O(\epsilon\ell_{\epsilon})$ in every Schwartz seminorm of the extension.
+
+\subsection[Realization of the intertwiner]{Realization of the intertwiner}\label{sec:domain:proof-of-the-intertwiner-theorem}
+
+\begin{proof}[Proof of the intertwiner assertion in Theorem~\ref{thm:domain}]
+On a massive configuration $P$ with charges $q_{i}=\pm1$ write
+\begin{equation*}
+\mdmath{
+\mu=d\rho=\sum_{i}q_{i}\delta_{p_{i}},\qquad
+\nu=\varrho_{0}+\left(\sum_{i}q_{i}\right)\varrho_{1},\qquad
+\lambda=\mu-\nu.
+}
+\end{equation*}
+The total mass of $\lambda$ is zero. To see the action of the densities, smear $d\rho$ with a test function $a$ and denote the result by $\rho(a)$. For a massive creation operator $X_{i}^{*}$ of charge number $q_{i}$ the CAR give
+\begin{equation*}
+\mdmath{
+[\rho(a),X_{i}^{*}(p_{i})]=q_{i}a(p_{i})X_{i}^{*}(p_{i}),\qquad
+\rho(a)\Omega=0.
+}
+\end{equation*}
+Thus $\rho(a)$ acts by multiplication by $\int a\,d\mu$. In the product $\rho(a)\rho(b)$ the contraction removed by Wick ordering contributes $\sum_{i}q_{i}^{2}a(p_{i})b(p_{i})$. Hence the ordinary product includes all diagonal pairs, whereas the Wick product retains only $i\ne j$. The intertwiners act separately at each massive configuration, respecting the particle symmetries. For any finite permutation sum one may intersect the corresponding permuted open neighborhoods.
+
+For $k=r\theta$, $\theta=(1,\omega)$, set
+\begin{equation*}
+\mdmath{
+K_{f}^{\xi}(k)=\widetilde{f}(k)\int \xi(dp)\,\frac{p}{p\cdot k}
+\qquad (r>0),\qquad K_{f}=K_{f}^{\lambda}.
+}
+\end{equation*}
+The superscript $\xi$ denotes any of these measures or a unit point mass. The lower bound $p\cdot\theta\ge m^{2}/(p^{0}+|\mathbf{p}|)$ gives polynomial bounds on all angular and massive derivatives of $p/(p\cdot\theta)$. If $\int f=0$, then $\widetilde{f}(r\theta)/r$ extends smoothly to all real radii by the fundamental theorem of calculus. All its radial and angular derivatives decay rapidly at infinity. Hence $K_{f}^{\xi}$ has these same bounds up to a polynomial in $P$. Compact support and finite total variation suffice for the sector integrations, including atoms at physical velocities.
+
+For profiles $\alpha,\beta$ the scalar Weyl kernel after density integration is
+\begin{equation*}
+\mdmath{
+w(\alpha,\beta)=
+ \int d\mu_{0}(k)\,
+ \left(K_{\alpha}^{\lambda}\cdot\overline{K_{\beta}^{\lambda}}
+           -\overline{K_{\alpha}^{\lambda}}\cdot K_{\beta}^{\lambda}\right).
+}
+\end{equation*}
+Form the difference inside the integrand. Replacing $\alpha$ by $\alpha-\beta$ in both terms leaves the difference unchanged. Thus the integrand and all its massive derivatives grow at most as $r^{-1}$ at zero, with polynomial dependence on $P$ and rapid radial decay at infinity. The shell measure is $d\mu_{0}=r\,dr\,d\Omega/(2(2\pi)^{3})$, so the integral converges absolutely. Even before integration in either density variable the antisymmetric numerator vanishes to first order at zero. Hence Fubini's theorem applies with the total variation measures and gives the prescribed purely imaginary scalar also for coincident density variables.
+
+For a photon kernel $F$ write
+\begin{equation*}
+\mdmath{
+L(F)=\int d\mu_{0}(k)
+       \bigl(F^{\mu}(k)a_{\mu}^{*}(k)-\overline{F^{\mu}(k)}a_{\mu}(k)\bigr).
+}
+\end{equation*}
+Here we use $F=K_{\alpha-\beta}^{\lambda}$, always taking the difference before forming the field operator. Creation appends a radial and an angular variable with the bounds just proved, followed by symmetrization. Annihilation integrates out one variable with the shell measure and a fixed polarization matrix from the CCR. For derivatives in the retained variables we may differentiate under this integral by the joint bounds on the input extension and the kernel. For each desired output weight we can retain an integrable factor $\langle r_{\mathrm{int}}\rangle^{-4}$ in the integrated radius and absorb every polynomial in $P$ into the input weight. This gives the Schwartz bounds for the extension to all real values of the retained radii.
+
+Both operations preserve the massive zero neighborhood because it is independent of every integrated variable. The preceding estimates and (D3) allow multiplication by $w$ and by the Coulomb difference. Iterating this argument gives every finite composition. Physical output values use only physical input radii, so all coefficients act on $\mathcal{D}_{2}^{\mathrm{u}}$ independently of the choice of extension.
+
+For the algebraic identities, the minus sign in the photon CCR gives, on each massive configuration,
+\begin{equation*}
+\mdmath{
+[L(F),L(H)]=\sigma(F,H)1,\qquad
+\sigma(F,H)=\int d\mu_{0}(k)
+   \bigl(\overline{F}\cdot H-F\cdot\overline{H}\bigr).
+}
+\end{equation*}
+This commutator is central among the operators in the intertwiners. Expanding the two differences inside the integral gives
+\begin{equation*}
+\mdmath{
+\sigma(K_{\alpha-\beta}^{\lambda},K_{\beta-\gamma}^{\lambda})
+    =w(\alpha,\gamma)-w(\alpha,\beta)-w(\beta,\gamma).
+}
+\end{equation*}
+The correction in the formal Baker--Campbell--Hausdorff formula, with coefficient $e^{2}/2$, therefore gives precisely the required scalar phase for $(\alpha,\gamma)$. For the Coulomb factor put
+\begin{equation*}
+\mdmath{
+B_{s,\epsilon}(f_{1},f_{2})=
+ \sum_{i\ne j}q_{i}q_{j}(v_{i}\cdot v_{j})\,
+          \Phi_{s}(f_{1},f_{2},g_{R},p_{i},p_{j}).
+}
+\end{equation*}
+This is a real symmetric bilinear form on real functions. Thus $B_{s,\epsilon}(\alpha-\beta,\alpha+\beta)$ is the difference of the two diagonal values. These differences telescope at positive cutoff, and (D1) allows us to take their limits with the prescribed factor $s\,i e^{2}/2$. This avoids any subtraction of separately divergent limiting phases.
+
+By absolute integrability of the wave packet pairings and the defining Krein adjoint rule, $L(F)^{*}=-L(F)$ on the common domain. Both scalar exponents are purely imaginary and commute with the linear exponent. Since $V_{s}(\alpha,\alpha)=1$, we obtain coefficient by coefficient
+\begin{equation*}
+\mdmath{
+V_{s}(\alpha,\beta)V_{s}(\beta,\gamma)=V_{s}(\alpha,\gamma),
+\qquad V_{s}(\alpha,\beta)^{*}=V_{s}(\beta,\alpha)=V_{s}(\alpha,\beta)^{-1}.
+}
+\end{equation*}
+This proves (0), with the adjoint understood in the sense of pairings on the stated domain.
+
+Finally $[Q_{B},a_{\mu}^{*}(k)]=-k_{\mu}c_{1}^{*}(k)$ and $[Q_{B},a_{\mu}(k)]=k_{\mu}c_{1}(k)$. The massive densities are even and commute with $Q_{B}$. Since $k\cdot K_{\alpha-\beta}^{\lambda}=\widetilde{(\alpha-\beta)}(k)\lambda(H_{m})=0$, the linear exponent also commutes with the free BRST charge. These integrals introduce no distribution supported at $r=0$. The ghost number operator commutes with all factors as well. In particular, once profile covariance is established, (3) at any one profile implies (3) at all profiles.
+\end{proof}
+
+\subsection[The finite-cutoff pairing]{The finite-cutoff pairing}\label{sec:domain:the-finite-cutoff-pairing}
+
+\begin{proof}[Proof of the finite-cutoff assertion in Theorem~\ref{thm:domain}]
+Fix $0<\epsilon<1$. The time-component bound used in (D1) implies that $g_{R}(x)v^{\mu}j_{s}(f,p;x)$ is Schwartz in $x$. Each massive derivative is bounded in every Schwartz seminorm by a polynomial in $\mathbf{p}$. For any fixed list of seminorms the constants grow at most polynomially in $R$, since the required weighted bounds on $g_{R}$ have this property. Fourier transformation and restriction to $k=r\theta$ give all radial and angular bounds, including a smooth extension to negative radii. Testing the fixed tempered kernel $D(x-y)$ on two such switched currents gives polynomially bounded derivatives of the cutoff Coulomb kernel even at massive coincidences. The creation, annihilation and multiplier argument above now shows that all coefficients of $U(g_{R}),D_{s}(g_{R})$, their inverses and their Krein adjoints preserve the domain.
+
+For the intervening series $S^{T}$ only a pairing is needed here. At a fixed order A.5 expresses each term as a numerical tempered distribution $t(x_{1},\ldots,x_{j})$ times a normal product. In a finite-particle pairing the CAR and CCR give $\delta$ functions. After using these, each nonzero term ties every creation and annihilation variable of the normal product to an external variable. A spectator variable may occur on both sides. With the remaining shell variables $Z'$ fixed, the spacetime test is a product of switches $g_{R}(x_{i})$ and plane waves whose frequencies are linear combinations of shell momenta. Every Schwartz seminorm is bounded by $C_{R}\langle Z'\rangle^{N}$ for a finite $N$ depending on the seminorm. The same bound with a larger power includes the spinors by their explicit formulas. The shell measures are locally finite with polynomial growth. After spectator identification the product of the packet bounds absorbs every polynomial, since each independent variable appears on at least one side.
+
+For each individual contraction we may act on the bra with the adjoint of the left modifier and on the ket with the right modifier. Indeed each chain of contracted massive density variables reaches the external packet on its outer side. Such a chain cannot close, since contractions run from an annihilator to a creator farther to its right and each density is normal ordered. Every auxiliary photon momentum occurs in a rapidly decreasing cutoff kernel or a packet. The polynomial dependence of the kernels on massive variables is harmless because the modifiers preserve the massive configuration on their side. Scalar multiplier integrals obey the same bounds, with the compact sector variables integrated in total variation.
+
+Thus before the auxiliary shell integrations the integrand is absolutely integrable in each spacetime Schwartz seminorm. The integrals converge in the complete Schwartz space and commute with the continuous functional $t$. Consequently we can use the prescribed order in each term, testing the numerical distribution against a Schwartz function first and then evaluating absolutely convergent shell integrals. The same estimates apply at order zero and to empty products with the spacetime test omitted. This proves the finite-cutoff assertion without extending a limiting form or assuming that $S^{T}(g_{R})$ preserves the massive zero neighborhood.
+\end{proof}
+
+\subsection[Quantitative convergence of the relative modifier]{Quantitative convergence of the relative modifier}\label{sec:domain:quantitative-convergence-of-the-relative-modifier}
+
+We now estimate the cost of replacing a finite-cutoff relative modifier by its prescribed intertwiner. This requires separate control of the linear photon kernel, the scalar phases and their action on packets depending on $R$.
+
+\subsubsection[A shell estimate]{A shell estimate}\label{sec:domain:a-shell-estimate}
+
+Suppress the vector index and multiply the Fourier transform of $g_{R}(x)vj_{s}(f,p;x)$ by $-i$. Denote the result by $U_{s,\epsilon}(f,p,k)$. It is the creation coefficient in the linear exponent of the modifier after removing $e$. For $r>0$ put $b_{v}=v\cdot\theta$, $v=p/m$ and $K_{f}^{p}=K_{f}^{\delta_{p}}$.
+
+\begin{lemma}
+Let $j,N\ge0$ be integers and $D'$ any product of massive momentum and angular derivatives. The following bounds hold for $\zeta=0$. If $\int f=0$, they also hold for $\zeta=1$.
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+|D'\partial_{r}^{j}U_{s,\epsilon}(f,p,k)|
+ &\le C\langle\mathbf{p}\rangle^{M}\langle r\rangle^{-N}
+                (r+\epsilon)^{\zeta-1-j},\\
+|D'\partial_{r}^{j}(U_{s,\epsilon}(f,p,k)-sK_{f}^{p}(k))|
+ &\le C\langle\mathbf{p}\rangle^{M}\langle r\rangle^{-N}
+ \begin{cases}
+ \epsilon(r+\epsilon)^{-1-j},&\zeta=1,\\
+ \epsilon r^{-1-j}(r+\epsilon)^{-1},&\zeta=0.
+ \end{cases}
+\end{aligned}
+}\tag{D4}
+\end{equation*}
+The first estimate holds also for real Schwartz switches with arbitrary value at zero. The second uses $g(0)=1$. Both estimates extend to $\epsilon=1$ by continuity.
+\end{lemma}
+
+\begin{proof}
+Set
+\begin{equation*}
+\mdmath{
+I_{s}(u,w,v)=\int_{0}^{\infty}e^{isut}g(w+stv)\,dt,
+\qquad u=rb_{v}/\epsilon.
+}
+\end{equation*}
+Rescaling proper time gives
+\begin{equation*}
+\mdmath{
+U_{s,\epsilon}=-i\epsilon^{-1}v
+     \int e^{ik\cdot z}f(z)I_{s}(u,\epsilon z,v)\,d^{4}z.
+}
+\end{equation*}
+For $u\ge0$, derivatives in $w,v$ of $\partial_{u}^{j}I_{s}$ of any fixed order are bounded by a polynomial in $\langle w,v\rangle$ times $\langle u\rangle^{-1-j}$. For $u\ge1$ the same derivatives of $\partial_{u}^{j}(I_{s}-isg(w)/u)$ gain one further power of $u^{-1}$. Indeed, after $j$ frequency derivatives the integrand has a factor $t^{j}$. Integrating by parts $j+2$ times gives the first boundary term from the $j$th derivative at zero. It is $\partial_{u}^{j}(isg(w)/u)$. The remaining terms have the improved bound. All required absolute integrals of derivatives have polynomial bounds by $v^{0}\ge1$ and the decay of $g$, which also settles the bounded frequency range.
+
+Taylor expansion in $w$ about zero gives
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+U_{s,\epsilon}
+ &=-i\epsilon^{-1}v\widetilde{f}(k)I_{s}(u,0,v)+R_{s,\epsilon},\\
+|D'\partial_{r}^{j}R_{s,\epsilon}|
+ &\le C\langle\mathbf{p}\rangle^{M}\langle r\rangle^{-N}
+                    \epsilon(r+\epsilon)^{-1-j}.
+\end{aligned}
+}
+\end{equation*}
+To verify the remainder bound, use the integral of $\epsilon\sum_{\mu=0}^{3}z^{\mu}\partial_{w^{\mu}}I_{s}(u,t'\epsilon z,v)$ over $0\le t'\le1$. Both $b_{v}$ and $1/b_{v}$ have polynomial bounds in $\mathbf{p}$. Consequently $\langle u\rangle^{-1}\le C\langle\mathbf{p}\rangle^{M}\epsilon/(r+\epsilon)$ and each radial chain derivative on $I_{s}$ costs at most a polynomial times $(r+\epsilon)^{-1}$. Angular and massive derivatives on $u$ introduce powers of $u$ times polynomials, absorbed by the corresponding frequency derivatives. When $r\ge1$, integrate by parts in $z^{0}$ to absorb powers of $r$ from angular derivatives of the plane wave and to obtain arbitrary additional decay. Derivatives falling on $f$ or $I_{s}$ preserve the bounds just proved.
+
+For the leading term, all angular derivatives of $\partial_{r}^{l}\widetilde{f}(r\theta)$ are $O(r^{\max(\zeta-l,0)})$ near zero and rapidly decreasing at infinity. Together with the first bound on $I_{s}$ this gives the first line of (D4) by the product rule. When $u\ge1$, the boundary term with $g(0)=1$ gives $sK_{f}^{p}$. If $l\le j$ radial derivatives fall on the Fourier transform and the rest on the improved remainder of $I_{s}$, the radial factor is bounded, up to polynomials in the massive momentum and arbitrary rapid decay, by
+\begin{equation*}
+\mdmath{
+r^{\zeta-l}\epsilon^{-1-j+l}u^{-2-j+l}
+       =b_{v}^{-2-j+l}\epsilon r^{\zeta-2-j}.
+}
+\end{equation*}
+Since $(r+\epsilon)/r\le1+b_{v}$, this gives the second line of (D4). The Taylor remainder $R_{s,\epsilon}$ satisfies the same bound there, using one extra power of decay at infinity if needed. When $u\le1$, we have $(r+\epsilon)/\epsilon\le1+1/b_{v}$. The bounds on $U_{s,\epsilon}$ and $K_{f}^{p}$ separately now suffice, using smooth divisibility by $r$ for $\zeta=1$. This also explains the different radial factors in the two cases.
+\end{proof}
+
+Integration against $\mu,\nu,\lambda$ preserves these bounds. We write $U_{s,\epsilon}^{\xi}(f)$ for the resulting kernel with measure $\xi$, where dependence on the photon momentum is understood.
+
+\subsubsection[The sector and the scalar phase]{The sector and the scalar phase}\label{sec:domain:the-sector-and-the-scalar-phase}
+
+To exhibit the profile dependence, write $f$ as the first argument of $U$ and $D_{s}$. Set
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+P_{s,\epsilon}(f)&=U(f,g_{R})D_{s}(f,g_{R})^{s},\\
+\mathcal{R}_{s,\epsilon}(\alpha,\beta)
+   &=P_{s,\epsilon}(\alpha)P_{s,\epsilon}(\beta)^{-1}.
+\end{aligned}
+}
+\end{equation*}
+Thus $M_{f}(g_{R})=P_{+,\epsilon}(f)S^{T}(g_{R})P_{-,\epsilon}(f)^{-1}$. All exterior factors act on the common domain and admit adjoints there. Cancelling adjacent inverse factors on the two arguments of the form therefore gives the exact identity
+\begin{equation*}
+\mdmath{
+M_{\alpha}(g_{R})=
+ \mathcal{R}_{+,\epsilon}(\alpha,\beta)\,M_{\beta}(g_{R})\,
+ \mathcal{R}_{-,\epsilon}(\beta,\alpha).
+}
+\end{equation*}
+In particular the profile order on the right is reversed. Each relative operator is formally Krein unitary. Taking the adjoint on the left thus gives the order $(\beta,\alpha)$ on both packets.
+
+Fix $s$ and abbreviate
+\begin{equation*}
+\mdmath{
+A(f)=U_{-,\epsilon}^{\nu}(f),\qquad
+B(f)=sU_{s,\epsilon}^{\mu}(f),\qquad
+Z(f)=A(f)+B(f).
+}
+\end{equation*}
+Their pointwise limits at $r>0$ are $-K_{f}^{\nu}$, $K_{f}^{\mu}$ and $K_{f}^{\lambda}$, respectively. The photon part of $P_{s,\epsilon}(f)$ is the ordered product $\exp(eL(A(f)))\exp(eL(B(f)))$. By the central commutator formula its contribution to $\mathcal{R}_{s,\epsilon}(\alpha,\beta)$, including the scalar Weyl phase, is
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+&\exp\bigl(eL(Z(\alpha-\beta))\bigr)
+ \exp\left(\frac{e^{2}}{2}\,\Xi_{s,\epsilon}(\alpha,\beta)\right),\\
+&\Xi_{s,\epsilon}(\alpha,\beta)=
+ \sigma(A(\alpha),B(\alpha))-\sigma(A(\beta),B(\beta))
+                   -\sigma(Z(\alpha),Z(\beta)).
+\end{aligned}
+}\tag{D5}
+\end{equation*}
+The remaining factor is the Coulomb exponential with exponent $s\,i e^{2}B_{s,\epsilon}(\alpha-\beta,\alpha+\beta)/2$. In particular, the relative sign comes from the inverse in the definition of $P_{-,\epsilon}$.
+
+Put $f=\alpha-\beta$. Rewrite the scalar in (D5) as
+\begin{equation*}
+\mdmath{
+\Xi_{s,\epsilon}(\alpha,\beta)=
+ \sigma(A(f),B(\alpha))+\sigma(A(\beta),B(f))
+                 -\sigma(Z(f),Z(\beta)).
+}
+\end{equation*}
+Each integral now has a mean-zero factor. Replacing both entries by their pointwise limits gives an error $O(\epsilon\ell_{\epsilon})$, with polynomial bounds on every massive derivative and no loss at the diagonal. Indeed, by (D4) a mean-zero error is bounded by $\epsilon/(r+\epsilon)$ and the other kernel by $1/r$, apart from polynomials in $P$ and rapid decay at infinity. An error in the other kernel costs $\epsilon/(r(r+\epsilon))$ against a bounded mean-zero kernel. With the shell measure the resulting radial bound in both cases is a constant times
+\begin{equation*}
+\mdmath{
+\int_{0}^{\infty}\langle r\rangle^{-2}
+                 \frac{\epsilon}{r+\epsilon}\,dr
+       =O(\epsilon\ell_{\epsilon}).
+}
+\end{equation*}
+In the limit the first two terms cancel pointwise. Indeed, on expanding their integrands the cross terms cancel and for either profile $b$ the integrand of $\sigma(-K_{b}^{\nu},K_{b}^{\mu})$ vanishes by reality of the measures. The last term tends to $w(\alpha,\beta)$. Thus the ordinary products of densities, including all coincident sector terms, give precisely the required scalar and sign. By (D1) and (D3), all relative scalar coefficients applied to an admissible packet converge with error $O(\epsilon\ell_{\epsilon})$ in every Schwartz seminorm.
+
+\subsubsection[The error on wave packets]{The error on wave packets}\label{sec:domain:the-error-on-wave-packets}
+
+Around $r=\epsilon$ ordinary radial derivatives in (D4) can cost powers of $R$. To estimate a moving packet inside a scattering form we instead use radial Euler derivatives and the weight $w_{R}(r)=(r+\epsilon)^{-1}$ of \hyperref[sec:position:bounds-to-prove]{(P1)}. For a nonnegative integer $J$, define
+\begin{equation*}
+\mdmath{
+p_{J,R}(F)=
+ \max_{N,L,\,\operatorname{ord}D_{0}\le J}
+ \sup_{\substack{d_{P}>0,\ r_{j}>0\\ \omega}}
+ (1+|P|+|r|)^{N}d_{P}^{-L}
+ \prod_{j}w_{R}(r_{j})^{-1}\,
+ |D_{0}F(P,r,\omega)|.
+}
+\end{equation*}
+Here $0\le N,L\le J$ and $D_{0}$ ranges over products of at most $J$ massive momentum derivatives, radial Euler derivatives $r_{j}\partial_{r_{j}}$ and rotation fields on the spheres, including the identity. We use the three coordinate rotation fields on each sphere. They span all tangent spaces and thus control every fixed smooth angular operator on the compact spheres. Take the maximum over the finitely many particle and spin components involved. By (D3) these seminorms are uniformly bounded in $R$ for each fixed test packet.
+
+\begin{lemma}
+Let $X_{\epsilon},Y_{\epsilon}$ be fixed finite products of individual coefficients of the cutoff modifiers, the sector operator, the relative operators and the intertwiners. Empty products are allowed, and one may invert a series or take its Krein adjoint before extracting a coefficient. For every fixed particle content, order $q$ and index $J$, there exist $J',M,C$ independent of $R$ and of the input packet $F\in\mathcal{D}_{2}^{\mathrm{u}}$ such that
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+p_{J,R}(X_{\epsilon}F)
+   &\le C\ell_{\epsilon}^{M}p_{J',R}(F),\\
+p_{J,R}\!\left(X_{\epsilon}\,
+     [e^{q}]\bigl(\mathcal{R}_{s,\epsilon}(\alpha,\beta)-V_{s}(\alpha,\beta)\bigr)
+                    Y_{\epsilon}F\right)
+   &\le C\epsilon\ell_{\epsilon}^{M}p_{J',R}(F).
+\end{aligned}
+}\tag{D6}
+\end{equation*}
+For the cutoff factors of $X_{\epsilon},Y_{\epsilon}$ the estimates allow separate switches $g_{i}(x/L_{i})$, $1\le L_{i}\le R$, from bounded real Schwartz families, including two different scales in one Coulomb integral. The relative operator compared with $V_{s}$ in (D6) still uses the common normalized switch $g_{R}$.
+
+Both outputs retain the massive zero neighborhood. For a fixed input extension their ordinary Schwartz seminorms, including those with ordinary radial derivatives, grow at most polynomially in $R$.
+\end{lemma}
+
+\begin{proof}
+In (D5) form the profile difference before estimating the linear kernel. By (D4), after every indicated combination of massive, angular and Euler derivatives, the kernel error $Z(\alpha-\beta)-K_{\alpha-\beta}^{\lambda}$ is bounded by
+\begin{equation*}
+\mdmath{
+C\langle P\rangle^{K}\langle r\rangle^{-N}\epsilon w_{R}(r)
+}
+\end{equation*}
+for arbitrary $N$. Indeed $(r\partial_{r})^{j}$ is a linear combination of $r^{l}\partial_{r}^{l}$ with $l\le j$, and $r/(r+\epsilon)\le1$. Every other linear kernel has the same bound with the factor $\epsilon$ omitted, by the first line of (D4) or the rapid decay of the limiting mean-zero kernel. At a separate switching scale $L_{i}$ the first bound in (D4) suffices, since $(r+L_{i}^{-1})^{-1}\le w_{R}(r)$. A single weight therefore suffices for each created variable. An annihilated variable uses at most two weights, one from the kernel and one from the input. The shell integral costs at most a logarithm because
+\begin{equation*}
+\mdmath{
+\int_{0}^{\infty}r\langle r\rangle^{-4}w_{R}(r)^{2}\,dr
+       \le C\ell_{\epsilon}.
+}
+\end{equation*}
+
+For the scalar factors use (D1) and (D5). The cutoff Coulomb integrals cost at most one logarithm each, also for two switching scales by the remark after (D1). Each relative scalar error supplies $\epsilon\ell_{\epsilon}$. Every polynomial in the massive momenta and inverse separations, including those from differentiating these factors, is absorbed by increasing $N,L$ on the input. Increasing $N$ further retains the desired decay in the remaining variables after annihilation. Thus each operation uses only finitely many input seminorms. Telescoping a coefficient of the product in (D5) together with its Coulomb factor gives one linear or scalar error in each summand. Applying the bounds successively proves (D6). Reversing the profiles treats the adjoints.
+
+For ordinary derivatives, combine the polynomial bounds in the finite-cutoff proof with the estimates for the fixed intertwiners on full radial extensions. The same argument applies to input families already satisfying such polynomial bounds in every ordinary Schwartz seminorm. No convergence of ordinary radial derivatives is used.
+\end{proof}

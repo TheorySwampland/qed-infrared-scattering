@@ -1,0 +1,349 @@
+\partbreak
+\shorttitle{Timelike comparison}
+\section[Action of a timelike switching region]{Action of a timelike switching region}\label{sec:timelike}
+A variation of the switch far inside the future cone acts on the outgoing packet through a relative chronological product. Inside the past cone the corresponding product acts on the incoming packet. To pair the result with the remaining microscopic series we need an estimate on one packet at a time in the seminorms of the \hyperref[sec:position]{general position bound}. Throughout this section the maximum order and particle counts are fixed. We distinguish the positive Hilbert norm on finite photon sectors, the weighted packet seminorms and the adjoint for the indefinite Krein pairing.
+
+\subsection[Finite products]{Finite products}\label{sec:timelike:finite-products}
+\begin{lemma}[Finite-cutoff domain]
+At any fixed cutoff a smeared chronological coefficient of the chosen scheme preserves $\mathcal{D}_{1}^{\mathrm{u}}$. So do its Krein adjoint and the coefficients of the cutoff modifiers and their inverses. A.4 and A.7 hold for the resulting smeared products on this space. For the scaled tests used below each fixed output Schwartz seminorm of a finite product costs at most a fixed power of $R$ times finitely many input seminorms.
+\end{lemma}
+
+\begin{proof}
+Use A.5 term by term. Let $p_{i}$ and $p'_{i}$ be the active incoming and outgoing momenta, respectively, and set $\mathfrak{d}=\sum_{i} p'_{i}-\sum_{i} p_{i}$. After factoring out spectator identities, the active kernel $K(p',p)$ satisfies
+\begin{equation*}
+\mdmath{
+|\partial_{p'}^{\alpha} K(p',p)|\le C_{\alpha,N}\langle\mathfrak{d}\rangle^{-N}\langle p,p'\rangle^{M_{\alpha}}.
+}
+\end{equation*}
+Here $\partial_{p'}^{\alpha}$ uses spatial coordinates on massive shells and radial and angular derivatives on massless shells. The exponent $M_{\alpha}$ is independent of $N$. Indeed the numerical tempered distribution acts on the relative coordinates and requires a fixed number of derivatives of the plane waves. Integrations by parts in the common translation act only on the smooth switch factors and on position polynomials from momentum differentiation. Spinors and their shell derivatives have polynomial bounds, and at a photon end $k=r(1,\omega)$.
+
+On the physical shells the energies are nonnegative. Thus the total active output energy is at most the active input energy plus $|\mathfrak{d}^{0}|$. An arbitrary polynomial weight in the output momenta can be absorbed by powers of $\langle\mathfrak{d}\rangle$ and the input weight. The spectator factors are inherited directly. All positive-radial derivatives extend to zero. To extend each new radius to negative values, use the plane-wave formula down to $-1$ and cut it off smoothly before $-1$. The bounded negative energies change the energy estimate by a fixed constant. For spectators use the given extension with the same cutoff on negative radii. The integrals give the prescribed cutoff pairing by absolute convergence as in Section~\ref{sec:domain}. Conjugation gives the corresponding kernel estimate for the adjoint.
+
+For passage of the smeared identities from $\mathcal{D}_{0}$ use the positive weighted $L^{2}$ norms with arbitrary polynomial momentum weights on each finite sector. For any $L,N$ the preceding bounds give, with $M$ large enough,
+\begin{equation*}
+\mdmath{
+\langle p'\rangle^{L} |K(p',p)|\langle p\rangle^{-M}
+\le C_{L,N}\langle p'\rangle^{-N}\langle p\rangle^{-N}.
+}
+\end{equation*}
+Choose $N$ so the right side is square integrable. Cauchy--Schwarz on the active variables and identification of the common spectators give continuity from a sufficiently high weighted norm to any requested one. Smooth compact shell coefficients supported away from the massless origins are dense in these norms. To realize them in $\mathcal{D}_{0}$, extend the coefficients to smooth spacetime Fourier tests near the shells, use dual spinors on the massive shells and subtract lower vacuum contractions. Finite sums of factorized tests suffice by density. The chronological products here act as the identity on ghost spectators. This proves the smeared identities in the enlarged space by continuity. In particular, removing a neighborhood of the massless origins requires no approximation of angular boundary values in Schwartz seminorms. Equivalently one can test the finite Wick expansion absolutely, keeping the contractions between factors.
+
+For each fixed derivative order the scaled tests cost at most a polynomial in $R$ in the finitely many seminorms just used. The fixed-cutoff estimates of Section~\ref{sec:domain} give the same property for the modifiers, including at massive coincidences. Composition proves the finite-product bound. In particular any packet decreasing faster than every inverse power of $R$ in full Schwartz seminorms may be discarded before applying a finite list of these products. This argument requires no invariance of $\mathcal{D}_{2}^{\mathrm{u}}$ under $S^{T}$.
+\end{proof}
+
+\subsection[Straight-line reference operator]{Straight-line reference operator}\label{sec:timelike:reference-operator}
+Take $s=+$ in the future and $s=-$ in the past. For this section $f$ is a real smooth test with support satisfying
+\begin{equation*}
+\mdmath{
+ C^{-1} R^{1-c}\le |x|\le C R^{1+c},
+ \qquad s x^{0}-|\vec{x}|\ge C^{-1} R^{-c}|x|.
+}
+\end{equation*}
+Here $|x|$ is Euclidean. In each comparison one may replace $R^{c}$ by a fixed power of it. Write $f_{R}^{\sharp}(Y)=f(RY)$ and assume $|\partial_{Y}^{j} f_{R}^{\sharp}|\le C_{j} R^{C(j+1)c}$, including $j=0$. Fix all constants multiplying $c$ before choosing $c>0$ small. Distinct labels may carry different tests of this kind. The unscaled profiles may range over a bounded Schwartz family.
+
+On a massive configuration define the straight-line current by the vector measure
+\begin{equation*}
+\mdmath{
+ \mathcal{J}_{f}^{\mu}(dx)=\sum_{i} q_{i} w_{i}^{\mu}
+    \int_{\mathbb{R}} du\, f(w_{i} u)\,\delta_{w_{i} u}(dx),
+ \qquad w_{i}=p_{i}/p_{i}^{0}=(1,\beta_{i}).
+}
+\end{equation*}
+Only the half-line selected by the support contributes. Write $A_{f}=\int\mathcal{J}_{f}^{\mu}(dx)A_{\mu}(x)$ and set
+\begin{equation*}
+\mdmath{
+C(f,f')=\sum_{i\ne j}q_{i}q_{j}(w_{i}\cdot w_{j})
+ \int du\,du'\, f(w_{i} u) f'(w_{j} u')D(w_{i} u-w_{j} u').
+}
+\end{equation*}
+Each term uses two distinct particle labels $i,j$. All expressions for point charges on rays are used on packets whose massive momenta are separated on the retained chart. Bounds may depend polynomially on the reciprocal separation. For example the two positive roots of the light-cone equation in the ratio of the absolute proper times are $a_{ij}\pm\sqrt{a_{ij}^{2}-1}$, where $a_{ij}=p_{i}\cdot p_{j}/m^{2}>1$. Their derivatives and the reciprocal Jacobians away from the origin obey the polynomial bounds in (D1)--(D2).
+
+The photon field on a line is defined by its shell wave. The creation coefficient of $A_{f}$ is
+\begin{equation*}
+\mdmath{
+\sum_{i} q_{i} w_{i}^{\mu}\int du\, f(w_{i} u)e^{ik\cdot w_{i} u}.
+}
+\end{equation*}
+For every fixed $N$, this coefficient and its massive momentum, angular and radial Euler derivatives are bounded by $R\langle Rr\rangle^{-N}$ times a polynomial in the chart parameters and $R^{c}$. Indeed $k\cdot w_{i}\gtrsim_{m} r/\langle p_{i}\rangle^{2}$ permits repeated integration by parts in $u/R$. The annihilation coefficient satisfies the same bounds.
+
+These bounds define the formal Gaussian on the retained chart,
+\begin{equation*}
+\mdmath{
+G(f)=\exp(ie A_{f})\exp(-ie^{2} C(f,f)/2).
+}\tag{T1}
+\end{equation*}
+Its Krein adjoint is its formal inverse. The corresponding comparison for antichronological ordering uses $G(f)^{-1}$ and reverses the order in products.
+
+\subsection[One-sided comparison]{One-sided comparison}\label{sec:timelike:one-sided-comparison}
+Let $A=R^{a}$ be the momentum cutoff of the \hyperref[sec:position:bounds-to-prove]{position estimate}. Initially work on the charts $|p_{i}|\le A$, $d_{P}\ge A^{-1}$, including smooth transitions, with $d_{P}$ as in (D3). Assume the input packet $F$, on either side, satisfies (P1) with the stated massive momentum and radial Euler derivatives and arbitrary joint decay at infinity. Fixed powers of $1+\log R$ are allowed. Smooth localizations may cost $A^{C(j+1)}$ for $j$ derivatives. If angular derivatives of the output are requested in (P1), impose the corresponding angular bounds on the input as well. A spectator photon's angular dependence passes through unchanged.
+
+For rapid estimates in full Schwartz seminorms assume in addition that each fixed ordinary derivative of the input extension is polynomially bounded in $R$ in every weighted supremum norm, including in spectator variables. The Euler bounds alone do not imply this coarse estimate. In the applications, (D1), (D3), (D4) and the fixed-cutoff estimates give both sets of hypotheses.
+
+\begin{theorem}[Comparison on one exterior packet]
+Fix a perturbative order and a finite list of output seminorms of type (P1). For sufficiently small $a,c>0$ there is a $\gamma>0$ such that, coefficient by coefficient,
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+ S^{T}(f)F&=G(f)F+O_{\mathrm{pkt}}(R^{-\gamma}),\\
+ S^{T}(f)^{-1}F&=G(f)^{-1}F+O_{\mathrm{pkt}}(R^{-\gamma}).
+\end{aligned}
+}\tag{T2}
+\end{equation*}
+The same estimates hold for a bra and for finite products in their written order. Each error is the sum of a packet rapidly decreasing in $R$ in the ordinary Schwartz seminorms on the closed positive radial half-axes and a packet on slightly enlarged, still separated massive charts. The latter is bounded, with the specified derivatives, by $R^{-\gamma}$ times the product of (P1) weights and the requested decay at infinity. This latter estimate uses only finitely many input seminorms for each finite list of output orders. Any fixed finite list of the inverse-gap weights in (D3) can be included by decreasing $a$ in advance.
+\end{theorem}
+
+\begin{proof}
+\emph{Ordered cells.} Put $B=R^{b}$ with $a,c\ll b\ll1$. Use the \hyperref[sec:position:position-partition-and-elementary-estimates]{ordered position partition} with all vertices timelike and away from zero. Here one can use a single length $R/B$. Choose a separating timelike projection, join consecutive projected points at this scale and use the smooth boxes of that construction. Cells have diameter $\lesssim R/B$ and projected gaps $\gtrsim R/B$. Since the radii differ from $R$ by at most fixed powers of $R^{c}$, the ratios $\vec{x}/x^{0}$ vary by $O(R^{Cc}/B)$ within a cell. The total number of cells and patches is bounded by $B^{C}$, and derivatives of order $j$ of the rescaled position tests cost at most $C_{j} B^{C(j+1)}$. All these losses at fixed orders can be kept below any prescribed positive power of $R$.
+
+\emph{Propagation from one side.} Work through the ordered product starting at the packet. Consider a bra on the later side. At the current cell there is at most one effective outgoing massive particle. Indeed the transmitted velocities differ by $\gtrsim_{m} A^{-4}$, whereas a nonsuppressed massive wave must have $|\vec{x}-\beta x^{0}|\lesssim R/B^{1/4}$ on that cell. All active outgoing photons have energy $\lesssim B^{C}/R$. For a photon from the original packet the radial phase derivative has modulus at least the timelike depth, so radial Euler integration by parts excludes higher energies. Photons from previously processed cells already obey a soft bound. This is the \hyperref[sec:position:timelike-cell-elimination]{timelike elimination argument} with no intervening nontimelike cells. Both time directions are allowed, since the stationary rays for either exterior packet pass through the origin.
+
+Common translation gives momentum conservation up to $B^{C}/R$ in each ordered group. If the outgoing side has no massive particle, positivity of energy forces all inputs to be soft photons. If it has one, transform to that particle's rest frame. The available energy there is at most $m+O(A^{C} B^{C}/R)$. Charge conservation and the mass gap force precisely one incoming particle of the same species, with only soft accompanying photons. Transforming back gives a spatial momentum difference $O(B^{C'}/R)$ and photon energies of this same order, with an enlarged fixed exponent. This applies also to the free legs carrying the new output variables. At each step integrate over the outer shell momentum using its small transfer as a variable. Only spectators, including photons that never meet an interaction vertex, can pass through without these restrictions.
+
+\emph{Rapid remainder.} Use the first failed condition in order from the packet side, keeping uncontracted new momenta fixed. In testing a nonstationary massive wave, take the smooth cutoff detecting the mismatch to depend only on the cell center and that effective momentum. At this step the latter is an integration variable. All previous transfers are independently integrated in small windows. The common-momentum boost of Section~\ref{sec:position} puts the sum of the two massive momenta of each preceding charged component at rest. At fixed transfer the boosted spatial momenta and their common-parameter derivatives are $O(B^{C}/R)$ up to powers of $A$. This controls the differentiated phases even if the two endpoints are attached to different vertices. With the numerical distribution order fixed, $j$ additional derivatives on the transported factors cost at most $C_{j} R^{M}B^{C(j+1)}$ with $M,C$ independent of $j$. Thus each integration by parts in a nonstationary massive momentum gains a factor $B^{C^{\prime}}/R$ after all per-derivative losses. A high-energy packet photon admits arbitrarily many radial integrations by parts after the soft window has been chosen sufficiently large. These arguments use the unexpanded two-ended kernel for the transported segments.
+
+For a large momentum discrepancy integrate by parts in the cell center. Positivity of the energies across successive cuts gives arbitrary decay in the new momenta at infinity. The remaining factors with the momenta fixed cost only polynomials. The energy and transfer windows used to prove these rapid bounds need not be inserted in the nonstationary integral. After the complement is controlled one may retain smooth windows depending only on cells, particle labels, energies and total transfers. In particular one sums over the slots of both charged endpoints within a cell as in (L1), including their placement at the same vertex. The windows are common to that entire sum.
+
+A fixed number of ordinary derivatives in the new variables costs only powers of $R$ before any gain, even on the smooth windows. The finite-product estimate and the interpolation argument given \hyperref[sec:timelike:quantitative-passage-through-products]{below} therefore give rapid decay also in the ordinary radial derivatives of the discarded part. The same finite-product estimate handles rapid input tails. On the retained part all massive momenta change by at most $O(B^{C}/R)$ in total, so separation persists. Smooth cutoffs equal to one on this set place the result on the stipulated enlarged charts.
+
+\emph{Common scaling.} Use $t=1/R$ in \emph{every} cell. At each charged component replace (L2) by (L4). With $h$ exposed photon ends, the factor $R^{3+h}$ of (L1)--(L2) loses its $R^{3}$ against the spatial shell integration at the outer end. A neutral component costs at most $B^{C} R^{4-d_{h}}$ by the isotropic neutral estimate, up to logarithms. Since $d_{h}+h-4\ge2$ for every nonzero neutral contribution, each such component gains at least $R^{-2}$ relative to the count $R^{h}$.
+
+Each soft photon end costs $R$. A crossing photon contributes $R^{-2}$ from the shell measure. Integrating an original packet photon gives $R^{-2}$ against its weight at most $R$. For an unintegrated emitted end one has $R\le(1+B^{C})w_{R}(r)$ in the soft range. Its Euler and angular derivatives act on smooth tests in $Rk$ or on the small-window cutoff. Consequently (L3) gives a positive power saving for each fixed list of requested seminorms. All products use finite compositions or tensor products with joint tests. No extension on an additional coincidence surface is needed.
+
+In the leading term freeze the momentum at the same $p$ all along each charged path, retaining the linearized phase of each small transfer. Taylor's theorem bounds the error by $R^{-1}B^{C}$ in the specified weights. Indeed a quadratic energy remainder $O(B^{C}/R^{2})$ in an exponent is multiplied by a position of size $O(R^{1+Cc})$. The changes in the boundary packet, the spinor normalizations, the smooth massive cutoffs and the velocity dependence of (L4) have the same bound. For (L4) this follows by differentiation against the scaled tests.
+
+\emph{One free end of each path.} Follow a charge from the boundary packet to the other end, leaving the last momentum fixed. For each cell $j$ through which the charge passes use the independent variable $b_{j}=R(\vec{p}_{\mathrm{out}}-\vec{p}_{\mathrm{in}})$. The change of spatial variables is triangular, with determinant of modulus $R^{-3}$ per cell in the inverse change. At a shared endpoint the two energy square roots in (L1) cancel the shell denominator. At the boundary the remaining ratio of square roots is one to leading order. Thus the leading measure is $d^{3} b_{j}/(2\pi)^{3}$ at every step, including the boundary packet integration.
+
+Write $Y_{i}=x_{i}/R$. By (L4) all labels in charged cell $j$ share one spatial intercept $Z_{j}$. With $w_{j}=(1,\beta_{j})$ denoting the velocity of the particle assigned to this cell, one has
+\begin{equation*}
+\mdmath{
+ Y_{i}=(u_{i},Z_{j}+\beta_{j} u_{i}),\qquad
+ (\beta_{j}\cdot b_{j},b_{j})\cdot Y_{i}=-b_{j}\cdot Z_{j} \quad (i\in j).
+}
+\end{equation*}
+The residual massive phase is $\exp(-i b_{j}\cdot Z_{j})$, or its conjugate with the reverse transfer convention. There is an independent $u_{i}$ for every vertex and an independent $Z_{j}$ for every cell. Fourier inversion in each $b_{j}$ will therefore set \emph{each} intercept to zero. With both ends of the line fixed, the transfers would satisfy one vector constraint and inversion would only match the intercepts.
+
+\emph{Joint decay and removal of windows.} Expand every symmetric self contraction into the two choices of shell wave. Write $K_{i}=Rk_{i}$ for the scaled photon momentum at a photon endpoint $i$, with Fourier sign $\sigma_{i}$. For a paired photon the two endpoint momenta agree and their signs are opposite. Let $E_{j}$ be the photon endpoints in cell $j$. After the oscillatory exponentials have been extracted, the compact scaled test restricted to the preceding coordinates has Fourier transform bounded for every $N$ by
+\begin{equation*}
+\mdmath{
+ C_{N} B^{C(N+1)}
+ \left\langle (w_{j}\cdot K_{i})_{j,\,i\in E_{j}},
+ \left(b_{j}+\sum_{i\in E_{j}}\sigma_{i}\vec{K}_{i}\right)_{j}\right\rangle^{-N}.
+}
+\end{equation*}
+Indeed each vertex has at most one photon, so every endpoint frequency is tested by its own time $u_{i}$. A classical current mark has no $K_{i}$. A self pair in one cell cancels in the intercept sum. Each further derivative of the compact position test costs at most a fixed power of $B$ in addition to the preceding losses. The pure momentum windows can be kept outside this Fourier transform.
+
+Translate each $b_{j}$ by the indicated spatial sum and use $w_{j}\cdot K_{i}\gtrsim_{m} |K_{i}|/A^{2}$. Equivalently, the norm of all original transfers and independent shell frequencies is bounded by $C A^{2}$ times the norm of the displayed frequency tuple. A fixed number of parameter derivatives introduces only polynomial factors. The integrals over all transfers and shell momenta are therefore jointly absolutely convergent, with arbitrary scaled decay left at each unintegrated end. In particular, outside a window of size $B^{L}$ for any of the original scaled variables, the tail after integration is bounded by $C_{N} B^{C_{0}+C_{1}N-LN}$, after reserving enough powers for the measures, packet weights and the fixed derivatives. The constants $C_{0},C_{1}$ can be taken independent of $N,L$. Take $L>C_{1}$ large enough also for the preceding retained ranges. If successively larger windows were used, choose their exponents in order, starting above this threshold. Only then choose $b$ small. This gives arbitrary inverse powers of $R$ on removing the windows. The linear dependence on $N$ in the test exponent is essential here.
+
+At fixed shell frequencies, inversion in all $b_{j}$ is now ordinary Schwartz Fourier inversion in the intercepts. It evaluates the joint test at $Z_{j}=0$ for all $j$, without introducing any contact term. Where the restricted test is nonzero, any smooth velocity cutoff used to locate an effective charge is one at $Z_{j}=0$. Indeed the ray passes through the cell and the cell diameter is smaller than its detection margin.
+
+\emph{Labels and contractions.} For several charges cover the retained support by labelled charts of disjoint massive momentum balls. The gap $A^{-1}$ allows the number of charts and the derivatives of the partition to be bounded by polynomials in $A$. On each chart the charged particles pass through independently. At a single active vertex the sum over choices of the particle acts by summation over the labels with their signs $q_{i}$. For several vertices use the translated Wick symbols of (S1), fixing the order of the exterior massive labels. A charged cell selects one label and transmits the others by the identity. The signs from moving the odd annihilator and creator to the selected label cancel between the two ends. The positron charge is already included in (L4). The CAR implement the canonical permutation of final labels, and completeness gives the identity on all spectators. For fully antisymmetric wave functions the permutations of integrated identical labels cancel the factorials in completeness.
+
+Each choice of two distinct photon endpoints for a contraction occurs once in the Wick expansion. The $1/n!$ in $S^{T}$ is thus the usual exponential generating factor for labelled vertices. On the leading support two distinct massive rays on the same side cannot meet the same cell, by velocity separation and the diameter bound. The one-label restriction has therefore discarded no term of the straight-line expression.
+
+Within a charged cell the paired kernel of (L4) is $-g_{\mu\nu}W_{\mathrm{sym}}$ contracted with the two velocities. Between separated cells in one chronological factor the ordered product gives $-g_{\mu\nu}W(x-y)$ for later $x$, earlier $y$, with reversal for the opposite order. At spacelike separation the two orders agree. Return to the causal position patch before making this chronological identification. For $W(x)=\int e^{-ik\cdot x}\,d\mu_{0}(k)$ the shell formula gives, at separated points,
+\begin{equation*}
+\mdmath{
+ W(x)-W(-x)=-2i\,\operatorname{sgn}(x^{0})D(x),\qquad
+ W_{F}(x)=W_{\mathrm{sym}}(x)-iD(x),
+}
+\end{equation*}
+where $W_{F}$ denotes the chronological ordering. The pullback to distinct rays exists on the timelike support. Every nonzero null difference pairs nontrivially with either timelike tangent, and the cone roots are simple as above. On one ray at separated points $D$ vanishes. For distinct rays the chronological contraction thus adds $+i g_{\mu\nu}D$ to the symmetric one. Distinct pairs have independent time variables.
+
+Sum the patches. Wick expansion of $\exp(ie A_{f})$ gives exactly the symmetric contractions, since the labelled integrals symmetrize each pair. The uncontracted photons give the creation and annihilation parts of $A_{f}$. The extra different-particle contractions exponentiate with coefficient $(ie)^{2} i/2=-ie^{2}/2$, producing the second factor of (T1). The same-particle contraction is already fixed by (L4), with no Coulomb self term. For a ket one starts at the earlier side and reverses the spatial change of variables, obtaining the same chronological contractions.
+
+\emph{Products and inverses.} The proof applies jointly to a finite ordered product by partitioning each chronological factor separately. Between different factors the crossing contractions are the Wightman contractions in the written order, as detailed \hyperref[sec:timelike:quantitative-passage-through-products]{below}. For the inverse, expand each coefficient of positive order as a finite sum of products of positive-order coefficients of $S^{T}$ using the geometric series in $S^{T}-1$. Equivalently use A.7 and the opposite-side estimate. For each finite list of output seminorms the sharp main bounds are $R^{Cb}$, or $R^{-\alpha+Cb}$ for a difference, with $\alpha=\min(1,\min_{1\le j\le n}\alpha_{j})>0$ at total order $n\ge1$. Logarithms can be absorbed by a slight increase in $C$. The orders used for these bounds are independent of the number of repetitions needed for rapid tails.
+
+Working back through finitely many factors from a finite list of output seminorms requires only finitely many input bounds. Fix first the receiving orders and an allowable small loss, then make the losses of the factors producing these packets sufficiently small to retain a positive gain. This proves (T2). All bounds are multilinear in the vertex tests and uniform on bounded families as above. At fixed order any derivative in the switch along a supported variation follows by finite polynomial interpolation.
+\end{proof}
+
+\begin{remark}[One current insertion]
+A slot $J^{\mu}(x)b_{\mu}(x)$ with $R b_{\mu}(RY)$ satisfying the bounds on $f_{R}^{\sharp}$ can be included by linearity, also for complex $b_{\mu}$. Its extra factor $R$ in (L2) cancels the size $R^{-1}$ of the coefficient. It has no photon frequency and no pairing in (L4). On summing its placements with the exponential normalization, the leading term is $G(f)$ multiplied by
+\begin{equation*}
+\mdmath{
+ ie\sum_{i} q_{i} \int_{\mathbb{R}} du\,w_{i}^{\mu} b_{\mu}(w_{i} u).
+}
+\end{equation*}
+This massive multiplier commutes with $G(f)$. The estimate will be used in the \hyperref[sec:limit:sector-commutator]{sector commutator}.
+\end{remark}
+
+\subsection[Restoring the half-line profile]{Restoring the half-line profile}\label{sec:timelike:returning-to-the-given-half-line-profile}
+\begin{lemma}[Half-line approximation]
+Let $D_{s}(f)=S_{s}^{\mathrm{as}}(\eta,f)$ for the prescribed profile $\eta$. Under the hypotheses of (T2), with $f$ supported on side $s$, one has
+\begin{equation*}
+\mdmath{
+ G(f)F=D_{s}(f)^{-1}F+O_{\mathrm{pkt}}(R^{-\gamma}).
+}\tag{T3}
+\end{equation*}
+Thus (T2) holds with $D_{s}(f)^{-1}$ in place of $G(f)$, including for inverses and finite products. The linear and quadratic coefficients from the opposite half-line are rapidly decreasing on these tests.
+\end{lemma}
+
+\begin{proof}
+First compare the photon waves. On one half-line write $x=z+s\tau v=z+w u$ with $\tau\ge0$ and $u=s\tau v^{0}$. In increasing coordinate time the integration range is $[0,\infty)$ for $s=+$ and $(-\infty,0]$ for $s=-$. In the second case reversing the endpoints cancels the sign in $d\tau$, so the vector measure is $w\,du$ in both cases. Set $u=RU$ and $k=K/R$. The creation coefficient for this particle, apart from its charge, becomes
+\begin{equation*}
+\mdmath{
+ R w^{\mu}\int d^{4}z\,\eta(z)e^{iK\cdot z/R}
+    \int_{sU\ge0}dU\,f_{R}^{\sharp}(wU+z/R)e^{iK\cdot w U}.
+}
+\end{equation*}
+On $|z|\le R^{1/4}$ the test and all its derivatives vanish near $U=0$, including along the segment of shifts from $0$ to $z/R$. Taylor expansion in the shift, the identity $\int\eta=1$ and integrations by parts in $U$ bound the difference from the point-ray wave by
+\begin{equation*}
+\mdmath{
+R\,R^{-1+C(a+c)}\langle K\rangle^{-N}
+}
+\end{equation*}
+for any prescribed $N$ and after fixed massive momentum, angular and radial Euler derivatives. Indeed, after the change to $z$, differentiate the test and phase together. The Taylor remainder carries $|z|/R$ times a polynomial in $K$, and the $z$ moment is integrated against $|\eta|$. Extra powers of $K$ are absorbed by further integrations in $U$, since $w\cdot K\gtrsim_{m} |K|/\langle p\rangle^{2}$. To bound the shell moment of order $j$ with a fixed number of additional derivatives, use $j$ integrations by parts plus a fixed number more. The coefficient of $a+c$ in the exponent then grows at most linearly in $j+1$.
+
+For the remaining $z$ tail use a smooth cutoff and apply the fixed-cutoff Schwartz estimates for $f j_{s}$ in Section~\ref{sec:domain} with the tail profile. Every fixed number of derivatives and every prescribed $K$ weight cost only a polynomial in $R$, absorbed by the tail. Only this tail can meet the time support on the opposite half-line. Conjugation handles the annihilation coefficient. The preceding shell integrations and (P1) now prove (T3) for the linear exponential.
+
+The scalar factor requires a separate comparison. For two distinct massive momenta scale both nonnegative proper times by $R$ and set $U=(\tau_{1}+\tau_{2})/R$, $\theta=\tau_{1}/(\tau_{1}+\tau_{2})$. The factor $R^{2}$ in the measure cancels by homogeneity of $D$. On the retained profile range $|z_{i}|\le R^{1/4}$, the support forces $R^{-C(a+c)}\lesssim U\lesssim R^{C(a+c)}$. At fixed $U$ the cone equation is
+\begin{equation*}
+\mdmath{
+ \left[sU\bigl(\theta v_{1}-(1-\theta)v_{2}\bigr)+(z_{1}-z_{2})/R\right]^{2}=0.
+}
+\end{equation*}
+For zero displacement the two roots in $\theta$ are interior, simple and separated. The reciprocal root separation, reciprocal distances to the endpoints and reciprocal Jacobians are bounded by $R^{C(a+c)}$ as in (D2). For small $a,c$ the same estimates persist along the entire displacement. By implicit differentiation of the roots and the mean value formula, the error at fixed $U$, also after the specified massive derivatives, is bounded by $R^{C(a+c)}(|z_{1}|+|z_{2}|)/R$. The $U$ integration costs another fixed power of $R^{a+c}$. Integrating the moments against the Schwartz profiles gives $O(R^{-1+C(a+c)})$ after enlarging $C$. The complements are rapidly small by testing the original spacetime cone measure against the tail profiles.
+
+The argument also applies to bilinear tests $f,f'$ and gives rapid decay on the opposite half-line. Both Coulomb exponents omit equal particle labels. Thus no singular pullback of $D$ to a coincident pair on one ray occurs. Since both $D_{s}$ have the positive Coulomb sign, the negative sign in (T1) gives the inverse in (T3) for either $s$. Expanding a fixed coefficient of a product and subtracting one factor at a time proves the stated product comparison on the separated charts.
+\end{proof}
+
+\subsection[Relative product at a timelike mark]{Relative product at a timelike mark}\label{sec:timelike:relative-product-at-a-timelike-mark}
+Write $S=S^{T}$ and $g_{R}(x)=g(x/R)$. Let $h$ be a variation of the switch satisfying the preceding timelike support and derivative bounds on side $s$. Denote differentiation at $a$ along $h$ by $\delta_{h}$, and set
+\begin{equation*}
+\mdmath{
+ M_{0}(a)=D_{+}(a)S(a)D_{-}(a).
+}
+\end{equation*}
+
+\begin{lemma}[Cancellation in the physical modifiers]
+On the packets considered above the variation $\delta_{h} M_{0}(g_{R})$ is $O(R^{-\gamma})$ as a form at each fixed order, for some $\gamma>0$. Either exterior packet may already carry fixed coefficients of the cutoff sector operator or its inverse. The variation in this assertion acts only on $M_{0}$.
+\end{lemma}
+
+\begin{proof}
+Replace $g_{R}$ temporarily by a smooth truncation $a_{R}$ supported in $|x|\lesssim AR$ and equal to $g_{R}$ on $|x|\le AR/2$. The finite-product bound and Schwartz decay make the change rapidly small in every product used here. Suppose $h\ne0$ and let $d\gtrsim R^{1-Cc}$ be a lower bound for $s x^{0}-|\vec{x}|$ on $\operatorname{supp}h$. With $\ell=d/8$ put
+\begin{equation*}
+\mdmath{
+ \lambda_{s}(x)=s x^{0}-\sqrt{|\vec{x}|^{2}+\ell^{2}},
+ \qquad f(x)=a_{R}(x)\chi\bigl(\lambda_{s}(x)/d\bigr),
+}
+\end{equation*}
+where $\chi$ is smooth, zero below $1/4$ and one above $1/2$. The gradient of $\lambda_{s}$ is timelike. The function increases along causal curves in direction $s$. It is at least $7d/8$ on $\operatorname{supp}h$ and at most $d/2$ on $\operatorname{supp}(a_{R}-f)$. In particular $f=a_{R}$ in a neighborhood of the causal future of $\operatorname{supp}h$ for $s=+$ and of its causal past for $s=-$. The radius, depth and derivative bounds for $f$ follow with fixed powers of $R^{a+c}$.
+
+Causal factorization gives the exact identities for the truncated switch
+\begin{equation*}
+\mdmath{
+ \delta_{h} S(a_{R})=
+ \begin{cases}
+    (\delta_{h} S(f))S(f)^{-1}S(a_{R}),&s=+,\\[2pt]
+    S(a_{R})S(f)^{-1}(\delta_{h} S(f)),&s=-.
+ \end{cases}
+}\tag{T4}
+\end{equation*}
+To check the factor order, consider test functions $A',B',C'$ with the supports of $A',C'$ strictly separated in a future-increasing time function, $A'$ later. We may use $s\lambda_{s}$ here. At fixed order the identity needed is
+\begin{equation*}
+\mdmath{
+ S(A'+B'+C')=S(A'+B')S(B')^{-1}S(B'+C').
+}
+\end{equation*}
+At any finite configuration of $B'$ labels, choose a level in the separating gap avoiding them all. Use a smooth joint patch preserving this separation, polarize the $B'$ labels and take independent tests supported on their respective sides of the level. With $B'=B'_{>}+B'_{<}$ denoting this assignment, A.4 reduces the right side to
+\begin{equation*}
+\mdmath{
+ S(A'+B'_{>})S(B'_{<})\,S(B'_{<})^{-1}S(B'_{>})^{-1}\,S(B'_{>})S(B'_{<}+C').
+}
+\end{equation*}
+The adjacent inverse factors cancel, leaving the factorization of the left side. Distributional continuity permits joint tests and summation over patches. This avoids any discontinuous switch. For $s=+$ take $(A',B',C')=(\epsilon h,f,a_{R}-f)$, and for $s=-$ take $(a_{R}-f,f,\epsilon h)$. Extracting the linear coefficient of $\epsilon$ proves (T4). The proof uses only causal order for the varied slot and applies also to an independent source insertion.
+
+Apply (T2)--(T3) to the relative product on the outgoing bra for $s=+$ and on the incoming ket for $s=-$. Differentiating the inverse in the order prescribed by (T4) gives
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+ (\delta_{h} S(f))S(f)^{-1}
+    &=-D_{+}(f)^{-1}\delta_{h} D_{+}(f)+O_{\mathrm{pkt}}(R^{-\gamma}),\\
+ S(f)^{-1}(\delta_{h} S(f))
+    &=-(\delta_{h} D_{-}(f))D_{-}(f)^{-1}+O_{\mathrm{pkt}}(R^{-\gamma}).
+\end{aligned}
+}\tag{T5}
+\end{equation*}
+Each line is an estimate on the indicated packet on its own side. After pairing with the middle $S(a_{R})$ and fixed coefficients of the modifiers, the errors retain a positive power by the \hyperref[sec:position:bounds-to-prove]{general bound} with loss smaller than the packet gain. The exponent $\alpha$ of (L3) is fixed before specifying this loss. Fix the receiving seminorms next and only then make the timelike and packet cutoff exponents sufficiently small. In particular a small error on a separated chart is transmitted using radial Euler derivatives, without estimating high ordinary radial derivatives near $r=1/R$.
+
+It remains to replace $f$ in the displayed logarithmic derivatives by $a_{R}$. Write $C_{s}(a,h)$ for the symmetric polarization of the Wick-ordered Coulomb form and $[A_{s}(a),A_{s}(h)]=i\Delta_{s}(a,h)$. The commutator uses the ordinary density product. In $\Delta_{s}$ the kernel between the two currents at $x,y$, with switches $a(x),h(y)$, is $2\operatorname{sgn}(x^{0}-y^{0})g_{\mu\nu}D(x-y)$. On each massive configuration $X=-ie A_{s}(a)$ has central commutator $[X,\delta_{h} X]=-ie^{2}\Delta_{s}(a,h)$. In $e^{-X}\delta_{h} e^{X}$ the correction to $\delta_{h} X$ is $-[X,\delta_{h} X]/2$ and in $(\delta_{h} e^{X})e^{-X}$ it is $+[X,\delta_{h} X]/2$. Hence
+\begin{equation*}
+\mdmath{
+\begin{aligned}
+ D_{+}(a)^{-1}\delta_{h} D_{+}(a)
+   &=-ie A_{+}(h)+ie^{2}\{C_{+}(a,h)+\Delta_{+}(a,h)/2\},\\
+ (\delta_{h} D_{-}(a))D_{-}(a)^{-1}
+   &=-ie A_{-}(h)+ie^{2}\{C_{-}(a,h)-\Delta_{-}(a,h)/2\}.
+ \end{aligned}
+}\tag{T6}
+\end{equation*}
+For different particle labels the kernel in the braces is
+\begin{equation*}
+\mdmath{
+ \bigl(1+s\operatorname{sgn}(x^{0}-y^{0})\bigr)g_{\mu\nu}D(x-y).
+}
+\end{equation*}
+It selects precisely the half-cone on which $f(x)=a_{R}(x)$ for $y\in\operatorname{supp}h$. For equal labels there is no Coulomb term. On $\operatorname{supp}(a_{R}-f)\times\operatorname{supp}h$ the gap between levels of the uniformly Lipschitz function $\lambda_{s}$ implies $|x-y|\gtrsim R^{1-Cc}$. If $x-y=w(u-u')+z-z'$ is null with $w=(1,\beta)$, then
+\begin{equation*}
+\mdmath{
+ |z-z'|\gtrsim
+ \bigl|(\vec{x}-\vec{y})-\beta(x^{0}-y^{0})\bigr|
+ \gtrsim (1-|\beta|)|x-y|
+ \gtrsim_{m} R^{1-C'(a+c)}.
+}
+\end{equation*}
+Thus at least one smearing displacement belongs to a Schwartz tail. Take massive derivatives on the shifted profiles before estimating the support and test against the fixed commutator measure. All fixed derivative costs are polynomial, so the remaining equal-label commutator is rapidly small. The same tail argument controls the wrong half-line, including the incoming sector current at a future mark. We may therefore use $a_{R}$ in (T5) and then undo the smooth truncation to recover $g_{R}$.
+
+Insert these identities in (T4), with all factors evaluated at $g_{R}$. Up to the stated errors in the pairing, the microscopic variation contributes $-(\delta_{h} D_{+})S D_{-}$ for a future mark and $-D_{+}S(\delta_{h} D_{-})$ for a past mark. These cancel the corresponding modifier variations by the product rule. The opposite modifier variation is rapidly small. This proves the assertion for $M_{0}$ and leaves the variation of the sector conjugation for Section~\ref{sec:limit}.
+\end{proof}
+
+\subsection[Quantitative passage through products]{Quantitative passage through products}\label{sec:timelike:quantitative-passage-through-products}
+We give the details of the seminorm and support choices used in (T2) and (T5).
+
+\paragraph{Ordinary derivatives of the rapid remainder.}
+All polynomial and rapid estimates needed for composition can be taken on the closed positive radial half-axes. The finite-product bound on those half-axes uses only the input there. Before using any nonstationarity, each fixed ordinary derivative of the discarded part has a polynomial bound in $R$. Indeed all preceding energy and transfer cutoffs have derivatives growing at most polynomially. The coarse derivative assumption includes the unchanged spectator variables.
+
+Given rapid bounds with all weights for an undifferentiated remainder $u$, use one-sided finite differences of order $j\ge1$ with step $h>0$. Exactness on polynomials of degree below $2j$ and Taylor's formula give
+\begin{equation*}
+\mdmath{
+ \|\partial^{j} u\|_{\infty}\le
+ C_{j}\bigl(h^{-j}\|u\|_{\infty}+h^{j}\|\partial^{2j}u\|_{\infty}\bigr).
+}
+\end{equation*}
+Given any target power, choose $h=R^{-M}$ small enough for the second term, then use a sufficiently strong rapid bound for the first term. Take radial differences toward larger radii. Smooth polynomial weights are comparable over the bounded step intervals. Sphere charts with fixed margins and iteration give mixed derivatives. If an extension with the same bounds is desired, apply a continuous half-space extension separately in each radial variable, preserving the massive zero set. The estimates themselves use only the physical half-axes. The compact cutoff at negative radii in the finite-product proof already establishes existence of a full extension. No positive-energy cut estimate is invoked at negative energy.
+
+\paragraph{Order of factors.}
+For a finite product of chronological factors with the stated timelike supports, keep the written order and partition each factor separately. Starting at the packet side, every active cell encounters only transported massive particles and soft radiation by the same energy argument, regardless of time overlap between factors. There is no intervening nontimelike cell to examine. Every charged line has an independent spatial transfer at each of its active cells. The joint Fourier estimate in (T2) applies simultaneously to all their intercepts. In particular, a contraction between different factors has independent time variables at its two ends even when the position supports overlap. It is the Wightman contraction in the written order, exactly as in the product of the Gaussians. The identification with $W_{\mathrm{sym}}-iD$ is used only within one chronological factor.
+
+At fixed total order this joint calculation treats every summand in the inverse series of (T4). It avoids any recursive assumption on the smoothness of an already propagated small error. If replacements are organized successively, keep the exact cutoff products on the side that receives a discarded remainder. For instance on a ket use
+\begin{equation*}
+\mdmath{
+ S_{1}S_{2}-G_{1}G_{2}=S_{1}(S_{2}-G_{2})+(S_{1}-G_{1})G_{2}.
+}
+\end{equation*}
+The point-charge expression (T1) acts only on packets in the retained separated charts. In particular its singular Coulomb multiplier never acts on an error that may have lost the massive gap.
+
+\paragraph{Finite list of receiving seminorms.}
+Let $B_{R}(F,H)$ denote the unmodified paired coefficient at the middle factor $S^{T}(g_{R})$, and let $\mathcal{E}_{i}=r_{i}\partial_{r_{i}}$. One may use
+\begin{equation*}
+\mdmath{
+ p_{J}(F)=\max_{|\alpha|+|\beta|\le J}
+ \sup_{d_{P}>0,\,r\ge0,\,\omega}
+ \frac{\langle P,r\rangle^{J}}{d_{P}^{J}\prod_{i} w_{R}(r_{i})}
+ \left|\partial_{P}^{\alpha} \mathcal{E}^{\beta} F(P,r,\omega)\right|.
+}
+\end{equation*}
+Take the maximum over the finitely many components as well. The inverse-gap weights are those of (D3). By the \hyperref[sec:position:bounds-to-prove]{general bound} and (P7) in Section~\ref{sec:position:completion-of-the-general-estimate}, for every $\kappa>0$ there is a finite $J$ depending only on $\kappa$ and the fixed counts such that
+\begin{equation*}
+\mdmath{
+ |B_{R}(F,H)|\le C_{\kappa} R^{\kappa} p_{J}(F)p_{J}(H).
+}
+\end{equation*}
+Indeed, fix the parameters of the receiving estimate first. In the rapid terms take enough derivatives to dominate the fixed initial polynomial losses with room for the main bound. Choose enough decay and enough powers in (D3) for the finitely many truncations. Then (P7) and the complementary estimates all involve finite lists of seminorms, dominated by increasing $J$ once. This general bound requires no angular derivative. When an application calls for angular estimates one may enlarge $p_{J}$ to include the corresponding angular derivatives in (P1).
+
+Now choose the exponents $b,c,a$ of the timelike comparison small enough for this $J$. Even if the separated charts shrink with $R$, the inverse-gap weights cost only fixed powers of $A$ at these orders. For example start with an input packet supported in $|p_{i}|\le A_{0}$, $d_{P}\ge A_{0}^{-1}$, where $A_{0}=R^{a_{0}}$ includes the initial smooth transition. Use $B_{T}=R^{b_{T}}$ only in the timelike calculation. The total momentum change is at most $C B_{T}^{C'}/R=o(A_{0}^{-1})$. Thus the retained output satisfies
+\begin{equation*}
+\mdmath{
+ |p_{i}|\le 2A_{0},\qquad d_{P}\ge(2A_{0})^{-1},\qquad d_{P}^{-J}\le(2A_{0})^{J}.
+}
+\end{equation*}
+For the receiving estimate use a cutoff equal to one on $|p_{i}|\le3A_{0}$, $d_{P}\ge(3A_{0})^{-1}$ and supported in $|p_{i}|\le4A_{0}$, $d_{P}\ge(4A_{0})^{-1}$, or estimate directly on the enlarged chart. With a previously chosen receiving cutoff power $A_{\mathrm{rec}}$, reduce $a_{0}$ so that $A_{\mathrm{rec}}\ge8A_{0}$ for large $R$. This leaves a strict support margin, so there is no tail to estimate in a second overlapping transition. The rapidly decreasing part is a separate summand controlled by the exact finite products. Consequently the receiving truncations impose no lower bound on $a_{0}$. This is the order of choices used in the \hyperref[sec:limit:order-of-the-estimates]{variation estimate}.

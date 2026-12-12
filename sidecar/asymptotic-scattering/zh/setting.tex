@@ -1,0 +1,185 @@
+\partbreak
+\shorttitle{模型与命题}
+\section{模型、测试域与主命题}\label{sec:proof}
+\subsection{自由场与物理商空间}\label{sec:proof:setup}
+
+为固定散射形式的归一化，先列出文献~\cite{atlas}~规定的数据。度规为 $g_{\mu\nu}=\operatorname{diag}(1,-1,-1,-1)$，Fourier 变换为 $\widetilde{f}(q)=\int d^{4}x\,e^{iq\cdot x}f(x)$。对于 $M=0$ 或 $m>0$，正能壳 $H_{M}$ 及其测度和 delta 函数约定为
+\begin{equation*}
+  p=(\sqrt{M^{2}+|P|^{2}},P),\qquad
+  d\mu_{M}(p)=\frac{d^{3}P}{(2\pi)^{3}\,2p^{0}},\qquad
+  \delta_{M}(p,p')=(2\pi)^{3}\,2p^{0}\delta^{3}(P-P').
+\end{equation*}
+光子、带电粒子、鬼场分别用 $L^{2}(H_{0},d\mu_{0};\mathbb{C}^{4})$、$L^{2}(H_{m},d\mu_{m};\mathbb{C}^{4})$、$L^{2}(H_{0},d\mu_{0};\mathbb{C}^{2})$ 上的对称、反对称、反对称 Fock 空间描述。取三者的分次张量积。四个带质量分量对应电子与正电子各两个自旋态。真空 $\Omega$ 的范数为一，所有湮灭算符在其上取零。Krein 配对 $(\,\cdot\mid\cdot\,)$ 对左变量反线性，下式星号是关于此配对的伴随。算符 $b,d$ 满足通常的正定正则反对易关系，对粒种和自旋取对角形式，壳上 delta 函数为 $\delta_{m}$。其余非零括号为
+\begin{equation*}
+ [a_{\mu}(k),a_{\nu}^{*}(k')]=-g_{\mu\nu}\delta_{0}(k,k'),\qquad
+ \{c_{i}(k),c_{j}^{*}(k')\}=i\epsilon_{ij}\delta_{0}(k,k'),\qquad
+ \epsilon_{12}=-\epsilon_{21}=1 .
+\end{equation*}
+这里 $\epsilon_{11}=\epsilon_{22}=0$。光子算符为偶，其余生成元为奇。未列出的括号按相应分次均为零。作估计时用各分量的正定 $L^{2}$ 范数控制 Krein 配对，星号的含义保持不变。
+
+将 $a_{\mu}(k),c_{1}(k),c_{2}(k)$ 依次代入 $a(k)$，自由场 $A_{\mu},c,\bar{c}$ 分别由 $\int d\mu_{0}(k)(a^{*}(k)e^{ik\cdot x}+a(k)e^{-ik\cdot x})$ 给出。旋量的约定为
+\begin{equation*}
+ \psi(x)=\sum_{\sigma=1}^{2}\int d\mu_{m}(p)\,
+ \bigl[b(\sigma,p)u(\sigma,p)e^{-ip\cdot x}
+       +d^{*}(\sigma,p)v(\sigma,p)e^{ip\cdot x}\bigr],
+ \qquad \bar{\psi}=\psi^{*}\gamma^{0}.
+\end{equation*}
+矩阵满足 $\{\gamma^{\mu},\gamma^{\nu}\}=2g^{\mu\nu}$ 及 $(\gamma^{\mu})^{\dagger}=\gamma^{0}\gamma^{\mu}\gamma^{0}$。在 $p_{0}=(m,0)$ 处，$u,v$ 分别取 $\gamma^{0}$ 的 $+1,-1$ 特征空间的正交基，各基向量的欧氏范数平方为 $2m$。略去自旋指标，令
+\begin{equation*}
+ u(p)=\frac{(\slashed{p}+m)u(p_{0})}{\sqrt{2m(p^{0}+m)}},\qquad
+ v(p)=\frac{(m-\slashed{p})v(p_{0})}{\sqrt{2m(p^{0}+m)}} .
+\end{equation*}
+由此同自旋的 Dirac 归一化为 $\bar{u}u=-\bar{v}v=2m$。电流和相互作用分别为 $J^{\mu}={:}\bar{\psi}\gamma^{\mu}\psi{:}$ 和 $\mathcal{L}={:}\bar{\psi}\gamma^{\mu}\psi A_{\mu}{:}$。这些符号实现为算符时均作正规排序。
+
+\begin{definition}[统一测试域]
+每种有限粒子组分按其统计性取对称或反对称部分，$P=(P_{1},\ldots,P_{N})$ 表示带质量粒子的空间动量。对包含鬼场在内的每个无质量变量写 $k_{j}=r_{j}(1,\omega_{j})$。以满足以下条件的波包张成 $\mathcal{D}_{1}^{\mathrm{u}}$。各分量从 $r_{j}\geq 0$ 到全体实径向变量须有光滑延拓 $F(P,r,\omega)$，且满足
+\begin{equation*}
+ \sup_{P,r,\omega}(1+|P|+|r|)^{j}
+    |\partial_{P,r}^{\alpha}D_{\omega}F(P,r,\omega)|<\infty
+ \qquad (j\geq0,\ \alpha,\ D_{\omega}),
+\end{equation*}
+此界要求对所有 $j\geq0$、多重指标 $\alpha$ 和球面乘积上的光滑切向微分算符 $D_{\omega}$ 成立，包含恒等算符。定义 $\mathcal{D}_{2}^{\mathrm{u}}$ 时另要求可选一个这样的延拓和一个开集 $U_{M}$，使得
+\begin{equation*}
+ \bigcup_{i<j}\{P_{i}=P_{j}\}\subset U_{M}\subset\mathbb{R}^{3N},
+ \qquad F|_{U_{M}\times\mathbb{R}^{l}\times(S^{2})^{l}}=0 ,
+ \tag{I2}
+\end{equation*}
+其中 $l$ 是无质量粒子数。$N<2$ 时没有附加限制。电子与正电子的动量重合也在限制之内。向量只由非负径向部分表示，$r_{j}=0$ 处的角向边界值可以依赖方向。
+\end{definition}
+
+(I2) 的开集可以随波包变化，也可以在带质量动量趋于无穷时变窄。有限求和与置换只需取有限交。它对 $r,\omega$ 的独立性至关重要。例如，将一个紧支撑的带质量测试函数乘以 $e^{-r^{2}}\chi(r|P_{1}-P_{2}|)$，其中光滑的 $\chi$ 在 $(-\infty,1]$ 上为零，在 $[2,\infty)$ 上为一，就得到一个光滑联合测试，在乘积空间的每个重合点附近均为零。然而只要间距非零，径向因子在任意大的 $r$ 处都能取非零值。用严格正的径向因子作湮灭积分后，结果在任何带质量重合邻域上都未必恒为零~\cite{atlas}。(I2) 排除了这个机制。
+
+自由 BRST 荷与鬼数为
+\begin{align*}
+ Q_{B}&=\int d\mu_{0}(k)\,k^{\mu}\bigl(a_{\mu}^{*}(k)c_{1}(k)+a_{\mu}(k)c_{1}^{*}(k)\bigr),\\
+ Q_{\mathrm{gh}}&=i\int d\mu_{0}(k)\bigl(c_{1}^{*}(k)c_{2}(k)+c_{2}^{*}(k)c_{1}(k)\bigr).
+\end{align*}
+由对易关系和反对易关系得 $Q_{B}^{*}=Q_{B}$ 和 $[Q_{\mathrm{gh}},Q_{B}]=Q_{B}$，再由 $k^{2}=0$ 和 $\epsilon_{11}=0$ 得 $Q_{B}^{2}=0$。两算符只在固定无质量动量处改变粒种，乘上极坐标中的光滑多项式，因而保持 (I2)。令 $\mathcal{D}=\mathcal{D}_{2}^{\mathrm{u}}$，物理商空间为
+\begin{equation*}
+ \mathcal{D}^{\mathrm{phys}}
+   =\frac{\mathcal{D}\cap\ker Q_{B}\cap\ker Q_{\mathrm{gh}}}
+          {Q_{B}\mathcal{D}\cap\ker Q_{\mathrm{gh}}}.
+\end{equation*}
+
+\subsection{时序积的允许范围}\label{sec:axioms}
+
+取 $\mathcal{F}$ 为以 $A,\psi,\bar{\psi}$ 的各分量及其导数为生成元的分次交换多项式代数。自由场的乘积作用于 $\Omega$，再以联合 Schwartz 函数涂抹，所得向量张成场的定义域 $\mathcal{D}_{0}$。重整化方案对每个有限符号组指定 $\mathcal{D}_{0}$ 上的多线性算符值缓增分布 $T_{n}(B_{1}(x_{1}),\ldots,B_{n}(x_{n}))$。采用下列 Epstein--Glaser 条件~\cite{eg,duch,weak,atlas}。
+
+\begin{description}[font=\normalfont\bfseries\color{accent},labelwidth=3.3em,leftmargin=4em]
+\item[A.1] $T_{0}=1$，$T_{1}(B)={:}B{:}$，单位元所在的槽可删去。
+\item[A.2] 平移与连通 Lorentz 群的覆叠群在时空点与场指标上协变作用，算符按自由 Fock 表示变换。
+\item[A.3] 各槽置换时带相应的 Koszul 符号。
+\item[A.4] 对有序划分 $(I,J)$，若 $I$ 中任一点均不属于 $J$ 中任一点的因果过去，则在该开集上 $T(I,J)=T(I)T(J)$。
+\item[A.5] 抽取互补场组成一个正规乘积，其系数为剩余子多项式上时序积的真空期望，带 Taylor 展开的阶乘因子和 (S1) 的分次抽取符号。即使原来的槽均为偶，剩余槽仍可能为奇。
+\item[A.6] 真空系数在 $4(n-1)$ 维相对坐标原点的缩放次数至多为 $\sum_{i}\dim B_{i}$。其中 $\dim A=1$，$\dim\psi=\dim\bar{\psi}=3/2$，每个导数使维数加一。分布 $u$ 的缩放次数是使 $\ell^{d}u(\ell\,\cdot)\to0$ 在 $\ell\downarrow0$ 时依分布成立的 $d$ 的下确界。
+\item[A.7] $T(B_{1},\ldots,B_{n})^{*}=\bar{T}(B_{n}^{*},\ldots,B_{1}^{*})$，各时空点跟随相应的槽。反时序积 $\bar{T}$ 由形式求逆给出，见 (S9)。
+\item[A.8] 要求电荷共轭、空间反演和时间反演协变。时间反演为反幺正变换，交换两种时序。
+\item[A.9] 基本场以自由时序二点函数与其余各槽收缩，Wick 展开中还保留未收缩项。真空公式为 (S3)，即文献~\cite[第~4.3~节]{weak}~的场方程归一化条件 N.FE。
+\item[A.10] 设 $\mathbf{B}=(B_{j}(x_{j}))_{j=1}^{k}$，每个 $B_{j}$ 是下列符号的分量之一，
+\begin{equation*}
+  1,\quad A_{\mu},\quad\psi,\quad\bar{\psi},\quad J^{\mu},\quad
+  \slashed{A}\psi,\quad \bar{\psi}\slashed{A},\quad\mathcal{L}.
+\end{equation*}
+Ward 恒等式中的加性荷数约定为 $\mathbf{q}(\psi)=-1$，$\mathbf{q}(\bar{\psi})=1$，$\mathbf{q}(A)=0$。要求
+\begin{equation*}
+  \partial_{\mu}^{x}T(J^{\mu}(x),\mathbf{B})
+    =\sum_{j=1}^{k}\mathbf{q}(B_{j})\delta^{4}(x-x_{j})T(\mathbf{B}).
+\end{equation*}
+\end{description}
+
+A.5 的符号以通常的自由场 Wick 展开为准。若逐槽单独计算左导数，再因整槽为偶而一概不计抽取符号，就会与 A.1 和 A.4 冲突，见第~\ref{sec:scheme:check-on-the-extraction-convention}~节。A.10 的系数严格取上式的值，不沿用文献~\cite{weak}~中与此不同的归一化约定。
+
+\subsection{修饰级数的系数}\label{sec:proof:cutoff-and-comparison-operators}
+
+耦合常数 $e$ 是形式变量。对实 Schwartz 函数 $a$ 令
+\begin{equation*}
+ S^{T}(a)=\sum_{n\geq0}\frac{(ie)^{n}}{n!}
+  \int T_{n}(\mathcal{L}(x_{1}),\ldots,\mathcal{L}(x_{n}))
+                      \prod_{j=1}^{n}a(x_{j})\,d^{4}x_{j}.
+\end{equation*}
+开关 $g$ 为满足 $g(0)=1$ 的实 Schwartz 函数。绝热族取 $a=g_{R}$，$R=\epsilon^{-1}>1$。轮廓 $\eta$ 为满足 $\int\eta=1$ 的实 Schwartz 函数。在一个带质量构型上，荷测度 $\mu=d\rho$ 作用为 $\sum_{i}q_{i}\delta_{p_{i}}$，电子取 $q_{i}=+1$，正电子取 $q_{i}=-1$。于是 $Q=\sum_{i}q_{i}$，电荷为 $-eQ$。扇区输入 $\varrho_{0},\varrho_{1}$ 是 $H_{m}$ 上紧支撑、有限全变差的实有符号测度，总质量依次为 $0,1$。令
+\begin{equation*}
+ \nu=\varrho_{0}+Q\varrho_{1},\qquad
+ \lambda=\mu-\nu,\qquad
+ \lambda(H_{m})=0 .
+\end{equation*}
+涉及这些测度的公式均按每个带质量构型理解。取 $s=+1$ 表示出射，$s=-1$ 表示入射，令 $v=p/m$，并置
+\begin{align*}
+ j_{s}(f,p;x)&=\int_{0}^{\infty} f(x-suv)\,du,\qquad D(x)=\frac{\delta(x^{2})}{4\pi},\\
+ J_{s}^{\mu}(x)&=\int\mu(dp)\,v^{\mu}j_{s}(\eta,p;x),\qquad
+ \underline{J}^{\mu}(x)=\int\nu(dp)\,v^{\mu}j_{-}(\eta,p;x).
+\end{align*}
+参考流始终沿入射半直线。写 $A_{s}(a)=\int d^{4}x\,a(x)J_{s}^{\mu}(x)A_{\mu}(x)$，将 $J_{s}$ 换成 $\underline{J}$ 即得 $A_{c}(a)$。定义对称双线性式
+\begin{equation*}
+ C_{s}(a,b)=\int d^{4}x\,d^{4}y\,a(x)b(y)D(x-y)
+  \sum_{i\neq j}q_{i}q_{j}(v_{i}\cdot v_{j})j_{s}(\eta,p_{i};x)j_{s}(\eta,p_{j};y).
+\end{equation*}
+求和遍历有序对。Wick 排序只去掉同一粒子标号的自配对。有时把轮廓显写为第一个参数。两侧修饰算符、扇区算符和散射级数分别为
+\begin{equation*}
+\begin{aligned}
+ D_{s}(a)&=\exp(-ieA_{s}(a))\exp\left(\frac{ie^{2}}{2}C_{s}(a,a)\right),
+ &U(a)&=\exp(-ieA_{c}(a)),\\
+ M_{\eta}(a)&=U(a)D_{+}(a)S^{T}(a)D_{-}(a)U(a)^{-1}.
+\end{aligned}
+\tag{I3}
+\end{equation*}
+两个截断二次指数均为正号。为求 $e^{n}$ 的系数，先按 (I3) 的次序展开有限乘积，应用 A.5 并将自由算符正规排序。对每个数值分布，先在时空变量上用乘有开关的波函数作测试，再按原顺序作其余普通壳积分。定理包含这一测试所需的 Schwartz 性、绝对可积性以及交换次序的依据。不另取有限部，也不在光子零动量处另选分布延拓。
+
+\subsection{轮廓变换}
+
+对实 Schwartz 函数 $f_{1},f_{2}$，在 $C_{s}(g_{R},g_{R})$ 的两条半直线上分别以 $f_{1},f_{2}$ 代替 $\eta$，所得量记作 $B_{s,\epsilon}(f_{1},f_{2})$。若至少一个函数积分为零，其极限记作 $B_{s}(f_{1},f_{2})$。下标中的正负号将此 Coulomb 表达式与散射形式区分开来。对 $k\in H_{0}$，$k^{0}>0$，定义
+\begin{align*}
+ K_{f}(k)&=\widetilde{f}(k)\int\lambda(dp)\,\frac{p}{p\cdot k},\\
+ L(F)&=\int d\mu_{0}(k)\,
+  \bigl(F^{\mu}(k)a_{\mu}^{*}(k)-\overline{F^{\mu}(k)}\,a_{\mu}(k)\bigr),\\
+ w(\alpha,\beta)&=\int d\mu_{0}(k)\,
+    \bigl(K_{\alpha}\cdot\overline{K_{\beta}}-
+                        \overline{K_{\alpha}}\cdot K_{\beta}\bigr).
+\end{align*}
+最后一式先在被积函数内取差。这里两个荷测度的乘积为普通乘积，包含重合的粒子和原子。规定轮廓交织算符为
+\begin{equation*}
+ V_{s}(\alpha,\beta)=
+ \exp\bigl(eL(K_{\alpha-\beta})\bigr)
+ \exp\left(\frac{e^{2}}{2}w(\alpha,\beta)\right)
+ \exp\left(\frac{sie^{2}}{2}B_{s}(\alpha-\beta,\alpha+\beta)\right).
+ \tag{I4}
+\end{equation*}
+线性算符中出现的是轮廓差，无须要求单独的 $K_{\alpha}$ 或 $K_{\beta}$ 平方可积。两种 $s$ 下标量 Weyl 指数都取正号。最后一个指数变号，因为第~\ref{sec:domain}~节构造相对乘积时要对入射修饰算符取逆。
+
+\subsection{主命题及证明依赖}\label{sec:proof:main-assertion}
+
+\begin{theorem}[分次 Wick 约定下的全阶候选结论]\label{thm:main}
+对每个 $m>0$ 和每组允许的扇区输入，存在满足 A.1--A.10 的一个完整方案，其中 A.5 按 (S1) 理解，使下列各项同时成立。该方案先于轮廓、开关函数、阶数和向量选定。下述各项对这些数据的所有允许选择均成立，且 $n,q\geq0$，$s=\pm1$，$\Psi,\Psi'\in\mathcal{D}_{2}^{\mathrm{u}}$。
+\begin{enumerate}[label=\textup{(\arabic*)},start=0,leftmargin=2em]
+\item 每个 $[e^{q}]V_{s}(\alpha,\beta)$ 保持 $\mathcal{D}_{2}^{\mathrm{u}}$，所有有限乘积在此域上有定义。按系数逐项有以下等式，其中伴随按配对理解，
+\begin{align*}
+ V_{s}(\alpha,\alpha)&=1,\qquad
+ V_{s}(\alpha,\beta)V_{s}(\beta,\xi)=V_{s}(\alpha,\xi),\\
+ V_{s}(\alpha,\beta)^{*}&=V_{s}(\beta,\alpha)=V_{s}(\alpha,\beta)^{-1}.
+\end{align*}
+\item 规定的有限截断配对对每个 $R>1$ 均存在。下列极限
+\begin{equation*}
+ B_{\eta}^{[n]}(\Psi,\Psi')=\lim_{R\to\infty}
+          (\Psi\mid [e^{n}]M_{\eta}(g_{R})\Psi')
+\end{equation*}
+在 $\mathbb{C}$ 中存在，且与开关函数 $g$ 无关。
+\item 极限半双线性形式按下式变换，
+\begin{equation*}
+ B_{\eta'}^{[n]}(\Psi,\Psi')=
+ \sum_{i+j+l=n}B_{\eta}^{[j]}
+ \bigl([e^{i}]V_{+}(\eta,\eta')\Psi,
+             [e^{l}]V_{-}(\eta,\eta')\Psi'\bigr).
+\end{equation*}
+\item 成立形式恒等式
+\begin{equation*}
+ B_{\eta}^{[n]}(Q_{B}\Psi,\Psi')=B_{\eta}^{[n]}(\Psi,Q_{B}\Psi').
+\end{equation*}
+限制到鬼数为零的闭向量之后，形式只依赖于两个向量在 $\mathcal{D}^{\mathrm{phys}}$ 中的类。
+\end{enumerate}
+\end{theorem}
+
+将各阶形式合成形式幂级数后，第 (2) 项可写为 $B_{\eta'}=V_{+}(\eta',\eta)B_{\eta}V_{-}(\eta,\eta')$。第一个因子通过其 Krein 伴随作用，因而系数公式中两向量上的轮廓次序相同。这里没有两个极限形式之间的乘积。
+
+证明分布在下文各节。定义域定理和有限截断部分对每个允许方案均成立。联合归纳固定附加归一化时没有用到 $\nu$。因此，这一候选构造实际上允许不同扇区测度共用同一方案，命题本身只要求每个扇区各有一个方案。第~\ref{sec:limit}~节明确列出推导所用的局部假设，以便把该推导和各假设的证明分开检查。第~\ref{sec:check}~节汇总主定理的证明并界定结论的范围。
+
+在中性核和光子估计中，$R$ 可以表示能量。在大距离论证中它始终表示开关半径。频率窗内的 $t,s$ 表示正的宽度，与半直线的方向符号无关。连通系数指带标号顶点上累积量展开的系数。等价地，递归减去每个真划分对应的乘积，并在各分量上保留所指定的外端。

@@ -1,0 +1,185 @@
+\partbreak
+\shorttitle{Model and assertion}
+\section{Model, test domain and main assertion}\label{sec:proof}
+\subsection{Free fields and the physical quotient}\label{sec:proof:setup}
+
+We spell out the data of~\cite{atlas} to fix the normalization of the forms. The metric is $g_{\mu\nu}=\operatorname{diag}(1,-1,-1,-1)$, and $\widetilde{f}(q)=\int d^{4}x\,e^{iq\cdot x}f(x)$. For $M=0$ or $m>0$ take the positive shell $H_{M}$ with
+\begin{equation*}
+  p=(\sqrt{M^{2}+|P|^{2}},P),\qquad
+  d\mu_{M}(p)=\frac{d^{3}P}{(2\pi)^{3}\,2p^{0}},\qquad
+  \delta_{M}(p,p')=(2\pi)^{3}\,2p^{0}\delta^{3}(P-P').
+\end{equation*}
+The photon, charged particle and ghost spaces are the symmetric, antisymmetric and antisymmetric Fock spaces over $L^{2}(H_{0},d\mu_{0};\mathbb{C}^{4})$, $L^{2}(H_{m},d\mu_{m};\mathbb{C}^{4})$ and $L^{2}(H_{0},d\mu_{0};\mathbb{C}^{2})$, respectively. Take their graded tensor product. The four massive components consist of two spins for each of the electron and positron. The vacuum $\Omega$ has norm one and is killed by each annihilator. The Krein pairing $(\,\cdot\mid\cdot\,)$ is antilinear on the left and makes the star below the adjoint. For $b,d$ we use the usual positive CAR diagonal in species and spin with shell delta $\delta_{m}$. The other nonzero brackets are
+\begin{equation*}
+ [a_{\mu}(k),a_{\nu}^{*}(k')]=-g_{\mu\nu}\delta_{0}(k,k'),\qquad
+ \{c_{i}(k),c_{j}^{*}(k')\}=i\epsilon_{ij}\delta_{0}(k,k'),\qquad
+ \epsilon_{12}=-\epsilon_{21}=1 .
+\end{equation*}
+Here $\epsilon_{11}=\epsilon_{22}=0$. The photon operators are even, the other generators odd. All unlisted brackets vanish with the corresponding grading. In estimates the positive $L^{2}$ norms on the individual components dominate the Krein pairings. No change of the star operation is made.
+
+Write $a_{\mu}(k),c_{1}(k),c_{2}(k)$ in turn as $a(k)$. The corresponding free field $A_{\mu},c,\bar{c}$ is $\int d\mu_{0}(k)(a^{*}(k)e^{ik\cdot x}+a(k)e^{-ik\cdot x})$. The spinor convention is
+\begin{equation*}
+ \psi(x)=\sum_{\sigma=1}^{2}\int d\mu_{m}(p)\,
+ \bigl[b(\sigma,p)u(\sigma,p)e^{-ip\cdot x}
+       +d^{*}(\sigma,p)v(\sigma,p)e^{ip\cdot x}\bigr],
+ \qquad \bar{\psi}=\psi^{*}\gamma^{0}.
+\end{equation*}
+The matrices satisfy $\{\gamma^{\mu},\gamma^{\nu}\}=2g^{\mu\nu}$ and $(\gamma^{\mu})^{\dagger}=\gamma^{0}\gamma^{\mu}\gamma^{0}$. At $p_{0}=(m,0)$ choose orthogonal bases of the $+1,-1$ eigenspaces of $\gamma^{0}$ for $u,v$, respectively, each vector of squared Euclidean norm $2m$. Suppressing spin, set
+\begin{equation*}
+ u(p)=\frac{(\slashed{p}+m)u(p_{0})}{\sqrt{2m(p^{0}+m)}},\qquad
+ v(p)=\frac{(m-\slashed{p})v(p_{0})}{\sqrt{2m(p^{0}+m)}} .
+\end{equation*}
+Thus the equal-spin Dirac norms are $\bar{u}u=-\bar{v}v=2m$. The current and the interaction are $J^{\mu}={:}\bar{\psi}\gamma^{\mu}\psi{:}$ and $\mathcal{L}={:}\bar{\psi}\gamma^{\mu}\psi A_{\mu}{:}$. Normal ordering is understood when these symbols are realized as operators.
+
+\begin{definition}[Uniform test domain]
+In each finite particle content use the canonical statistics and denote by $P=(P_{1},\ldots,P_{N})$ the massive spatial momenta. Write $k_{j}=r_{j}(1,\omega_{j})$ for every massless variable, ghosts included. The space $\mathcal{D}_{1}^{\mathrm{u}}$ is the finite span of packets whose components extend from $r_{j}\geq 0$ to smooth functions $F(P,r,\omega)$ of all real radial variables with
+\begin{equation*}
+ \sup_{P,r,\omega}(1+|P|+|r|)^{j}
+    |\partial_{P,r}^{\alpha}D_{\omega}F(P,r,\omega)|<\infty
+ \qquad (j\geq0,\ \alpha,\ D_{\omega}),
+\end{equation*}
+where $j\geq0$ and the multi-index $\alpha$ are arbitrary and $D_{\omega}$ ranges over all smooth tangential differential operators on the product of spheres, including the identity. In $\mathcal{D}_{2}^{\mathrm{u}}$ we require in addition a choice of extension and an open set $U_{M}$ satisfying
+\begin{equation*}
+ \bigcup_{i<j}\{P_{i}=P_{j}\}\subset U_{M}\subset\mathbb{R}^{3N},
+ \qquad F|_{U_{M}\times\mathbb{R}^{l}\times(S^{2})^{l}}=0 ,
+ \tag{I2}
+\end{equation*}
+where $l$ counts the massless particles. The extra requirement is empty for $N<2$. A component of an electron and a positron is subject to the same restriction. Only the positive-radial restriction represents the vector. Angular boundary values at $r_{j}=0$ may depend on direction.
+\end{definition}
+
+The open set in (I2) can shrink at massive infinity and can vary with the packet. Finite intersections work for finite sums and for permutations. The independence from $r,\omega$ is essential. For instance, multiplying a compact massive test by $e^{-r^{2}}\chi(r|P_{1}-P_{2}|)$, with smooth $\chi$ equal to zero on $(-\infty,1]$ and one on $[2,\infty)$, gives a smooth joint test vanishing near every point of the coincidence set in the product space. For each nonzero separation the support still reaches arbitrarily large $r$. An annihilation integral against a strictly positive radial factor need not vanish on any massive neighborhood~\cite{atlas}. Condition (I2) removes this mechanism.
+
+The free BRST charge and the ghost number are
+\begin{align*}
+ Q_{B}&=\int d\mu_{0}(k)\,k^{\mu}\bigl(a_{\mu}^{*}(k)c_{1}(k)+a_{\mu}(k)c_{1}^{*}(k)\bigr),\\
+ Q_{\mathrm{gh}}&=i\int d\mu_{0}(k)\bigl(c_{1}^{*}(k)c_{2}(k)+c_{2}^{*}(k)c_{1}(k)\bigr).
+\end{align*}
+The relations give $Q_{B}^{*}=Q_{B}$, $Q_{B}^{2}=0$ by $k^{2}=0$ and $\epsilon_{11}=0$, and $[Q_{\mathrm{gh}},Q_{B}]=Q_{B}$. Both preserve (I2), since they change only species at fixed massless momentum and multiply by smooth polynomials in the polar coordinates. For $\mathcal{D}=\mathcal{D}_{2}^{\mathrm{u}}$ the physical quotient is
+\begin{equation*}
+ \mathcal{D}^{\mathrm{phys}}
+   =\frac{\mathcal{D}\cap\ker Q_{B}\cap\ker Q_{\mathrm{gh}}}
+          {Q_{B}\mathcal{D}\cap\ker Q_{\mathrm{gh}}}.
+\end{equation*}
+
+\subsection{The class of time-ordered products}\label{sec:axioms}
+
+Let $\mathcal{F}$ be the graded commutative polynomial algebra on the components of $A,\psi,\bar{\psi}$ and their derivatives. The field domain $\mathcal{D}_{0}$ is spanned by products of free fields applied to $\Omega$, smeared with joint Schwartz functions. A renormalization scheme assigns to every finite tuple of symbols a multilinear operator-valued tempered distribution $T_{n}(B_{1}(x_{1}),\ldots,B_{n}(x_{n}))$ on $\mathcal{D}_{0}$. We use the following form of the Epstein--Glaser conditions~\cite{eg,duch,weak,atlas}.
+
+\begin{description}[font=\normalfont\bfseries\color{accent},labelwidth=3.3em,leftmargin=4em]
+\item[A.1] $T_{0}=1$, $T_{1}(B)={:}B{:}$ and a unit entry is deleted.
+\item[A.2] Translations and the connected Lorentz cover act covariantly on points and field indices, with the free Fock representation on operators.
+\item[A.3] Permutations of the arguments give the Koszul sign.
+\item[A.4] For an ordered splitting $(I,J)$, if no point of $I$ belongs to the causal past of a point of $J$, then $T(I,J)=T(I)T(J)$ on that open set.
+\item[A.5] Expand by extracting complementary fields into a single normal product. Its coefficients are vacuum expectations on the residual sub-polynomials with the Taylor factorials and the signs of graded extraction (S1). In particular a product of even slots can have odd residual slots.
+\item[A.6] At the origin of the $4(n-1)$ relative coordinates the vacuum coefficient has scaling degree at most $\sum_{i}\dim B_{i}$. Here $\dim A=1$, $\dim\psi=\dim\bar{\psi}=3/2$, and each derivative adds one. For a distribution $u$ the degree is the infimum of $d$ for which $\ell^{d}u(\ell\,\cdot)\to0$ in distributions as $\ell\downarrow0$.
+\item[A.7] Unitarity means $T(B_{1},\ldots,B_{n})^{*}=\bar{T}(B_{n}^{*},\ldots,B_{1}^{*})$, each point following its argument. Formal inversion gives the anti-time-ordered products $\bar{T}$ as in (S9).
+\item[A.8] Impose charge conjugation, spatial inversion and time reversal. The last is antiunitary and exchanges the two time orders.
+\item[A.9] A basic field contracts into the remaining entries by the free time-ordered two-point functions, with the uncontracted term in the Wick expansion. The vacuum formula is (S3), the field-equation normalization N.FE of~\cite[Section~4.3]{weak}.
+\item[A.10] For $\mathbf{B}=(B_{j}(x_{j}))_{j=1}^{k}$ with $B_{j}$ among the components of
+\begin{equation*}
+  1,\quad A_{\mu},\quad\psi,\quad\bar{\psi},\quad J^{\mu},\quad
+  \slashed{A}\psi,\quad \bar{\psi}\slashed{A},\quad\mathcal{L}.
+\end{equation*}
+The Ward identity uses the additive charge numbers $\mathbf{q}(\psi)=-1$, $\mathbf{q}(\bar{\psi})=1$, $\mathbf{q}(A)=0$ and reads
+\begin{equation*}
+  \partial_{\mu}^{x}T(J^{\mu}(x),\mathbf{B})
+    =\sum_{j=1}^{k}\mathbf{q}(B_{j})\delta^{4}(x-x_{j})T(\mathbf{B}).
+\end{equation*}
+\end{description}
+
+In A.5 the ordinary free Wick expansion fixes the signs. With separately evaluated left derivatives, a literal unsigned extraction for even whole entries conflicts with A.1 and A.4, as shown in Section~\ref{sec:scheme:check-on-the-extraction-convention}. In A.10 the coefficient is exactly the one displayed here. We do not import any different convention from the normalization conditions of~\cite{weak}.
+
+\subsection{The modified coefficient}\label{sec:proof:cutoff-and-comparison-operators}
+
+The coupling $e$ is formal. For a real Schwartz function $a$ set
+\begin{equation*}
+ S^{T}(a)=\sum_{n\geq0}\frac{(ie)^{n}}{n!}
+  \int T_{n}(\mathcal{L}(x_{1}),\ldots,\mathcal{L}(x_{n}))
+                      \prod_{j=1}^{n}a(x_{j})\,d^{4}x_{j}.
+\end{equation*}
+A switch $g$ is real Schwartz with $g(0)=1$. The adiabatic family is $a=g_{R}$, $R=\epsilon^{-1}>1$. A profile $\eta$ is real Schwartz with $\int\eta=1$. On a massive configuration the charge measure $\mu=d\rho$ acts by $\sum_{i}q_{i}\delta_{p_{i}}$, where $q_{i}=+1$ for an electron and $q_{i}=-1$ for a positron. Thus $Q=\sum_{i}q_{i}$ and the electric charge is $-eQ$. The input measures $\varrho_{0},\varrho_{1}$ are compactly supported real signed measures of finite total variation on $H_{m}$, of total masses $0,1$, respectively. Put
+\begin{equation*}
+ \nu=\varrho_{0}+Q\varrho_{1},\qquad
+ \lambda=\mu-\nu,\qquad
+ \lambda(H_{m})=0 .
+\end{equation*}
+All formulas involving these measures are read on each massive configuration. For $s=+1$ (outgoing) or $s=-1$ (incoming) and $v=p/m$ set
+\begin{align*}
+ j_{s}(f,p;x)&=\int_{0}^{\infty} f(x-suv)\,du,\qquad D(x)=\frac{\delta(x^{2})}{4\pi},\\
+ J_{s}^{\mu}(x)&=\int\mu(dp)\,v^{\mu}j_{s}(\eta,p;x),\qquad
+ \underline{J}^{\mu}(x)=\int\nu(dp)\,v^{\mu}j_{-}(\eta,p;x).
+\end{align*}
+The reference current always runs on the incoming half-line. Write $A_{s}(a)=\int d^{4}x\,a(x)J_{s}^{\mu}(x)A_{\mu}(x)$, and define $A_{c}(a)$ by replacing $J_{s}$ by $\underline{J}$. Define the symmetric bilinear form
+\begin{equation*}
+ C_{s}(a,b)=\int d^{4}x\,d^{4}y\,a(x)b(y)D(x-y)
+  \sum_{i\neq j}q_{i}q_{j}(v_{i}\cdot v_{j})j_{s}(\eta,p_{i};x)j_{s}(\eta,p_{j};y).
+\end{equation*}
+The sum is over ordered pairs. Wick ordering removes only the identical particle label. We sometimes write the profile as an additional first argument. The two modifiers, sector operator and scattering series are
+\begin{equation*}
+\begin{aligned}
+ D_{s}(a)&=\exp(-ieA_{s}(a))\exp\left(\frac{ie^{2}}{2}C_{s}(a,a)\right),
+ &U(a)&=\exp(-ieA_{c}(a)),\\
+ M_{\eta}(a)&=U(a)D_{+}(a)S^{T}(a)D_{-}(a)U(a)^{-1}.
+\end{aligned}
+\tag{I3}
+\end{equation*}
+Both quadratic cutoff exponents have positive sign. To evaluate the coefficient of $e^{n}$ first expand the finite products in the order (I3), use A.5 and normal order the free operators. Test every numerical distribution in its spacetime variables on the switched wave function before carrying out the remaining ordinary shell integrals in their inherited order. The theorem includes the Schwartz property needed for this test, absolute integrability and the justification of exchanges. No further finite part or choice of a distribution at zero photon momentum is allowed.
+
+\subsection{Changing the profile}
+
+For real Schwartz functions $f_{1},f_{2}$ let $B_{s,\epsilon}(f_{1},f_{2})$ denote $C_{s}(g_{R},g_{R})$ with $\eta$ on the first and second half-lines replaced by $f_{1},f_{2}$, respectively. Write $B_{s}(f_{1},f_{2})$ for its limit if at least one has mean zero. The sign subscript distinguishes this Coulomb expression from a scattering form. For $k\in H_{0}$, $k^{0}>0$, define
+\begin{align*}
+ K_{f}(k)&=\widetilde{f}(k)\int\lambda(dp)\,\frac{p}{p\cdot k},\\
+ L(F)&=\int d\mu_{0}(k)\,
+  \bigl(F^{\mu}(k)a_{\mu}^{*}(k)-\overline{F^{\mu}(k)}\,a_{\mu}(k)\bigr),\\
+ w(\alpha,\beta)&=\int d\mu_{0}(k)\,
+    \bigl(K_{\alpha}\cdot\overline{K_{\beta}}-
+                        \overline{K_{\alpha}}\cdot K_{\beta}\bigr).
+\end{align*}
+In the last line the difference is formed inside the integral. The product of the two charge measures here is ordinary, including coincident particles and atoms. The profile intertwiner is prescribed by
+\begin{equation*}
+ V_{s}(\alpha,\beta)=
+ \exp\bigl(eL(K_{\alpha-\beta})\bigr)
+ \exp\left(\frac{e^{2}}{2}w(\alpha,\beta)\right)
+ \exp\left(\frac{sie^{2}}{2}B_{s}(\alpha-\beta,\alpha+\beta)\right).
+ \tag{I4}
+\end{equation*}
+The linear operator involves the difference profile. Neither individual $K_{\alpha}$ nor $K_{\beta}$ is required to be square integrable. The scalar Weyl exponent has the same positive sign for the two choices of $s$. The last exponent changes sign because the incoming modifier occurs inverted in the relative product of Section~\ref{sec:domain}.
+
+\subsection{Main assertion and proof dependencies}\label{sec:proof:main-assertion}
+
+\begin{theorem}[Proposed all-order result, graded Wick convention]\label{thm:main}
+For each $m>0$ and each admissible sector input there is one complete scheme satisfying A.1--A.10, with A.5 interpreted by (S1), for which the following hold together. The scheme is chosen before the profiles, switching functions, orders and vectors. The quantifiers below range over all such choices with $n,q\geq0$, $s=\pm1$ and $\Psi,\Psi'\in\mathcal{D}_{2}^{\mathrm{u}}$.
+\begin{enumerate}[label=\textup{(\arabic*)},start=0,leftmargin=2em]
+\item Each $[e^{q}]V_{s}(\alpha,\beta)$ acts on $\mathcal{D}_{2}^{\mathrm{u}}$, with all products defined there. Coefficientwise, with the adjoint interpreted as an identity of pairings,
+\begin{align*}
+ V_{s}(\alpha,\alpha)&=1,\qquad
+ V_{s}(\alpha,\beta)V_{s}(\beta,\xi)=V_{s}(\alpha,\xi),\\
+ V_{s}(\alpha,\beta)^{*}&=V_{s}(\beta,\alpha)=V_{s}(\alpha,\beta)^{-1}.
+\end{align*}
+\item The prescribed finite-cutoff pairings exist for every $R>1$. The limit
+\begin{equation*}
+ B_{\eta}^{[n]}(\Psi,\Psi')=\lim_{R\to\infty}
+          (\Psi\mid [e^{n}]M_{\eta}(g_{R})\Psi')
+\end{equation*}
+exists in $\mathbb{C}$ and is independent of $g$.
+\item The limiting sesquilinear forms transform by
+\begin{equation*}
+ B_{\eta'}^{[n]}(\Psi,\Psi')=
+ \sum_{i+j+l=n}B_{\eta}^{[j]}
+ \bigl([e^{i}]V_{+}(\eta,\eta')\Psi,
+             [e^{l}]V_{-}(\eta,\eta')\Psi'\bigr).
+\end{equation*}
+\item We have the form identity
+\begin{equation*}
+ B_{\eta}^{[n]}(Q_{B}\Psi,\Psi')=B_{\eta}^{[n]}(\Psi,Q_{B}\Psi').
+\end{equation*}
+On closed vectors of ghost number zero the form depends only on the two classes in $\mathcal{D}^{\mathrm{phys}}$.
+\end{enumerate}
+\end{theorem}
+
+Item (2) can be written $B_{\eta'}=V_{+}(\eta',\eta)B_{\eta}V_{-}(\eta,\eta')$ for the formal series of forms. The coefficient formula uses the same profile order on both vectors because the first factor acts by its Krein adjoint. There is no product of two limiting forms.
+
+The proof is distributed over the following sections. The domain theorem and finite-cutoff part hold for every allowed scheme. The joint induction fixes the additional normalization without using $\nu$. Thus the proposed construction would in fact permit the same choice for different sector measures, although the assertion requires only one choice per sector. The implication in Section~\ref{sec:limit} lists its local hypotheses explicitly, so it can be checked separately from their derivation. The assembly of the proof and the extent of the conclusion are given in Section~\ref{sec:check}.
+
+In the neutral and photon estimates $R$ may denote an energy. In the large-distance arguments it always denotes the switching radius. The variables $t,s$ in frequency windows are positive widths, independent of the half-line sign. A connected coefficient throughout is the coefficient in the cumulant expansion on labelled vertices. Equivalently one subtracts the products over all proper partitions recursively, retaining the prescribed external ends on each component.

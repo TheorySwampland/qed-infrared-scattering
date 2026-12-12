@@ -1,0 +1,246 @@
+\partbreak
+\shorttitle{Neutral scaling}
+\section[Neutral kernel near a null ray]{Neutral kernel near a null ray}\label{sec:neutral}
+Photons travelling close to a common null ray can have large energies even when their total invariant mass is small. A Lorentz boost makes the centers small but also narrows some directions of the test. The estimates below keep track of both effects for the complete connected neutral kernel, with external photon propagators amputated and internal photon cuts included. The isotropic estimate also enters the \hyperref[sec:line]{charged-line argument}. The \hyperref[sec:scheme]{construction of the scheme} imposes the two central normalization conditions used here. The \hyperref[sec:photon-norm]{fixed-total estimate} and the \hyperref[sec:photon]{decomposition of a neutral block} treat the attachment of further photons.
+
+\subsection[Notation and hypothesis]{Notation and hypothesis}\label{sec:neutral:notation-and-hypothesis}
+Of $n$ labelled vertices, let $h$ carry $J^{\mu}$ and the others $\mathcal{L}$. Call each current insertion a port. Let $T_{h}$ be the Fourier transform of the connected vacuum expectation of their time-ordered product with the overall momentum-conserving $\delta$ distribution removed. The current indices are lowered with $g$. The vertex count and the choice of current labels are implicit. Connected coefficients are the cumulants obtained by subtracting products over proper partitions of the labels.
+
+The arguments $q_{i}$ sum to zero. Any $n-1$ of them are coordinates. In $T_{h}(z+WQ)$ the centers satisfy the same constraint and the invertible map $W$ acts separately on each independent four-vector. The assertion $T_{h}(z+WQ)=O(F)$ means that on each fixed compact test support there are $J$ and $C$ such that
+\begin{equation*}
+\mdmath{
+\left|\left\langle T_{h}(z+WQ),\phi(Q)\right\rangle\right|
+ \le C F\max_{|\alpha|\le J}\sup_{Q}|\partial^{\alpha}\phi(Q)|.
+}
+\end{equation*}
+This is a distributional pullback in $d=4(n-1)$ real variables, with Jacobian $|\det W|^{-(n-1)}$ in the transformed test. All bounds are uniform in the stated ranges of the centers. A fixed invertible change of vertex coordinates preserves them. In particular no restriction of an untested numerical kernel to a singular shell is required.
+
+Assume A.1--A.10 of \cite{atlas} and the vanishing of the isotropic Taylor jets at zero through degree four for $h=0$ and through degree two for $h=2$. Equivalently, once the jets have been constructed, the central conditions read
+\begin{equation*}
+\mdmath{
+ T_{0}(sQ)=o(s^{4}),\qquad T_{2}(sQ)=o(s^{2})
+ \qquad (s\downarrow0)
+}
+\end{equation*}
+in tests of the independent $Q$'s. Their construction at a given order uses only lower-order cut estimates. In particular the Ward identity and unitarity at the new order are only needed for subsequent conclusions.
+
+The same central conditions may be imposed on the full coefficients. Indeed, by induction using (U7) below, a disconnected vacuum term with $\ell\ge2$ components has degree at least $6\ell-4(\ell-1)$, allowing for the extra component $\delta$ distributions. In a nonzero disconnected two-port term both currents must belong to one component, since charge conjugation forces the terms with odd port counts to vanish. The degree is then at least $4+6(\ell-1)-4(\ell-1)$. Neither type changes the prescribed jet. The one-vertex vacuum values vanish by Wick ordering.
+
+At fixed order the symbols $O_{\log}$ and $\lesssim_{\log}$ allow a finite power of $1+|\log t|+|\log R|$, or of $1+|\log s|$ at isotropic scale $s$. Constants can depend on the order, $m$, the compact test support and fixed aperture constants. Here $x\ll y$ means $x/y$ is sufficiently small, and $x\gg y$ means $y\ll x$. In this section $R$ is an energy scale. First take $0<t\le R\le1$ and set
+\begin{equation*}
+\mdmath{
+ \lambda=\sqrt{Rt},\qquad a=\sqrt{t/R},\qquad
+ B^{-1}=\operatorname{diag}(a,a^{-1},1,1)
+}
+\end{equation*}
+in null coordinates $q^{\pm}=(q^{0}\pm q^{3})/\sqrt{2}$, $q^{\perp}=(q^{1},q^{2})$. The axis can be rotated arbitrarily. In the original frame consider the tube of centers
+\begin{equation*}
+\mdmath{
+ |z_{i}^{+}|\le CR,\qquad |z_{i}^{\perp}|\le C\lambda,\qquad |z_{i}^{-}|\le Ct .
+}\tag{U1}
+\end{equation*}
+The boost gives centers $b_{i}=B^{-1}z_{i}=O(\lambda)$ and width matrix $W=tB^{-1}$. Its largest width is $\lambda$ and its smallest is $w=ta=\lambda^{3}/R^{2}\ge\lambda^{3}$. Every original momentum has width $t$, including the momenta at interaction vertices. Tests are measured in the normalized variables $Q$ throughout.
+
+\subsection[Main estimate]{Main estimate}\label{sec:neutral:main-estimate}
+\begin{lemma}[Scaling near a null ray]
+For every even $h\ge2$, the time-ordered and anti-time-ordered kernels in the boosted frame satisfy
+\begin{equation*}
+\mdmath{
+ \boxed{\quad T_{h}(b+WQ)=O_{\log}(\lambda^{4}).\quad}
+}\tag{U2}
+\end{equation*}
+Let $P_{4}$ be the homogeneous fourth-degree term of the isotropic Taylor jet of the kernel in question. For $h\ge6$ we have $P_{4}$ identically zero. Suppose that at the original center, the sum of the plus components over any odd number of current labels together with any subset of the interaction labels has modulus at least $cR$, $0<c\le1$. Then
+\begin{equation*}
+\mdmath{
+ \boxed{\quad (T_{h}-P_{4})(b+WQ)=O_{\log,c}(\lambda^{6}).\quad}
+}\tag{U3}
+\end{equation*}
+The constant grows at most polynomially in $1/c$. For $\xi=-,\perp,+$, let $M_{\xi}$ be the supremum of $|\langle (T_{h})_{\xi\cdots}(z+tQ),\phi(Q)\rangle|$ over the other lower current indices and normalized tests of seminorm at most one. The displayed index can be any port and $\perp$ either transverse direction. In the original frame (U2) gives
+\begin{equation*}
+\mdmath{
+ (M_{-},M_{\perp},M_{+})\ \lesssim_{\log}\ a^{-h}\lambda^{4}(1,a,a^{2}).
+}\tag{U4}
+\end{equation*}
+There is no polarization constraint. For $R\ge1$ and $0<t\le R$ the estimates allow an additional fixed polynomial in $1+R$.
+\end{lemma}
+
+For two ports carrying opposite signs at a nonzero null momentum of energy comparable to $R$, injections of size $O(t)$ at the interaction vertices preserve the separation in (U3) if $t/R$ is sufficiently small. For $t\asymp R$ the isotropic remainder alone gives the same bound. We first construct that remainder and then prove (U2)--(U4).
+
+\subsection[Causal representation of the connected kernel]{Causal representation of the connected kernel}\label{sec:neutral:causal-representation-of-the-connected-kernel}
+Fix $n\ge2$ and distinguish one label $*$. Write $S(f)$ for the time-ordered exponential with independent sources for the indicated fields. Differentiate $S(f+j)S(f)^{-1}$ and $S(f)^{-1}S(f+j)$ once in the distinguished source $j$ and once in each remaining source in $f$, at zero sources. Remove the common powers of $i$. Denote the vacuum coefficients by $A,H$, respectively, using the same symbols for their Fourier transforms. In relative positions $y_{i}=x_{i}-x_{*}$, causal factorization places the supports of $A,H$ respectively in $(\overline{V}^{+})^{n-1}$ and $(\overline{V}^{-})^{n-1}$. Indeed, if some $x_{i}$ is outside the causal future of $x_{*}$, choose a future timelike linear functional taking a smaller value at $x_{i}$ than at $x_{*}$. A level between them avoiding all the vertices separates an earlier group, whose two factors cancel in the first relative product by A.4. The same argument with the order reversed gives the past cone for the second product.
+
+\begin{lemma}[Connected cut]
+Both $C=A-H$ and $A'=A-T_{h}$ are linear combinations of connected cuts of strictly lower orders. On a compact set of rescaled arguments $q_{i}/\lambda$ in the boosted frame, only photon cuts occur for sufficiently small $\lambda$. For a nonzero photon cut let $c_{0}\ge2$ be the number of lower connected factors, $r\ge c_{0}-1$ the number of cut photons and $L=r-c_{0}+1$. The port counts satisfy
+\begin{equation*}
+\mdmath{
+ h_{j}\in 2\mathbb{N},\qquad h_{j}\ge2,\qquad \sum_{j} h_{j}=h+2r .
+}\tag{U5}
+\end{equation*}
+\end{lemma}
+\begin{proof}
+Expand each side by Wick's formula and contract all remaining fields across the cut. Decompose the numerical moments on each side into cumulants. Take these cumulants as vertices and the cross contractions as edges of a graph. On disjoint sets of labels the vacuum factors multiply, including the inverse-series signs. All original insertions are even. One can group the labels of each component contiguously before applying the graded Wick expansion. Equivalently, the graded tensor signs of charged subpolynomials cancel the signs from reordering the contractions into separate components.
+
+Fix the component containing $*$. On the complementary label set the sum is the corresponding coefficient of $(\Omega\mid S(f)S(f)^{-1}\Omega)=1$ or of its reversed product. It vanishes unless the complement is empty. In a connected term with an empty inverse side only $T_{h}$ remains. Every other connected term has at least one cross contraction, so both sides have fewer than $n$ labels. This proves the claimed reduction for $C$ and $A'$.
+
+All cross momenta are future-directed with a common cut orientation. Their sum equals the total on one side up to sign. Thus every cross energy is $O(\lambda)$ in the boosted frame and the mass gap excludes massive lines for small $\lambda$. A cross photon replaces $\mathcal{L}$ at either end by a current with its full momentum $q_{i}\pm k$. There is at most one such photon per slot. The lower factors are again neutral, time-ordered or anti-time-ordered. For the latter, A.7 at lower orders gives the estimates by complex conjugation and momentum reversal. Each factor meets an edge, and A.8 forces factors with odd port counts to vanish. Counting the two ends of each photon gives (U5).
+\end{proof}
+
+Whenever A.10 holds at the order under consideration, it gives exact transversality in each current momentum, since all other insertions are neutral. Subtraction of the proper partitions preserves the identity by induction. At a cut the identity uses the full shifted momentum of the current. The physical photon alone need not give a vanishing contraction.
+
+For later estimates, fix all cross momenta. Use independent relative injections in each component and $c_{0}-1$ component totals as coordinates. The component $\delta$ distributions evaluate the totals and restrict the possible cross momenta. In component $j$ let $d_{i}$ be the centers after including the cross momenta. If its conservation constraint meets the support, $W^{-1}\sum_{i\in j}d_{i}$ is bounded. Subtracting the component average of the $d_{i}$ and adding the corresponding bounded shift to its $Q_{i}$ gives centers of sum zero. This leaves a tensor product of reduced lower kernels on independent variables. Test one factor at a time, passing derivatives in the untested variables to the joint test. The resulting bound is the product of the individual bounds times a single finite joint seminorm. No cross momentum is differentiated. This reasoning applies also when the cut graph has cycles.
+
+\subsection[Splitting on an anisotropic test]{Splitting on an anisotropic test}\label{sec:neutral:splitting-on-a-thin-test}
+For the causal splitting construction see Duch \cite[Sections~2--4, especially Definition~3.6 and Lemma~3.7]{weak}. In a fixed frame choose a smooth separator $\Theta(y)$, zero near the origin and homogeneous of degree zero for $|y|\ge1$. Outside the unit ball it is one near the positive support cone and zero near the negative cone. Write $K=(2\pi)^{-d}\widehat{\Theta}$. Because $A-\Theta C$ has compact support in position space, its Fourier transform $E$ is smooth and
+\begin{equation*}
+\mdmath{
+ T_{h}=K*C+E-A' .
+}\tag{U6}
+\end{equation*}
+The convolution is the Fourier transform of multiplication by $\Theta$ in position space. In the boosted frame covariance identifies the distribution with the same kernel family. Thus the separator and $E$ can be kept fixed as $\lambda$ varies.
+
+Near zero $K$ is a homogeneous distribution of degree $-d$ plus a smooth function. Indeed, the degree-zero continuation of $\Theta$ from infinity is bounded and locally integrable, and its difference from $\Theta$ has compact support. Its Fourier transform is smooth off zero by integration by parts on dyadic shells. Consequently $|\partial^{\alpha}K(u)|\lesssim |u|^{-d-|\alpha|}$ for $0<|u|\le1$. At infinity these derivatives decrease rapidly, as follows by taking sufficiently many integrable derivatives of $y^{\alpha}\Theta(y)$.
+
+\begin{lemma}[Dependence on the smallest width]
+Suppose $C(sQ)=O_{\log}(s^{D})$ as $s\downarrow0$ for a positive integer $D$. Let $|b|+\|W\|\lesssim\lambda$, $w=\|W^{-1}\|^{-1}$, $0<b_{0}\le1$ and $\rho=b_{0}\lambda$. Suppose that $C(b-u+WQ)=O(M)$ uniformly for $|u|\le2\rho$. For $q=b+WQ$ there is a polynomial $P_{<D}$ of degree less than $D$, independent of $b,W,b_{0},\lambda$, such that
+\begin{equation*}
+\mdmath{
+ (K*C+E)(q)=P_{<D}(q)
+ +O\!\left(M\left(1+\log_{+}(\rho/w)\right)\right)
+ +O_{\log}\!\left(\lambda^{D} b_{0}^{-M_{0}}\right)
+}
+\end{equation*}
+for a finite $M_{0}$, where $\log_{+}x=\max(0,\log x)$.
+\end{lemma}
+\begin{proof}
+Use a smooth cutoff in $u/\rho$, equal to one on the unit ball and supported in the ball of radius two. For the inner contribution put $r=\min(w,\rho)$. On the ball of radius $r$ rescale $u=rU$ with a smooth cutoff. The homogeneous distribution of degree $-d$ paired in $U$ has fixed finite order and the scaling cancels the Jacobian. Derivatives in $U$ of $\langle C(b-rU+WQ),\phi(Q)\rangle$ act on the $Q$-test with coefficients bounded by $r\|W^{-1}\|\le1$. This part costs $O(M)$, including the smooth remainder of $K$. On the annulus from $r$ to $2\rho$ ordinary integration of $O(|u|^{-d})$ gives the stated logarithm.
+
+For the complementary part write $v=q-u$. For $|\alpha|<D$ define the coefficient of $q^{\alpha}$ by the dyadic sum of pairings of $C(v)$ against $(\partial^{\alpha}K)(-v)/\alpha!$ away from $v=0$. On a shell of radius $s\le1$ the pairing is $O_{\log}(s^{D-|\alpha|})$ by isotropic rescaling. The series converges at zero. At infinity use temperedness of $C$ and rapid decay of the kernel and its derivatives.
+
+For $|v|\ge C_{1}\lambda$ with $C_{1}$ sufficiently large, the inner cutoff vanishes and we Taylor-expand $K(q-v)$ in $q$ through degree $D-1$. On a shell of radius $\lambda\lesssim s\lesssim1$ the remainder and its required derivatives in $v/s$ are bounded by $O(\lambda^{D} s^{-d-D})$. Pairing with $C$ costs $O_{\log}(\lambda^{D})$ per shell, and summation adds at most a logarithm. For $|v|\lesssim\lambda$ the complementary kernel is smooth with rescaled seminorms $O(\lambda^{-d}b_{0}^{-M_{0}})$. One isotropic test of $C$ gives the required bound there. The missing portions of the polynomial coefficients, multiplied by $q^{\alpha}$, sum to $O_{\log}(\lambda^{D})$ by the same convergent series. These estimates on the smooth part are pointwise for bounded $q/\lambda$, with no derivative cost from $W^{-1}$. Adding the ordinary Taylor polynomial of $E$ completes the proof.
+\end{proof}
+
+In each application $A'(sQ)$ has the same isotropic bound as $C(sQ)$. Taking $b=0$, $W=sI$, $\lambda=s$ and $b_{0}=1$ first gives $T_{h}(sQ)=P_{<D}(sQ)+O_{\log}(s^{D})$ by (U6). Indeed, the inner translates are bounded with $M=O_{\log}(s^{D})$ by translating the isotropic test through a bounded set. The polynomial is intrinsic. The first nonzero homogeneous difference of two candidates would be detected by a fixed test at a power of $s$ below $D$. The tensor transformation law of the polynomial follows from covariance of $T_{h}$.
+
+\subsection[Isotropic induction]{Isotropic induction}\label{sec:neutral:isotropic-induction}
+\begin{lemma}[Isotropic degree]
+The connected kernels obey $T_{h}(sQ)=O_{\log}(s^{d_{h}})$ with
+\begin{equation*}
+\mdmath{
+ d_{0}=6,\qquad d_{2}=4,\qquad d_{h}=h\quad(h\ge4,\ h\in2\mathbb{N}).
+}\tag{U7}
+\end{equation*}
+Odd port counts give zero by A.8. For $h=2,4$ the remainder after subtraction of $P_{4}$ is $O_{\log}(s^{6})$.
+\end{lemma}
+\begin{proof}
+Induct on the number of vertices. The one-vertex value is zero by Wick ordering. In each proper cut the $c_{0}-1$ remaining component $\delta$ distributions cost $s^{-4(c_{0}-1)}$. The cross photons have energies $O(s)$ and their massless shell measures supply $s^{2r}$. For fixed cross momenta the lower estimates apply to independent relative injections as above. By (U5) the resulting degree is
+\begin{equation*}
+\mdmath{
+ \sum_{j} d_{h_{j}}+2r-4(c_{0}-1)
+ = h+4L+2b_{2},\qquad b_{2}=\#\{j:h_{j}=2\}.
+}\tag{U8}
+\end{equation*}
+The right side is at least $h$. The left side is at least six since every $d_{h_{j}}\ge4$ and $r\ge1$. Thus (U6) gives a polynomial of degree less than $D=\max(6,h)$ and a remainder $O_{\log}(s^{D})$. This conclusion for the new order already follows from causal factorization, covariance and the lower-order assumptions.
+
+Only even powers occur. A coefficient of degree $j$ is an invariant Lorentz tensor of rank $h+j$ after the indices of its arguments are included. To see that its rank is even, continue the finite-dimensional boost identity in the $01$ plane to rapidity $i\pi$ and compose with the rotation by $\pi$ in the $23$ plane. The resulting transformation is $-I$, so a tensor of odd rank vanishes. Here $h$ is even.
+
+For $h=0,2$ the central conditions remove all terms through degrees four and two, respectively. For $h\ge4$ the Ward identity holds separately on each homogeneous term by uniqueness of the expansion after multiplication by the current momentum. In any independent current argument $q_{i}$, the part linear in $q_{i}$ of the identity $q_{i}^{\mu}P_{\mu\cdots}=0$ forces $P_{\mu\cdots}$ to vanish at $q_{i}=0$. If an interaction slot remains, all $h$ currents are independent and each monomial has at least $h$ powers. For $n=h$ choose any $h-1$ independent current momenta. The lower bound $h-1$ and evenness again force degree at least $h$. This proves (U7) and identifies all possible terms below degree six.
+\end{proof}
+
+\subsection[Moving centers in the cut and the splitting]{Moving centers in the cut and the splitting}\label{sec:neutral:moving-center-cut-and-split}
+\begin{proof}[Proof of (U2)--(U4)]
+Induct again on the number of vertices, starting with the vanishing one-vertex value. Work in the boosted frame with external centers $b-u$ for $|u|\lesssim\lambda$. In a cut every cross photon has energy $O(\lambda)$ by positivity. Adding the cross momenta and recentering the lower factors therefore leaves all their centers $O(\lambda)$ in this frame. Equivalently they satisfy (U1) in the original frame with enlarged fixed constants. Their widths remain $W$. The inductive bound (U2) applies to each factor, and all internal indices are contracted with the fixed metric in the same frame.
+
+Choose a spanning tree of the cut graph. First fix the $L$ momenta off the tree, each integrated with shell volume $O(\lambda^{2})$. Delete a tree edge and sum the component constraints on one side of the resulting forest. Internal momenta cancel and the non-tree contributions are fixed, so that edge momentum must lie in a translate of $W$ applied to a fixed ball. This argument gives simultaneous windows for all tree edges. In the original frame each such window is contained in a ball of radius $Ct$ about some four-vector $p$, where $p$ may be off shell. With Euclidean norms,
+\begin{equation*}
+\mdmath{
+ \int_{|k-p|\le Ct}d\mu_{0}(k)\ \lesssim_{C}
+ \frac{t^{3}}{|p|+t}\le t^{2} .
+}\tag{U9}
+\end{equation*}
+For $|p|\lesssim t$ integrate $r\,dr\,d\omega$. Otherwise, on a nonempty intersection, $k^{0}$ is bounded below by a constant times $|p|$ and the spatial projection has volume $O(t^{3})$. Invariance of the shell measure transfers (U9) back to the anisotropic window. Each remaining four-dimensional $\delta$ distribution costs $|\det W|^{-1}=t^{-4}$. With (U2) at lower orders, a cut is thus bounded, up to logarithms, by
+\begin{equation*}
+\mdmath{
+ (\lambda^{4})^{c_{0}}t^{-2(c_{0}-1)}(\lambda^{2})^{L}
+ =\lambda^{4} R^{2(c_{0}-1)}\lambda^{2L}.
+}\tag{U10}
+\end{equation*}
+No lower bound on the longitudinal fractions or separation of the cross photons enters this estimate. For $R\le1$ it bounds both $C$ and $A'$ by $O_{\log}(\lambda^{4})$ on the required translates. Use (U6) with fixed $b_{0}$ and $D=6$, justified by (U8). Since $w\ge\lambda^{3}$, the inner logarithm is allowed. The polynomial of degree below six is $P_{4}$ by (U7), hence $O(\lambda^{4})$ on the boosted test. This proves (U2).
+
+For (U3) a cycle already supplies an extra $\lambda^{2}$ in (U10). If the cut is a tree, deleting any edge leaves an odd number of exterior current ports on each side. Indeed, summing the even $h_{j}$ on one side counts each internal edge twice and the deleted edge once. Take $b_{0}$ a sufficiently small fixed multiple of $c$. On $|u|\le2b_{0}\lambda$ the shift of any original plus sum is $O(b_{0}\lambda/a)=O(b_{0} R)$. If $t\ll cR$, the test widths also preserve a lower bound comparable to $cR$ for each tree momentum in the original frame. In (U9) replace one factor $t^{2}$ by $O(t^{3}/(cR))$. With one factor $R^{2}$ from (U10) this yields $R^{2}t/(cR)=\lambda^{2}/c$. If $t\gtrsim cR$, the same $R^{2}$ is already $O(\lambda^{2}/c)$. The bounds for $C$ and $A'$ now have degree six, up to logarithms and a polynomial in $1/c$. In (U6) the complementary part together with $E$ has the same precision after subtraction of $P_{4}$, proving (U3).
+
+Undoing the boost on a lower index multiplies the minus, transverse and plus components by $a^{-1},1,a$, respectively. This gives (U4). By A.7, complex conjugation and momentum reversal transfer all three estimates to the anti-time-ordered kernel. For $R\ge1$ with $\lambda$ small, retain the powers of $R$ in (U10) and the lower estimates. Now $w=\lambda^{3}/R^{2}$, so the inner integral adds at most a logarithm in $R$. If $\lambda$ is bounded below, $t^{-1}\lesssim R$ and $\|W^{-1}\|=R^{2}/\lambda^{3}$. Temperedness gives the required polynomial loss. This also covers energies comparable to $m$.
+\end{proof}
+
+\begin{remark}[Larger apertures and Schwartz tests]
+Enlarging the constants in (U1) and the radius of the normalized test support by a factor $M\ge1$ costs only a fixed polynomial in $M$. Indeed, set $Q=MZ$ and apply the estimates with $(Mt,MR)$, so that $a$ is unchanged and $\lambda$ becomes $M\lambda$. In (U3) replace $c$ by $c/M$. All Jacobians, the finite test derivatives and the large-energy losses are polynomial in $M$. A dyadic partition in $Q$ consequently extends the bounds to Schwartz tests, with a single finite weighted seminorm. The isotropic version follows the same way with $s$ replaced by $Ms$ and temperedness for $Ms\ge1$.
+\end{remark}
+
+\subsection[Integration over the common collinear tube]{Integration over the common collinear tube}\label{sec:neutral:integral-over-the-full-common-collinear-tube}
+Restore the overall $\delta$ distribution for one connected kernel and attach a physical photon to each of its $h$ current ports. Before imposing conservation, the arguments have the form
+\begin{equation*}
+\mdmath{
+ q_{i}=\sigma_{i} k_{i}+tQ_{i}\quad(i\le h),\qquad
+ q_{i}=tQ_{i}\quad(i>h),\qquad k_{i}\in H_{0},\quad \sigma_{i}=\pm1 .
+}
+\end{equation*}
+First take a compactly supported joint test in all $n$ variables $Q_{i}$. Allow all signs, all four polarizations and bounded angular dependence even at zero energy. Assume that the weights, including the required finite seminorm in $Q$, are bounded by
+\begin{equation*}
+\mdmath{
+ C_{N}(1+\max_{i} |k_{i}|)^{-N}\prod_{i=1}^{h}(k_{i}^{0}+t)^{-1}
+}\tag{U11}
+\end{equation*}
+for every $N$. The photon integrations use the product of the positive shell measures. For the two-port polynomial we require in addition that the scalar test be symmetric in the $Q_{i}$ at fixed physical momenta and fixed sum $B_{0}=\sum_{i} Q_{i}$. This includes a product of identical microscopic switches. Other factors depending on $Q$ only through $B_{0}$ preserve the symmetry.
+
+Ordinary wave packets satisfy (U11) by increasing the decay order at infinity. Each leg can also carry an independently integrated switched half-line source with compact velocity support, as in \hyperref[sec:domain]{the domain estimate} (D4). To see the bound directly, let $s=\pm1$, $v=p/m$ and consider the Fourier transform of $g(tx)v^{\mu}j_{s}(f,p;x)$ on $H_{0}$. In the convolution variable $Z$ the integrand, up to $v^{\mu}$ and Fourier constants, is
+\begin{equation*}
+\mdmath{
+ \widetilde{g}(Z)\,\widetilde{f}(k-tZ)\,
+ \frac{is}{v\cdot(k-tZ)+i s\,0}.
+}
+\end{equation*}
+For $k^{0}\lesssim t$ extract $t^{-1}$ from the one-dimensional boundary value. The remaining translate is uniformly bounded on the Schwartz tests since $v^{0}\ge1$ and $v$ ranges over a compact set. For $k^{0}\gg t$, on $|Z|\le c k^{0}/t$ with small fixed $c$, the bound $v\cdot k\gtrsim k^{0}$ gives an ordinary denominator estimate and $\widetilde{f}$ supplies rapid decay. On the smooth complement the rapid decay of $\widetilde{g}$ absorbs $t^{-1}$ and any required power at large $k$. This proves (U11) after the independent source integrations. Integration against compactly supported signed measures of finite total variation is permitted.
+
+\begin{lemma}[Collinear integral and the two-port jet]
+Group the range $\max_{i} k_{i}^{0}\lesssim t$ into a single piece. On the remaining dyadic shells $\max_{i} k_{i}^{0}\asymp R\gg t$, take the axis along a photon of maximal energy and restrict to
+\begin{equation*}
+\mdmath{
+ k_{i}^{-}\le Ct\qquad(1\le i\le h).
+}\tag{U12}
+\end{equation*}
+Under (U11) the integral for $0<t\le1$ on such a shell is
+\begin{equation*}
+\mdmath{
+ O_{\log}\!\left(R^{1+h/2}t^{h/2-1}\right),\qquad h\ge4 .
+}\tag{U13}
+\end{equation*}
+For $h=2$ with the stated symmetry it is $O_{\log}(R^{3}t)+O(Rt)$. For $R\ge1$ one can include arbitrary further decay in $R$. The sum including the small-energy piece tends to zero with a positive power of $t$. A uniformly bounded measurable multiplier depending only on the physical photons in the tube is allowed.
+\end{lemma}
+\begin{proof}
+Eliminating one $Q_{i}$ by the overall $\delta$ distribution costs $t^{-4}$. The other $n-1$ arguments are independent. In the small-energy piece each weighted photon measure has mass $O(t)$, so (U7) gives $O_{\log}(t^{h+d_{h}-4})$ with positive exponent for $h\ge2$. The vacuum term including its $\delta$ distribution separately satisfies $O_{\log}(t^{2})$.
+
+For $R\gg t$ the null-shell identity $|k_{i}^{\perp}|^{2}=2k_{i}^{+}k_{i}^{-}$ and (U12) give (U1). Conservation requires $\sum_{i} \sigma_{i} k_{i}=O(t)$, so the centers can be adjusted to sum to zero by shifts of size $O(t)$. At least one further photon must have energy comparable to $R$. Given all the others, it lies in a ball of radius $O(t)$ about a fixed momentum. Sum over the finitely many choices of the two distinguished labels. The first carries weighted measure $O(R)$, the second $O(t^{3}/R^{2})$ by (U9). Each remaining photon carries $O(t(1+\log(R/t)))$ since at radius $r$ its allowed angular area is $O(\min(1,t/r))$. Inserting the worst component of (U4), the product apart from logarithms is
+\begin{equation*}
+\mdmath{
+ t^{-4}\,R\,\frac{t^{3}}{R^{2}}\,t^{h-2}
+    a^{-h}\lambda^{4}
+ =R^{1+h/2}t^{h/2-1}.
+}
+\end{equation*}
+This gives (U13) without any lower bound on the longitudinal fractions. At large $R$ the decay in (U11) absorbs all polynomial losses.
+
+For $h=2$ the two signs must be opposite. Write the photons as $p,p'=p+tB_{0}$, choosing the positive sign first. The condition in (U3) holds because a set with an odd number of ports contains exactly one hard photon. After undoing the boost the remainder is $O_{\log}(a^{-2}\lambda^{6})=O_{\log}(R^{4}t^{2})$. The two weighted shell measures together with the $\delta$ distribution cost $O((Rt)^{-1})$, so this remainder contributes $O_{\log}(R^{3}t)$.
+
+It remains to test $P_{4}$. On the total hyperplane insert $(p+tQ_{1},-p-tB_{0}+tQ_{2},tQ_{3},\ldots,tQ_{n})$ in the original frame. The constant term in $t$ vanishes and the linear term has the form
+\begin{equation*}
+\mdmath{
+ t\,p_{\mu}p_{\nu}\sum_{i} c_{i}(p\cdot Q_{i}).
+}
+\end{equation*}
+Indeed, choose a null basis with $p$ along $e_{+}$ and act by a boost sending $e_{\pm}$ to $\tau^{\pm1}e_{\pm}$ and fixing the transverse directions. Contract the two free indices with basis vectors. In the constant term the four copies of $p$ carry weight four, while the two testing vectors together have weight at least $-2$. Invariance forces this term to vanish. The linear term contains three copies of $p$, so the two testing vectors and the selected injection must all have weight $-1$. Pairing each of these vectors with $p$ extracts precisely that component. Rotational covariance and homogeneity give the same constants for all $p$.
+
+At fixed $B_{0}$ the scalar test is symmetric. Averaging the linear integrand over all permutations before eliminating the total $\delta$ distribution thus replaces every $Q_{i}$ by $B_{0}/n$. No positivity or evenness of the test is needed. The two shell equations give $p\cdot B_{0}=-tB_{0}^{2}/2$. The averaged linear term is therefore $O(R^{2}t^{2})$, as are all terms of order at least two since $P_{4}$ is homogeneous of degree four and $t\lesssim R$. The polynomial contributes $O(Rt)$ after the shell integrations. This argument needs symmetry of the injection test at fixed sum. An additional singular factor depending separately on the injections is outside its scope.
+
+The dyadic sums converge with a positive power of $t$, since all the displayed powers of $R$ are positive near zero and (U11) gives arbitrary decay at infinity. For diagonal Schwartz switching take a symmetric smooth dyadic partition of the $Q_{i}$ by a common radius $M\ge1$. On $Q=MZ$ use $u=Mt$ as width. Use the small-energy estimate when $R\lesssim u$ and the shell estimate otherwise. The original tube lies in the enlarged tube and $(r+t)^{-1}\le M(r+u)^{-1}$. All Jacobians and finite derivatives cost fixed powers of $M$. For $u\lesssim1$ the Schwartz decay absorbs these powers, including those from the final power of $u=Mt$. For $u\gtrsim1$ temperedness gives only polynomial losses in $u,t^{-1}$ and the physical energies, absorbed by arbitrary decay in $M\gtrsim t^{-1}$ and by (U11). The symmetric partition preserves the linear cancellation on every piece.
+\end{proof}
+
+For two photons conservation places the whole contributing shell in (U12) up to the same Schwartz tails. For $h\ge4$ the tube is a genuine restriction. To handle photon momenta outside a common tube or to attach an additional charged factor one needs the estimates of the following sections.

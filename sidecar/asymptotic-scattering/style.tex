@@ -1,0 +1,147 @@
+% XeLaTeX. Each entry point selects the language and the document type.
+\documentclass[11pt,a4paper]{article}
+\usepackage[left=24mm,right=24mm,top=25mm,bottom=26mm,headheight=26pt,headsep=10pt,footskip=25pt]{geometry}
+\usepackage[no-math]{fontspec}
+\ifdefined\ChinesePaper
+  \usepackage[scheme=plain,fontset=fandol,heading=false]{ctex}
+\fi
+\setmainfont{texgyretermes}[
+  Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,
+  BoldFont=*-bold,BoldItalicFont=*-bolditalic,Ligatures=TeX]
+\setsansfont{texgyreheros}[
+  Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,
+  BoldFont=*-bold,BoldItalicFont=*-bolditalic,Scale=MatchLowercase]
+\setmonofont{texgyrecursor}[
+  Extension=.otf,UprightFont=*-regular,ItalicFont=*-italic,
+  BoldFont=*-bold,BoldItalicFont=*-bolditalic,Scale=MatchLowercase]
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+% Use Times-family TeX math operators with OpenType running text.
+\let\BodyFamily\rmdefault
+\renewcommand{\rmdefault}{minntx}
+\usepackage{newtxmath}
+\let\rmdefault\BodyFamily
+\usepackage{slashed}
+\usepackage{booktabs,array,tabularx,enumitem,needspace}
+\usepackage{graphicx,adjustbox}
+\usepackage{xcolor,titlesec,fancyhdr}
+\usepackage[hyphens]{url}
+\usepackage[unicode,pdfencoding=auto]{hyperref}
+\usepackage{bookmark}
+
+% The same theorem interface is available with a standard TeX distribution.
+\ifdefined\PortableTheorem\else
+  \IfFileExists{yurie-thm.sty}{\usepackage{yurie-thm}}{\def\PortableTheorem{}}
+\fi
+\ifdefined\PortableTheorem
+  \newtheorem{definition}{Definition}[section]
+  \newtheorem{theorem}[definition]{Theorem}
+  \newtheorem{lemma}[definition]{Lemma}
+  \newtheorem{statement}[definition]{Statement}
+  \theoremstyle{remark}
+  \newtheorem*{remark}{Remark}
+  \newtheorem*{fact}{Fact}
+  \theoremstyle{plain}
+\fi
+\newtheorem{proposition}[definition]{Proposition}
+\newtheorem{corollary}[definition]{Corollary}
+\ifdefined\ChinesePaper
+  \newtheorem{localtheorem}[definition]{定理}
+  \newtheorem{locallemma}[definition]{引理}
+  \newtheorem{localdefinition}[definition]{定义}
+  \newtheorem{localproposition}[definition]{命题}
+  \newtheorem{localcorollary}[definition]{推论}
+  \theoremstyle{remark}
+  \newtheorem*{localremark}{注}
+  \newtheorem*{localfact}{事实}
+  \let\theorem\localtheorem
+  \let\lemma\locallemma
+  \let\definition\localdefinition
+  \let\proposition\localproposition
+  \let\corollary\localcorollary
+  \let\remark\localremark
+  \let\fact\localfact
+  \renewcommand{\proofname}{证明}
+  \renewcommand{\contentsname}{目录}
+  \renewcommand{\refname}{参考文献}
+  \newcommand{\PaperName}{有质量电子 QED 的修饰散射形式与绝热极限}
+  \newcommand{\CoverTitle}{\PaperName}
+  \newcommand{\RunningTitle}{有质量电子 QED 的修饰散射}
+  \newcommand{\Edition}{匿名审阅稿}
+  \newcommand{\InfoLabel}{重要性说明}
+  \newcommand{\MainLang}{zh-CN}
+  \linespread{1.17}
+\else
+  \newcommand{\PaperName}{Modified scattering forms and the adiabatic limit in massive-electron QED}
+  \newcommand{\CoverTitle}{Modified scattering forms and\\the adiabatic limit in massive-electron QED}
+  \newcommand{\RunningTitle}{Modified scattering in massive-electron QED}
+  \newcommand{\Edition}{Anonymous manuscript}
+  \newcommand{\InfoLabel}{Significance}
+  \newcommand{\MainLang}{en}
+  \linespread{1.06}
+\fi
+\definecolor{ink}{HTML}{142E42}
+\definecolor{accent}{HTML}{00645C}
+\definecolor{quiet}{HTML}{495F6E}
+\definecolor{rulegrey}{HTML}{A3B9B7}
+\ifdefined\ShortNote
+  \newcommand{\DocumentTitle}{\InfoLabel\space / \PaperName}
+\else
+  \newcommand{\DocumentTitle}{\PaperName}
+\fi
+\hypersetup{
+  pdftitle={\DocumentTitle},pdfauthor={},pdfsubject={\Edition},
+  pdfcreator={LaTeX},pdflang={\MainLang},
+  colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent,
+  bookmarksopen=true,bookmarksopenlevel=1,bookmarksnumbered=true}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.2pt plus 0.8pt minus 0.6pt}
+\setlength{\emergencystretch}{2em}
+\setlist{leftmargin=1.7em,topsep=3pt,parsep=1.5pt,itemsep=2.2pt}
+\setlist[itemize]{label=\textcolor{accent}{\small$\bullet$}}
+\setlist[enumerate]{label=\textcolor{accent}{\sffamily\bfseries\arabic*.}}
+\titleformat{\section}[hang]{\Large\bfseries\color{ink}}{\color{accent}\thesection}{0.6em}{}
+\titleformat{\subsection}[hang]{\large\bfseries\color{ink}}{\color{accent}\thesubsection}{0.6em}{}
+\titleformat{\subsubsection}[hang]{\normalsize\bfseries\color{ink}}{\color{accent}\thesubsubsection}{0.6em}{}
+\titlespacing*{\section}{0pt}{13pt plus 2pt minus 2pt}{6pt}
+\titlespacing*{\subsection}{0pt}{11pt plus 2pt minus 2pt}{3pt}
+\titlespacing*{\subsubsection}{0pt}{8pt plus 1pt minus 1pt}{2pt}
+\setcounter{tocdepth}{1}
+\setcounter{secnumdepth}{3}
+\newcommand{\partbreak}{\par\Needspace{0.32\textheight}\vspace{5pt}}
+\newcommand{\shorttitle}[1]{\markright{#1}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\color{quiet}\sffamily\footnotesize\RunningTitle}
+\fancyhead[R]{\color{quiet}\sffamily\footnotesize\nouppercase{\rightmark}}
+\fancyfoot[C]{\color{ink}\sffamily\small\thepage}
+\renewcommand{\headrule}{\textcolor{rulegrey}{\hrule width\headwidth height 0.4pt}}
+\renewcommand{\sectionmark}[1]{}
+\renewcommand{\subsectionmark}[1]{}
+\newcommand{\Opener}[1]{%
+  \thispagestyle{plain}%
+  {\sffamily\small\bfseries\color{accent}\Edition\hfill #1\par}
+  \vspace{-2pt}
+  {\color{accent}\hrule height 0.7pt}
+  \vspace{13pt}
+  {\color{ink}\raggedright\fontsize{23}{27}\selectfont\bfseries\CoverTitle\par}
+  \vspace{7pt}}
+\newcommand{\kicker}[1]{\par\smallskip{\color{accent}\sffamily\bfseries #1}\enspace}
+\newsavebox{\MathDisplay}
+\newcommand{\mdmath}[1]{%
+  \sbox{\MathDisplay}{$\displaystyle #1$}%
+  \ifdim\wd\MathDisplay>0.904\linewidth
+    \typeout{Wide display on input line \the\inputlineno: \the\wd\MathDisplay, line \the\linewidth}%
+    \resizebox{0.904\linewidth}{!}{\usebox{\MathDisplay}}%
+  \else
+    \usebox{\MathDisplay}%
+  \fi}
+
+\newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
+\newcommand{\atlasbase}{https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research}
+\newcommand{\domlink}{\atlasbase/problems/109-qed-modified-scattering-adiabatic-limit.md}
+\newcommand{\journal}[3]{\href{https://doi.org/#1}{\emph{#2} #3}}
+\widowpenalty=9500
+\clubpenalty=9500
+\displaywidowpenalty=9500
+\raggedbottom
+\allowdisplaybreaks[2]

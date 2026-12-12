@@ -1,0 +1,49 @@
+\Opener{\InfoLabel}
+\shorttitle{\InfoLabel}
+\kicker{Result under review}The paper proposes a single causal renormalization scheme for all perturbative orders of modified scattering in four-dimensional QED with $m>0$ and massless photons. Its claim is a limit of complex numbers for each pair of test vectors, with an explicit law for changing the photon cloud and a well-defined form on the physical quotient. The all-order proof awaits independent review.
+
+\section*{Why the question matters}
+
+A charged particle interacts with radiation at arbitrarily low energies. Slowly turning off the interaction changes which photons accompany the charged particle. At fixed order the microscopic scattering coefficient can retain information about how the coupling was removed. The paper gives an example with just one charge. The coefficient before dressing depends on the shape of the switch along its trajectory, even though that contribution is invariant under rescaling the switch. With the paper's normalization, the two half-lines leave a finite second-order phase $i/(8\pi)$ in the one-charge matrix element after the shape dependence cancels.
+
+The idea of changing the asymptotic dynamics goes back to Dollard and to Kulish and Faddeev. Duch formulated a switched comparison in causal perturbation theory and treated the first two scattering orders~\cite{shortduch}. The question here is whether the same prescription can be fixed for all orders, before choosing any external experiment. Weak adiabatic limits of vacuum correlation functions~\cite{shortweak} do not control the charged on-shell terms. Cancellation in an inclusive probability also leaves the phase of a form undetermined.
+
+\section*{The proposed advance}
+
+Let $g_{R}(x)=g(x/R)$ and $h_{R}(x)=h(x/R)$, with $g,h$ real Schwartz functions and $g(0)=1$. In the modified series $M_{\eta}$ the interaction is flanked by two half-line modifiers and conjugated by an operator for the reference charge distribution. For each order $n$, real Schwartz profile $\eta$ of integral one and pair of packets, the key estimate for $h(0)=0$ is
+\begin{equation*}
+ \left|\left.\frac{d}{dz}\right|_{z=0}
+     (\Psi\mid[e^{n}]M_{\eta}(g_{R}+z h_{R})\Psi')\right|
+ \leq C R^{-\gamma},\qquad \gamma>0 .
+\end{equation*}
+All occurrences of the switch vary together. The estimate is uniform for bounded Schwartz families. It makes the logarithmic radius derivative integrable and controls interpolation between different switch shapes. Dependence on the profile is retained and accounted for by explicit intertwiners.
+
+The test space requires one open region around coincidences of massive momenta on which the packet vanishes for every photon and ghost variable. This region may narrow at large momenta. The paper proves separately that the profile operators preserve this domain and obey the composition and adjoint laws. This resolves a prerequisite for even stating the comparison on the same test vectors at each order.
+
+\clearpage
+\section*{Where the mathematical difficulty lies}
+
+\kicker{One normalization}The causal recursion fixes the low-momentum polynomial terms of the neutral kernels and one mass value on a charged line. Ward identities control the current insertion. Parity and the mass condition remove the remaining diagonal ambiguity in the scaling argument. The fermionic signs are fixed by ordinary graded Wick contraction at separated points. In particular, the proof includes a check that extracting odd fields from even products cannot simply be treated as unsigned.
+
+\kicker{Long distances}An intermediate photon state may concentrate in a very narrow cone. The estimates at fixed total four-momentum allow this concentration and keep the cancellation between polarization components before taking absolute bounds. Terms containing long massive propagations retain their phases. Their common sign under dilation yields decay after the external charged trajectories have been removed. The timelike comparison controls the error on one packet strongly enough to insert it back into the full pairing.
+
+\kicker{Two further cancellations}Varying the reference distribution's coupling produces a commutator. The leading current insertion cancels against the two modifiers with their specified left and right order. Separately, current conservation cancels endpoint terms in the free BRST commutator. The remaining derivative of the switch contributes $R^{-1}$, which beats the arbitrarily small power loss of the unmodified packet estimate.
+
+\section*{Boundary and review status}
+
+The target is the uniform-domain revision of 16 November 2026~\cite{shortatlas}. The claim concerns the scattering clauses with the stated phase and Wick conventions. It implies neither equivalence with a larger test domain nor a summation of the series, a nonperturbative scattering operator or a result for interacting fields. The dimension, spin, test domain and coefficient prescription all matter. Other constructions of infrared-finite amplitudes~\cite{shortps} use different asymptotic data.
+
+The implication from the local estimates to the scattering limit is stated separately. Independent scrutiny should concentrate on (N1) at nested photon widths, (P6) for the actual massive cuts, and (T2) for errors passed through products. The result is a mathematical manuscript. No Lean compilation or Comparator acceptance is claimed.
+
+\begingroup
+\small
+\begin{thebibliography}{4}
+\raggedright
+\setlength{\itemsep}{1pt}
+\setlength{\parsep}{0pt}
+\bibitem{shortduch} P.~Duch, \emph{Infrared problem in perturbative quantum field theory}, \arxiv{1906.00940v3}, Sections~5--6.
+\bibitem{shortweak} P.~Duch, \emph{Weak adiabatic limit in quantum field theories with massless particles}, \arxiv{1801.10147v2}.
+\bibitem{shortatlas} Theoretical Physics Research Atlas, \href{\domlink}{Problem 109, uniform-domain revision}, \texttt{a722fedb}.
+\bibitem{shortps} K.~Prabhu and G.~Satishchandran, \emph{Infrared finite scattering theory: amplitudes and soft theorems}, \arxiv{2402.18637v3}.
+\end{thebibliography}
+\endgroup
