@@ -4,7 +4,7 @@
 
 ## 题面与历史
 
-* 对照 [Theoretical Physics Research Atlas 第 109 题](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/109-qed-modified-scattering-adiabatic-limit.md)。2026 年 12 月 12 日 UTC 重新读取官方默认分支和文件历史，文件 blob 为 `4403ec057d08e9539d6cb393a0275d51926ca02d`，37,151 字节。与下述 Comparator 副本归一化 Markdown 链接目标后相同。不能采用上方旧缓存的十月 `problem.md`。
+* 对照 Theoretical Physics Research Atlas 第 109 题。2026 年 12 月 12 日 UTC 重新读取官方默认分支和文件历史，文件 blob 为 `4403ec057d08e9539d6cb393a0275d51926ca02d`，37,151 字节。与下述 Comparator 副本归一化 Markdown 链接目标后相同。不能采用上方旧缓存的十月 `problem.md`。
 * `research-task/problem/qed-adiabatic-limit-109/` 的 `status.toml` 对象为 `c09fa727b9121b9e5c5253e80994f36c74bd573b`。旧题与中间版的否定结果分别见本仓 `96eb8b04d87b312e16e7a2338b322769b2453db2`、`fbf2c72ebd604f17b6dd6ee32be5486558c9fa1a`。登记表中统一域尚未尝试的说明早于下述新稿。
 * 同仓 `research/qed-modified-scattering-adiabatic-limit-2/` 按 `fbf2c72ebd604f17b6dd6ee32be5486558c9fa1a` 核对。其输入版本为 `8de03b0e1cfa5d3eea3c967a032385b5aec6e49d`。保留 `output/result.md` 的联合邻域反例作为历史边界，复用 `work/joint-normalization.md` 的归一化思路、`work/brst.md` 的有限截断代数和 `work/self-phase-source-check.md` 的相位检验。第 12 节用当前的 (L3) 重新推导微观二阶主项。旧稿中的部分通道结果不充当全阶输入。
 * `research-atlas-comparator/problem/0109-qed-modified-scattering-adiabatic-limit/` 的路径修订为 `b3540d760ea505fa79580a1fc5e605c572bbb276`。文件 `source/entry.md`、`status.toml`、`review.toml` 的对象依次为 `71bd3984f177f057a6269cff7d10f4ac04182570`、`c76453bb3a509f2b60d872a5485019594e0c3f78`、`bd74554da052e66d0593f681d9cb6895cc387a3c`。状态为 `Blocked`。2026 年 11 月 26 日的两条通过记录审阅的是题面形式化状况。没有匹配的已编译定理或 Comparator 验收。此次未运行 Lean。

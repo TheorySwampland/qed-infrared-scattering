@@ -42,19 +42,19 @@
 \begin{equation*}
  \bigcup_{i<j}\{P_{i}=P_{j}\}\subset U_{M}\subset\mathbb{R}^{3N},
  \qquad F|_{U_{M}\times\mathbb{R}^{l}\times(S^{2})^{l}}=0 ,
- \tag{I2}
+ \tag{I2}\label{eq:I2}
 \end{equation*}
 其中 $l$ 是无质量粒子数。$N<2$ 时没有附加限制。电子与正电子的动量重合也在限制之内。向量只由非负径向部分表示，$r_{j}=0$ 处的角向边界值可以依赖方向。
 \end{definition}
 
-(I2) 的开集可以随波包变化，也可以在带质量动量趋于无穷时变窄。有限求和与置换只需取有限交。它对 $r,\omega$ 的独立性至关重要。例如，将一个紧支撑的带质量测试函数乘以 $e^{-r^{2}}\chi(r|P_{1}-P_{2}|)$，其中光滑的 $\chi$ 在 $(-\infty,1]$ 上为零，在 $[2,\infty)$ 上为一，就得到一个光滑联合测试，在乘积空间的每个重合点附近均为零。然而只要间距非零，径向因子在任意大的 $r$ 处都能取非零值。用严格正的径向因子作湮灭积分后，结果在任何带质量重合邻域上都未必恒为零~\cite{atlas}。(I2) 排除了这个机制。
+\eqref{eq:I2} 的开集可以随波包变化，也可以在带质量动量趋于无穷时变窄。有限求和与置换只需取有限交。它对 $r,\omega$ 的独立性至关重要。例如，将一个紧支撑的带质量测试函数乘以 $e^{-r^{2}}\chi(r|P_{1}-P_{2}|)$，其中光滑的 $\chi$ 在 $(-\infty,1]$ 上为零，在 $[2,\infty)$ 上为一，就得到一个光滑联合测试，在乘积空间的每个重合点附近均为零。然而只要间距非零，径向因子在任意大的 $r$ 处都能取非零值。用严格正的径向因子作湮灭积分后，结果在任何带质量重合邻域上都未必恒为零~\cite{atlas}。\eqref{eq:I2} 排除了这个机制。
 
 自由 BRST 荷与鬼数为
 \begin{align*}
  Q_{B}&=\int d\mu_{0}(k)\,k^{\mu}\bigl(a_{\mu}^{*}(k)c_{1}(k)+a_{\mu}(k)c_{1}^{*}(k)\bigr),\\
  Q_{\mathrm{gh}}&=i\int d\mu_{0}(k)\bigl(c_{1}^{*}(k)c_{2}(k)+c_{2}^{*}(k)c_{1}(k)\bigr).
 \end{align*}
-由对易关系和反对易关系得 $Q_{B}^{*}=Q_{B}$ 和 $[Q_{\mathrm{gh}},Q_{B}]=Q_{B}$，再由 $k^{2}=0$ 和 $\epsilon_{11}=0$ 得 $Q_{B}^{2}=0$。两算符只在固定无质量动量处改变粒种，乘上极坐标中的光滑多项式，因而保持 (I2)。令 $\mathcal{D}=\mathcal{D}_{2}^{\mathrm{u}}$，物理商空间为
+由对易关系和反对易关系得 $Q_{B}^{*}=Q_{B}$ 和 $[Q_{\mathrm{gh}},Q_{B}]=Q_{B}$，再由 $k^{2}=0$ 和 $\epsilon_{11}=0$ 得 $Q_{B}^{2}=0$。两算符只在固定无质量动量处改变粒种，乘上极坐标中的光滑多项式，因而保持 \eqref{eq:I2}。令 $\mathcal{D}=\mathcal{D}_{2}^{\mathrm{u}}$，物理商空间为
 \begin{equation*}
  \mathcal{D}^{\mathrm{phys}}
    =\frac{\mathcal{D}\cap\ker Q_{B}\cap\ker Q_{\mathrm{gh}}}
@@ -70,11 +70,11 @@
 \item[A.2] 平移与连通 Lorentz 群的覆叠群在时空点与场指标上协变作用，算符按自由 Fock 表示变换。
 \item[A.3] 各槽置换时带相应的 Koszul 符号。
 \item[A.4] 对有序划分 $(I,J)$，若 $I$ 中任一点均不属于 $J$ 中任一点的因果过去，则在该开集上 $T(I,J)=T(I)T(J)$。
-\item[A.5] 抽取互补场组成一个正规乘积，其系数为剩余子多项式上时序积的真空期望，带 Taylor 展开的阶乘因子和 (S1) 的分次抽取符号。即使原来的槽均为偶，剩余槽仍可能为奇。
+\item[A.5] 抽取互补场组成一个正规乘积，其系数为剩余子多项式上时序积的真空期望，带 Taylor 展开的阶乘因子和 \eqref{eq:S1} 的分次抽取符号。即使原来的槽均为偶，剩余槽仍可能为奇。
 \item[A.6] 真空系数在 $4(n-1)$ 维相对坐标原点的缩放次数至多为 $\sum_{i}\dim B_{i}$。其中 $\dim A=1$，$\dim\psi=\dim\bar{\psi}=3/2$，每个导数使维数加一。分布 $u$ 的缩放次数是使 $\ell^{d}u(\ell\,\cdot)\to0$ 在 $\ell\downarrow0$ 时依分布成立的 $d$ 的下确界。
-\item[A.7] $T(B_{1},\ldots,B_{n})^{*}=\bar{T}(B_{n}^{*},\ldots,B_{1}^{*})$，各时空点跟随相应的槽。反时序积 $\bar{T}$ 由形式求逆给出，见 (S9)。
+\item[A.7] $T(B_{1},\ldots,B_{n})^{*}=\bar{T}(B_{n}^{*},\ldots,B_{1}^{*})$，各时空点跟随相应的槽。反时序积 $\bar{T}$ 由形式求逆给出，见 \eqref{eq:S9}。
 \item[A.8] 要求电荷共轭、空间反演和时间反演协变。时间反演为反幺正变换，交换两种时序。
-\item[A.9] 基本场以自由时序二点函数与其余各槽收缩，Wick 展开中还保留未收缩项。真空公式为 (S3)，即文献~\cite[第~4.3~节]{weak}~的场方程归一化条件 N.FE。
+\item[A.9] 基本场以自由时序二点函数与其余各槽收缩，Wick 展开中还保留未收缩项。真空公式为 \eqref{eq:S3}，即文献~\cite[第~4.3~节]{weak}~的场方程归一化条件 N.FE。
 \item[A.10] 设 $\mathbf{B}=(B_{j}(x_{j}))_{j=1}^{k}$，每个 $B_{j}$ 是下列符号的分量之一，
 \begin{equation*}
   1,\quad A_{\mu},\quad\psi,\quad\bar{\psi},\quad J^{\mu},\quad
@@ -121,9 +121,9 @@ A.5 的符号以通常的自由场 Wick 展开为准。若逐槽单独计算左�
  &U(a)&=\exp(-ieA_{c}(a)),\\
  M_{\eta}(a)&=U(a)D_{+}(a)S^{T}(a)D_{-}(a)U(a)^{-1}.
 \end{aligned}
-\tag{I3}
+\tag{I3}\label{eq:I3}
 \end{equation*}
-两个截断二次指数均为正号。为求 $e^{n}$ 的系数，先按 (I3) 的次序展开有限乘积，应用 A.5 并将自由算符正规排序。对每个数值分布，先在时空变量上用乘有开关的波函数作测试，再按原顺序作其余普通壳积分。定理包含这一测试所需的 Schwartz 性、绝对可积性以及交换次序的依据。不另取有限部，也不在光子零动量处另选分布延拓。
+两个截断二次指数均为正号。为求 $e^{n}$ 的系数，先按 \eqref{eq:I3} 的次序展开有限乘积，应用 A.5 并将自由算符正规排序。对每个数值分布，先在时空变量上用乘有开关的波函数作测试，再按原顺序作其余普通壳积分。定理包含这一测试所需的 Schwartz 性、绝对可积性以及交换次序的依据。不另取有限部，也不在光子零动量处另选分布延拓。
 
 \subsection{轮廓变换}
 
@@ -142,14 +142,14 @@ A.5 的符号以通常的自由场 Wick 展开为准。若逐槽单独计算左�
  \exp\bigl(eL(K_{\alpha-\beta})\bigr)
  \exp\left(\frac{e^{2}}{2}w(\alpha,\beta)\right)
  \exp\left(\frac{sie^{2}}{2}B_{s}(\alpha-\beta,\alpha+\beta)\right).
- \tag{I4}
+ \tag{I4}\label{eq:I4}
 \end{equation*}
 线性算符中出现的是轮廓差，无须要求单独的 $K_{\alpha}$ 或 $K_{\beta}$ 平方可积。两种 $s$ 下标量 Weyl 指数都取正号。最后一个指数变号，因为第~\ref{sec:domain}~节构造相对乘积时要对入射修饰算符取逆。
 
 \subsection{主命题及证明依赖}\label{sec:proof:main-assertion}
 
 \begin{theorem}[分次 Wick 约定下的全阶候选结论]\label{thm:main}
-对每个 $m>0$ 和每组允许的扇区输入，存在满足 A.1--A.10 的一个完整方案，其中 A.5 按 (S1) 理解，使下列各项同时成立。该方案先于轮廓、开关函数、阶数和向量选定。下述各项对这些数据的所有允许选择均成立，且 $n,q\geq0$，$s=\pm1$，$\Psi,\Psi'\in\mathcal{D}_{2}^{\mathrm{u}}$。
+对每个 $m>0$ 和每组允许的扇区输入，存在满足 A.1--A.10 的一个完整方案，其中 A.5 按 \eqref{eq:S1} 理解，使下列各项同时成立。该方案先于轮廓、开关函数、阶数和向量选定。下述各项对这些数据的所有允许选择均成立，且 $n,q\geq0$，$s=\pm1$，$\Psi,\Psi'\in\mathcal{D}_{2}^{\mathrm{u}}$。
 \begin{enumerate}[label=\textup{(\arabic*)},start=0,leftmargin=2em]
 \item 每个 $[e^{q}]V_{s}(\alpha,\beta)$ 保持 $\mathcal{D}_{2}^{\mathrm{u}}$，所有有限乘积在此域上有定义。按系数逐项有以下等式，其中伴随按配对理解，
 \begin{align*}

@@ -92,7 +92,7 @@
   pdftitle={\DocumentTitle},pdfauthor={},pdfsubject={\Edition},
   pdfcreator={LaTeX},pdflang={\MainLang},
   colorlinks=true,linkcolor=accent,urlcolor=accent,citecolor=accent,
-  bookmarksopen=true,bookmarksopenlevel=1,bookmarksnumbered=true}
+  bookmarksopen=true,bookmarksopenlevel=1,bookmarksnumbered=true,bookmarksdepth=3}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{4.2pt plus 0.8pt minus 0.6pt}
 \setlength{\emergencystretch}{2em}
@@ -112,7 +112,7 @@
 \pagestyle{fancy}
 \fancyhf{}
 \fancyhead[L]{\color{quiet}\sffamily\footnotesize\RunningTitle}
-\fancyhead[R]{\color{quiet}\sffamily\footnotesize\nouppercase{\rightmark}}
+\fancyhead[R]{\color{quiet}\sffamily\footnotesize\ifdefined\ShortNote\InfoLabel\else\nouppercase{\rightmark}\fi}
 \fancyfoot[C]{\color{ink}\sffamily\small\thepage}
 \renewcommand{\headrule}{\textcolor{rulegrey}{\hrule width\headwidth height 0.4pt}}
 \renewcommand{\sectionmark}[1]{}
@@ -120,7 +120,7 @@
 \newcommand{\Opener}[1]{%
   \thispagestyle{plain}%
   {\sffamily\small\bfseries\color{accent}\Edition\hfill #1\par}
-  \vspace{-2pt}
+  \vspace{4pt}
   {\color{accent}\hrule height 0.7pt}
   \vspace{13pt}
   {\color{ink}\raggedright\fontsize{23}{27}\selectfont\bfseries\CoverTitle\par}
@@ -137,8 +137,6 @@
   \fi}
 
 \newcommand{\arxiv}[1]{\href{https://arxiv.org/abs/#1}{arXiv:#1}}
-\newcommand{\atlasbase}{https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research}
-\newcommand{\domlink}{\atlasbase/problems/109-qed-modified-scattering-adiabatic-limit.md}
 \newcommand{\journal}[3]{\href{https://doi.org/#1}{\emph{#2} #3}}
 \widowpenalty=9500
 \clubpenalty=9500

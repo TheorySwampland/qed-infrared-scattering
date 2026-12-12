@@ -42,19 +42,19 @@ where $j\geq0$ and the multi-index $\alpha$ are arbitrary and $D_{\omega}$ range
 \begin{equation*}
  \bigcup_{i<j}\{P_{i}=P_{j}\}\subset U_{M}\subset\mathbb{R}^{3N},
  \qquad F|_{U_{M}\times\mathbb{R}^{l}\times(S^{2})^{l}}=0 ,
- \tag{I2}
+ \tag{I2}\label{eq:I2}
 \end{equation*}
 where $l$ counts the massless particles. The extra requirement is empty for $N<2$. A component of an electron and a positron is subject to the same restriction. Only the positive-radial restriction represents the vector. Angular boundary values at $r_{j}=0$ may depend on direction.
 \end{definition}
 
-The open set in (I2) can shrink at massive infinity and can vary with the packet. Finite intersections work for finite sums and for permutations. The independence from $r,\omega$ is essential. For instance, multiplying a compact massive test by $e^{-r^{2}}\chi(r|P_{1}-P_{2}|)$, with smooth $\chi$ equal to zero on $(-\infty,1]$ and one on $[2,\infty)$, gives a smooth joint test vanishing near every point of the coincidence set in the product space. For each nonzero separation the support still reaches arbitrarily large $r$. An annihilation integral against a strictly positive radial factor need not vanish on any massive neighborhood~\cite{atlas}. Condition (I2) removes this mechanism.
+The open set in \eqref{eq:I2} can shrink at massive infinity and can vary with the packet. Finite intersections work for finite sums and for permutations. The independence from $r,\omega$ is essential. For instance, multiplying a compact massive test by $e^{-r^{2}}\chi(r|P_{1}-P_{2}|)$, with smooth $\chi$ equal to zero on $(-\infty,1]$ and one on $[2,\infty)$, gives a smooth joint test vanishing near every point of the coincidence set in the product space. For each nonzero separation the support still reaches arbitrarily large $r$. An annihilation integral against a strictly positive radial factor need not vanish on any massive neighborhood~\cite{atlas}. Condition \eqref{eq:I2} removes this mechanism.
 
 The free BRST charge and the ghost number are
 \begin{align*}
  Q_{B}&=\int d\mu_{0}(k)\,k^{\mu}\bigl(a_{\mu}^{*}(k)c_{1}(k)+a_{\mu}(k)c_{1}^{*}(k)\bigr),\\
  Q_{\mathrm{gh}}&=i\int d\mu_{0}(k)\bigl(c_{1}^{*}(k)c_{2}(k)+c_{2}^{*}(k)c_{1}(k)\bigr).
 \end{align*}
-The relations give $Q_{B}^{*}=Q_{B}$, $Q_{B}^{2}=0$ by $k^{2}=0$ and $\epsilon_{11}=0$, and $[Q_{\mathrm{gh}},Q_{B}]=Q_{B}$. Both preserve (I2), since they change only species at fixed massless momentum and multiply by smooth polynomials in the polar coordinates. For $\mathcal{D}=\mathcal{D}_{2}^{\mathrm{u}}$ the physical quotient is
+The relations give $Q_{B}^{*}=Q_{B}$, $Q_{B}^{2}=0$ by $k^{2}=0$ and $\epsilon_{11}=0$, and $[Q_{\mathrm{gh}},Q_{B}]=Q_{B}$. Both preserve \eqref{eq:I2}, since they change only species at fixed massless momentum and multiply by smooth polynomials in the polar coordinates. For $\mathcal{D}=\mathcal{D}_{2}^{\mathrm{u}}$ the physical quotient is
 \begin{equation*}
  \mathcal{D}^{\mathrm{phys}}
    =\frac{\mathcal{D}\cap\ker Q_{B}\cap\ker Q_{\mathrm{gh}}}
@@ -70,11 +70,11 @@ Let $\mathcal{F}$ be the graded commutative polynomial algebra on the components
 \item[A.2] Translations and the connected Lorentz cover act covariantly on points and field indices, with the free Fock representation on operators.
 \item[A.3] Permutations of the arguments give the Koszul sign.
 \item[A.4] For an ordered splitting $(I,J)$, if no point of $I$ belongs to the causal past of a point of $J$, then $T(I,J)=T(I)T(J)$ on that open set.
-\item[A.5] Expand by extracting complementary fields into a single normal product. Its coefficients are vacuum expectations on the residual sub-polynomials with the Taylor factorials and the signs of graded extraction (S1). In particular a product of even slots can have odd residual slots.
+\item[A.5] Expand by extracting complementary fields into a single normal product. Its coefficients are vacuum expectations on the residual sub-polynomials with the Taylor factorials and the signs of graded extraction \eqref{eq:S1}. In particular a product of even slots can have odd residual slots.
 \item[A.6] At the origin of the $4(n-1)$ relative coordinates the vacuum coefficient has scaling degree at most $\sum_{i}\dim B_{i}$. Here $\dim A=1$, $\dim\psi=\dim\bar{\psi}=3/2$, and each derivative adds one. For a distribution $u$ the degree is the infimum of $d$ for which $\ell^{d}u(\ell\,\cdot)\to0$ in distributions as $\ell\downarrow0$.
-\item[A.7] Unitarity means $T(B_{1},\ldots,B_{n})^{*}=\bar{T}(B_{n}^{*},\ldots,B_{1}^{*})$, each point following its argument. Formal inversion gives the anti-time-ordered products $\bar{T}$ as in (S9).
+\item[A.7] Unitarity means $T(B_{1},\ldots,B_{n})^{*}=\bar{T}(B_{n}^{*},\ldots,B_{1}^{*})$, each point following its argument. Formal inversion gives the anti-time-ordered products $\bar{T}$ as in \eqref{eq:S9}.
 \item[A.8] Impose charge conjugation, spatial inversion and time reversal. The last is antiunitary and exchanges the two time orders.
-\item[A.9] A basic field contracts into the remaining entries by the free time-ordered two-point functions, with the uncontracted term in the Wick expansion. The vacuum formula is (S3), the field-equation normalization N.FE of~\cite[Section~4.3]{weak}.
+\item[A.9] A basic field contracts into the remaining entries by the free time-ordered two-point functions, with the uncontracted term in the Wick expansion. The vacuum formula is \eqref{eq:S3}, the field-equation normalization N.FE of~\cite[Section~4.3]{weak}.
 \item[A.10] For $\mathbf{B}=(B_{j}(x_{j}))_{j=1}^{k}$ with $B_{j}$ among the components of
 \begin{equation*}
   1,\quad A_{\mu},\quad\psi,\quad\bar{\psi},\quad J^{\mu},\quad
@@ -121,9 +121,9 @@ The sum is over ordered pairs. Wick ordering removes only the identical particle
  &U(a)&=\exp(-ieA_{c}(a)),\\
  M_{\eta}(a)&=U(a)D_{+}(a)S^{T}(a)D_{-}(a)U(a)^{-1}.
 \end{aligned}
-\tag{I3}
+\tag{I3}\label{eq:I3}
 \end{equation*}
-Both quadratic cutoff exponents have positive sign. To evaluate the coefficient of $e^{n}$ first expand the finite products in the order (I3), use A.5 and normal order the free operators. Test every numerical distribution in its spacetime variables on the switched wave function before carrying out the remaining ordinary shell integrals in their inherited order. The theorem includes the Schwartz property needed for this test, absolute integrability and the justification of exchanges. No further finite part or choice of a distribution at zero photon momentum is allowed.
+Both quadratic cutoff exponents have positive sign. To evaluate the coefficient of $e^{n}$ first expand the finite products in the order \eqref{eq:I3}, use A.5 and normal order the free operators. Test every numerical distribution in its spacetime variables on the switched wave function before carrying out the remaining ordinary shell integrals in their inherited order. The theorem includes the Schwartz property needed for this test, absolute integrability and the justification of exchanges. No further finite part or choice of a distribution at zero photon momentum is allowed.
 
 \subsection{Changing the profile}
 
@@ -142,14 +142,14 @@ In the last line the difference is formed inside the integral. The product of th
  \exp\bigl(eL(K_{\alpha-\beta})\bigr)
  \exp\left(\frac{e^{2}}{2}w(\alpha,\beta)\right)
  \exp\left(\frac{sie^{2}}{2}B_{s}(\alpha-\beta,\alpha+\beta)\right).
- \tag{I4}
+ \tag{I4}\label{eq:I4}
 \end{equation*}
 The linear operator involves the difference profile. Neither individual $K_{\alpha}$ nor $K_{\beta}$ is required to be square integrable. The scalar Weyl exponent has the same positive sign for the two choices of $s$. The last exponent changes sign because the incoming modifier occurs inverted in the relative product of Section~\ref{sec:domain}.
 
 \subsection{Main assertion and proof dependencies}\label{sec:proof:main-assertion}
 
 \begin{theorem}[Proposed all-order result, graded Wick convention]\label{thm:main}
-For each $m>0$ and each admissible sector input there is one complete scheme satisfying A.1--A.10, with A.5 interpreted by (S1), for which the following hold together. The scheme is chosen before the profiles, switching functions, orders and vectors. The quantifiers below range over all such choices with $n,q\geq0$, $s=\pm1$ and $\Psi,\Psi'\in\mathcal{D}_{2}^{\mathrm{u}}$.
+For each $m>0$ and each admissible sector input there is one complete scheme satisfying A.1--A.10, with A.5 interpreted by \eqref{eq:S1}, for which the following hold together. The scheme is chosen before the profiles, switching functions, orders and vectors. The quantifiers below range over all such choices with $n,q\geq0$, $s=\pm1$ and $\Psi,\Psi'\in\mathcal{D}_{2}^{\mathrm{u}}$.
 \begin{enumerate}[label=\textup{(\arabic*)},start=0,leftmargin=2em]
 \item Each $[e^{q}]V_{s}(\alpha,\beta)$ acts on $\mathcal{D}_{2}^{\mathrm{u}}$, with all products defined there. Coefficientwise, with the adjoint interpreted as an identity of pairings,
 \begin{align*}

@@ -4,7 +4,7 @@
 We consider one incoming and one outgoing charged particle of the same species, with soft momentum injected independently at each vertex. The quantity to be scaled is the complete connected matrix element on the mass shell. In particular, the argument requires no restriction of an amputated distribution to zero injection. The softness assumption concerns the current insertions on this line. Other components in a scattering process can carry hard photons.
 
 \subsection[Statement]{Statement}\label{sec:line:statement}
-Use the conventions of \cite{atlas}. Assume A.1--A.10, global charge conservation and the normalizations of the connected neutral vacuum and two-current kernels at joint zero in Section~\ref{sec:neutral}. Of the neutral bounds we need only the isotropic estimate (U7) at lower orders. The additional condition on the charged line is one mass normalization (L7) at each order $n\ge 2$. The induction below shows that the limit defining this condition exists before the new mass adjustment and that one real constant suffices to set it to zero. Section~\ref{sec:scheme} constructs the common scheme, retaining this freedom in the presence of the other normalization conditions.
+Use the conventions of \cite{atlas}. Assume A.1--A.10, global charge conservation and the normalizations of the connected neutral vacuum and two-current kernels at joint zero in Section~\ref{sec:neutral}. Of the neutral bounds we need only the isotropic estimate \eqref{eq:U7} at lower orders. The additional condition on the charged line is one mass normalization \eqref{eq:L7} at each order $n\ge 2$. The induction below shows that the limit defining this condition exists before the new mass adjustment and that one real constant suffices to set it to zero. Section~\ref{sec:scheme} constructs the common scheme, retaining this freedom in the presence of the other normalization conditions.
 
 Let $H\subseteq\{1,\ldots,n\}$ be the set of marked labels. Denote by $C_{n,h}$ the connected one-electron matrix element of
 \begin{equation*}
@@ -33,7 +33,7 @@ The measure is $d^{4n}x=d^4X\,d^dz$. With $p_+$ outgoing and $p_-$ incoming, rem
  C_{n,h}(p_+,p_-;x)
  =\sqrt{2E_+\,2E_-}\,e^{i(p_+-p_-)\cdot X}
                  c_{n,h}(P,tb;z).
-}\tag{L1}
+}\tag{L1}\label{eq:L1}
 \end{equation*}
 This identity holds in distributions depending smoothly on the momenta. In the finite Wick expansion the external spinors and plane waves multiply numerical tempered distributions. Translation covariance gives the displayed dependence on $X$. Both external charged fields must be extracted, and the sum includes the cases in which they are extracted at the same vertex. The estimates below concern the sum over their positions. Before taking any limit, each fixed parameter derivative admits a tempered bound growing at most polynomially in the momenta, the scale and its inverse.
 
@@ -41,7 +41,7 @@ Put $Y_i=tx_i$, $\overline{Y}=\sum_i Y_i/n$ and, for $i<n$, $y_i=tz_i$. The rela
 \begin{equation*}
 \mdmath{
  F^t_{n,h}(P,b;y)=t^{h-1-d}c_{n,h}(P,tb;y/t).
-}\tag{L2}
+}\tag{L2}\label{eq:L2}
 \end{equation*}
 The dilation is distributional. In the integral over all $x_i$ its normalization amounts to multiplication by $t^{3+h}/\sqrt{2E_+\,2E_-}$, with the common plane wave retained in the center variable. The latter is $e^{i\xi_t\cdot\overline{Y}}$, where
 \begin{equation*}
@@ -64,7 +64,7 @@ With the stated normalizations, for either charged species and every choice of $
 \mdmath{
  F^t_{n,h}(P,b)=F^0_{n,h}(P)+O_{\mathcal{S}'}(t^{\alpha_n}),
  \qquad \alpha_n=2^{-n}.
-}\tag{L3}
+}\tag{L3}\label{eq:L3}
 \end{equation*}
 The same exponent works for every fixed number of parameter derivatives. More precisely, for each pair of multi-indices $\gamma,\delta$ there exist $C,J,M$ such that for every $\varphi\in\mathcal{S}(\mathbb{R}^d)$,
 \begin{equation*}
@@ -86,7 +86,7 @@ The orders $J,M$ may increase with the number of derivatives. The limiting distr
       \left[-w^2\, W_{\mathrm{sym}}\big(w(y_i^0-y_j^0)\big)\right],
        \qquad y_n=0 .
 \end{aligned}
-}\tag{L4}
+}\tag{L4}\label{eq:L4}
 \end{equation*}
 Here $\pi$ ranges over the perfect matchings of the unmarked labels. An odd number of such labels gives zero, and the empty matching contributes one. With $W(x)=\int e^{-ik\cdot x}\,d\mu_0(k)$, the contraction on the line uses $W_{\mathrm{sym}}(wu)=(W(wu)+W(-wu))/2$.
 \end{theorem}
@@ -99,18 +99,18 @@ Each of the one-dimensional distributions $W(\pm wu)$ is defined by the shell in
       =-\frac{1}{4\pi^2 w^2}(u-i0)^{-2}.
 }
 \end{equation*}
-These distributions are homogeneous of degree $-2$ and agree off $u=0$. Their even half sum fixes the contact term without assigning a pointwise value at coincidence. The pairwise time differences are independent coordinates even after overall translation is removed. Together with the spatial deviations $\vec{y}_i-\beta y_i^0$ they allow (L4) to be defined entirely by tensor products. Thus (L4) is the Wick expansion on a straight classical trajectory with symmetric self-contractions. The factor $-w^2$ comes from the photon metric with all four polarizations retained.
+These distributions are homogeneous of degree $-2$ and agree off $u=0$. Their even half sum fixes the contact term without assigning a pointwise value at coincidence. The pairwise time differences are independent coordinates even after overall translation is removed. Together with the spatial deviations $\vec{y}_i-\beta y_i^0$ they allow \eqref{eq:L4} to be defined entirely by tensor products. Thus \eqref{eq:L4} is the Wick expansion on a straight classical trajectory with symmetric self-contractions. The factor $-w^2$ comes from the photon metric with all four polarizations retained.
 \end{remark}
 
 \subsection[Induction off the total diagonal]{Induction off the total diagonal}\label{sec:line:induction-off-the-total-diagonal}
-At $n=1$ the Dirac equation and spinor normalization give the matrix element of $J^\mu$, divided by the external energy factors, as $q w^\mu\mathbf{1}_{\mathrm{spin}}$ at equal momenta. The sign for positrons comes from the CAR. Multiplication by $i$ gives (L4). Smoothness of the spinors and polynomial bounds on their derivatives give an error of order $t$, also after any fixed number of $P,b$ derivatives. The unmarked vertex has zero one-charge matrix element.
+At $n=1$ the Dirac equation and spinor normalization give the matrix element of $J^\mu$, divided by the external energy factors, as $q w^\mu\mathbf{1}_{\mathrm{spin}}$ at equal momenta. The sign for positrons comes from the CAR. Multiplication by $i$ gives \eqref{eq:L4}. Smoothness of the spinors and polynomial bounds on their derivatives give an error of order $t$, also after any fixed number of $P,b$ derivatives. The unmarked vertex has zero one-charge matrix element.
 
 \begin{lemma}
-Let $n\ge 2$ and assume (L3) for all smaller vertex counts and all markings, together with the lower-order isotropic neutral estimates. Then, even before imposing (L7) at order $n$, the estimate (L3) holds on tests supported in $1/2\le |y|\le 2$. Moreover, a connected product across a proper cut, with both factors of lower order, is $O(1)$ under the normalization (L1)--(L2) on arbitrary scaled Schwartz tests, with the same polynomial convention for parameter derivatives. This last bound also allows a lower anti-time-ordered factor.
+Let $n\ge 2$ and assume \eqref{eq:L3} for all smaller vertex counts and all markings, together with the lower-order isotropic neutral estimates. Then, even before imposing \eqref{eq:L7} at order $n$, the estimate \eqref{eq:L3} holds on tests supported in $1/2\le |y|\le 2$. Moreover, a connected product across a proper cut, with both factors of lower order, is $O(1)$ under the normalization \eqref{eq:L1}--\eqref{eq:L2} on arbitrary scaled Schwartz tests, with the same polynomial convention for parameter derivatives. This last bound also allows a lower anti-time-ordered factor.
 \end{lemma}
 
 \begin{proof}
-To recover (L2) from a test on all the $Y_i$, multiply the relative test by a compactly supported smooth function of $\overline{Y}$ of integral one and by $e^{-i\xi_t\cdot\overline{Y}}$. On the compact relative annulus cover the configurations by finitely many open regions of strict causal factorization. Indeed, choose a future timelike covector whose projections distinguish the distinct events of a given configuration. The labels at the maximal projection, including all coincident events there, are strictly separated from the remaining labels. This order holds in a neighborhood. Take a fixed smooth partition subordinate to the resulting cover.
+To recover \eqref{eq:L2} from a test on all the $Y_i$, multiply the relative test by a compactly supported smooth function of $\overline{Y}$ of integral one and by $e^{-i\xi_t\cdot\overline{Y}}$. On the compact relative annulus cover the configurations by finitely many open regions of strict causal factorization. Indeed, choose a future timelike covector whose projections distinguish the distinct events of a given configuration. The labels at the maximal projection, including all coincident events there, are strictly separated from the remaining labels. This order holds in a neighborhood. Take a fixed smooth partition subordinate to the resulting cover.
 
 On each region use A.4, expand the two factors by the graded Wick rule and keep the connected terms. Equivalently, insert a complete set of free states between the factors and expand the numerical moments of each factor in cumulants. All cross momenta have positive energy and run from the earlier to the later group. Components disjoint from the path between the charged ends cancel upon division by the vacuum functional. Indeed, their sum on any fixed complementary label set is precisely the corresponding vacuum coefficient. The original labels are even, so grouping the complete components introduces no further sign. Permutations of identical cut photons cancel the factorial in the completeness relation. For a single intermediate charged particle, the spin sum composes the two spin matrices.
 
@@ -120,13 +120,13 @@ The small-momentum analysis on a Fourier piece will be used when
 \begin{equation*}
 \mdmath{
  t(1+M+|b|)\,\langle P\rangle^{C_n}\le c_{n,m}.
-}\tag{L5}
+}\tag{L5}\label{eq:L5}
 \end{equation*}
-Here $C_n$ is sufficiently large and $c_{n,m}>0$ sufficiently small. We allow constants polynomial in $1+M+|P|+|b|$. We explain first why the complement of (L5) is harmless. Sum momentum conservation over either whole side. Since the cross energies have one sign, each is bounded by the external energies plus $O_n(t(M+|b|))$. At fixed external and cross momenta, translate the test frequencies on each leg by the associated momenta. The numerical distributions form a tensor product in independent vertex variables. Their tempered seminorms on a test of width $t$, including any prescribed finite set of parameter derivatives, cost a fixed power of $t^{-1}(1+M+|P|+|b|)$. The remaining bounded shell integrations have polynomial volume. This argument uses only positive energy and works also for disconnected components, regardless of the signature of the Fock metric.
+Here $C_n$ is sufficiently large and $c_{n,m}>0$ sufficiently small. We allow constants polynomial in $1+M+|P|+|b|$. We explain first why the complement of \eqref{eq:L5} is harmless. Sum momentum conservation over either whole side. Since the cross energies have one sign, each is bounded by the external energies plus $O_n(t(M+|b|))$. At fixed external and cross momenta, translate the test frequencies on each leg by the associated momenta. The numerical distributions form a tensor product in independent vertex variables. Their tempered seminorms on a test of width $t$, including any prescribed finite set of parameter derivatives, cost a fixed power of $t^{-1}(1+M+|P|+|b|)$. The remaining bounded shell integrations have polynomial volume. This argument uses only positive energy and works also for disconnected components, regardless of the signature of the Fock metric.
 
-When (L5) fails, $t^{-1}\lesssim_{n,m}(1+M+|b|)\langle P\rangle^{C_n}$. Thus the loss $t^{-N}$ and even the additional $t^{-\alpha_n}$ needed to extract the power in (L3) are absorbed by a polynomial. The rapid decrease of the test pieces makes the sum in $M$ convergent at the cost of a larger finite seminorm. The same argument applies to the leading expression, whose polynomial bounds follow from the shell calculation below. The split by (L5) is made only to estimate an already differentiated expression. No indicator function in the parameters is differentiated.
+When \eqref{eq:L5} fails, $t^{-1}\lesssim_{n,m}(1+M+|b|)\langle P\rangle^{C_n}$. Thus the loss $t^{-N}$ and even the additional $t^{-\alpha_n}$ needed to extract the power in \eqref{eq:L3} are absorbed by a polynomial. The rapid decrease of the test pieces makes the sum in $M$ convergent at the cost of a larger finite seminorm. The same argument applies to the leading expression, whose polynomial bounds follow from the shell calculation below. The split by \eqref{eq:L5} is made only to estimate an already differentiated expression. No indicator function in the parameters is differentiated.
 
-Now suppose (L5) holds. If the incoming charge is in the earlier group and the outgoing charge in the later one, the total cut momentum is $p(P)+O_n(t(M+|b|))$. In the rest frame of $p(P)$ its energy is $m+O_m(t(M+|b|)\langle P\rangle)$, with the order fixed. Charge conservation requires at least one charged particle of the appropriate sign. Its energy is at least $m$, and the gap excludes every additional massive pair. Writing the photon momenta as $k_{i,\mathrm{phys}}$ and the intermediate charged momentum as $p_{\mathrm{int}}$, we obtain in the original frame
+Now suppose \eqref{eq:L5} holds. If the incoming charge is in the earlier group and the outgoing charge in the later one, the total cut momentum is $p(P)+O_n(t(M+|b|))$. In the rest frame of $p(P)$ its energy is $m+O_m(t(M+|b|)\langle P\rangle)$, with the order fixed. Charge conservation requires at least one charged particle of the appropriate sign. Its energy is at least $m$, and the gap excludes every additional massive pair. Writing the photon momenta as $k_{i,\mathrm{phys}}$ and the intermediate charged momentum as $p_{\mathrm{int}}$, we obtain in the original frame
 \begin{equation*}
 \mdmath{
  \begin{aligned}
@@ -137,9 +137,9 @@ Now suppose (L5) holds. If the incoming charge is in the earlier group and the o
  \end{aligned}
 }
 \end{equation*}
-If both external ends are in the same group, the external difference is $O(t|b|)$ and only soft photons can cross. The reversed assignment of the external ends is excluded by energy positivity. These conclusions apply before resolving the connected components on either side. In particular, the enlarged support bounds use only the group totals and leave the positions of the charged ends unrestricted. For a fixed choice of cross photon endpoints we can therefore sum over every placement of the charged ends in each charged component, including extraction at a single vertex. It is this sum that gives the lower connected kernel in (L1).
+If both external ends are in the same group, the external difference is $O(t|b|)$ and only soft photons can cross. The reversed assignment of the external ends is excluded by energy positivity. These conclusions apply before resolving the connected components on either side. In particular, the enlarged support bounds use only the group totals and leave the positions of the charged ends unrestricted. For a fixed choice of cross photon endpoints we can therefore sum over every placement of the charged ends in each charged component, including extraction at a single vertex. It is this sum that gives the lower connected kernel in \eqref{eq:L1}.
 
-Write $k_{\mathrm{phys}}=tk$ for each cut photon. By A.5 its endpoints replace one interaction vertex on either side by a marked current. Include these extra marks in the count $h_j$ of each component. A charged component costs $t^{-3-h_j}$ in the integral against the scaled vertex test by the induction hypothesis. The intermediate charged integration, when present, supplies $t^3$. Each cut photon supplies $t^2$. With $r$ such photons we have $\sum_j h_j=h+2r$. A neutral component including its center integration costs $O_{\log}(t^{d_{h_j}-4})$ by Section~\ref{sec:neutral}, (U7), where
+Write $k_{\mathrm{phys}}=tk$ for each cut photon. By A.5 its endpoints replace one interaction vertex on either side by a marked current. Include these extra marks in the count $h_j$ of each component. A charged component costs $t^{-3-h_j}$ in the integral against the scaled vertex test by the induction hypothesis. The intermediate charged integration, when present, supplies $t^3$. Each cut photon supplies $t^2$. With $r$ such photons we have $\sum_j h_j=h+2r$. A neutral component including its center integration costs $O_{\log}(t^{d_{h_j}-4})$ by Section~\ref{sec:neutral}, \eqref{eq:U7}, where
 \begin{equation*}
 \mdmath{
  d_0=6,\qquad d_2=4,\qquad d_h=h\quad (h\ge 4,\ h\in 2\mathbb{N}).
@@ -147,7 +147,7 @@ Write $k_{\mathrm{phys}}=tk$ for each cut photon. By A.5 its endpoints replace o
 \end{equation*}
 Odd neutral components vanish by charge conjugation. Relative to $t^{-h_j}$, a neutral component gains $t^{d_{h_j}+h_j-4}$ up to logarithms, hence at least two powers, even for a vacuum component. To apply the isotropic bound on a polynomially enlarged Fourier support of radius $D\ge 1$, one may rescale once more to a fixed ball at width $tD$. The rescaled test seminorms and the Jacobian cost only powers of $D$. If $tD$ is large, temperedness suffices since $t^{-1}\lesssim D$.
 
-At fixed cross momenta all vertex coordinates are independent test variables. The joint Schwartz seminorms after the scaled frequency translations cost at most polynomial factors. Apply the lower bounds successively, including derivatives in untested variables in the first seminorm. The polynomial volume of the scaled shells then suffices for integration. In particular, if $s=0,1$ counts the intermediate charged particle, there are $1+s$ charged components. Including the normalization of (L2), the powers apart from the neutral gains multiply to
+At fixed cross momenta all vertex coordinates are independent test variables. The joint Schwartz seminorms after the scaled frequency translations cost at most polynomial factors. Apply the lower bounds successively, including derivatives in untested variables in the first seminorm. The polynomial volume of the scaled shells then suffices for integration. In particular, if $s=0,1$ counts the intermediate charged particle, there are $1+s$ charged components. Including the normalization of \eqref{eq:L2}, the powers apart from the neutral gains multiply to
 \begin{equation*}
 \mdmath{
  t^{3+h}\,t^{-3(1+s)}\,t^{-\sum_j h_j}\,t^{3s}\,t^{2r}=1.
@@ -162,20 +162,20 @@ For parameter derivatives, change the intermediate charged momentum to $P+ta$ be
    =\int_0^1 Dp\big(P+t[-b/2+u(a+b/2)]\big)(a+b/2)\,du .
 }
 \end{equation*}
-The mass $m>0$ gives polynomial bounds for every fixed derivative. Replacing the differential by $Dp(P)$ incurs an error of order $t$ with the same type of bounds. The two lower mean momenta are $P+t(a/2\pm b/4)$, and the scaled transfers are $b/2-a$ and $a+b/2$. Thus replacing the lower leading kernels by their values at $P$, and linearizing the remaining phases and smooth spin factors, costs $O(t)$ up to polynomials. Derivatives of the leading kernels have the required polynomial bounds by (L4).
+The mass $m>0$ gives polynomial bounds for every fixed derivative. Replacing the differential by $Dp(P)$ incurs an error of order $t$ with the same type of bounds. The two lower mean momenta are $P+t(a/2\pm b/4)$, and the scaled transfers are $b/2-a$ and $a+b/2$. Thus replacing the lower leading kernels by their values at $P$, and linearizing the remaining phases and smooth spin factors, costs $O(t)$ up to polynomials. Derivatives of the leading kernels have the required polynomial bounds by \eqref{eq:L4}.
 
 All these differentiations take place in integrals over fixed full spaces. For an exact term the compact spectral support confines the differentiated integrand to the enlarged region already obtained. For the linearized term, the common translation of each straight line gives the corresponding linearized momentum constraint. Contraction with $w$ eliminates the charged transfer. Since $w\cdot k\gtrsim_m\langle P\rangle^{-2}|\vec{k}|$ and the crossing photon energies have one sign, this constraint bounds every $k$ polynomially, and its spatial part then bounds $a$. Thus one can estimate the difference on a common enlarged region without differentiating a moving boundary. The same argument works on the full Fourier pieces before any position support is restored.
 
 To bound the error, subtract the product of the two leading kernels by replacing one factor at a time. After any fixed parameter differentiation each term still contains a lower-order error or a linearization error, possibly differentiated. The charged contribution has exponent at least $\min_{j<n}\alpha_j$. In independent scaled neutral variables a derivative of a center parameter transfers to the test without a factor $t^{-1}$. The two extra powers from a neutral component absorb the fixed logarithms. Together with the preceding tail argument this proves a bound with exponent $\alpha_n$ for all the stated derivatives. The bound $O(1)$ for products across a proper cut on unrestricted scaled tests also follows at this stage. The proof of this bound used neither separation of positions nor an identification of the leading term. Lower anti-time-ordered factors satisfy the same estimates by A.7 with reversed external arguments.
 
-It remains to identify the leading term on the annulus. The two energy square roots on the cut charge cancel the factor $2E_{P+ta}$ in its shell measure, leaving $d^3a/(2\pi)^3$ after the scale factors have been counted. The later and earlier lines in (L4) have intercepts $Z_+$ and $Z_-$, respectively. Each $Z_\pm=\vec{Y}_j-\beta Y_j^0$ is independent of the choice of label $j$ on its line. Before removal of the common phase, the two linearized plane waves multiply to
+It remains to identify the leading term on the annulus. The two energy square roots on the cut charge cancel the factor $2E_{P+ta}$ in its shell measure, leaving $d^3a/(2\pi)^3$ after the scale factors have been counted. The later and earlier lines in \eqref{eq:L4} have intercepts $Z_+$ and $Z_-$, respectively. Each $Z_\pm=\vec{Y}_j-\beta Y_j^0$ is independent of the choice of label $j$ on its line. Before removal of the common phase, the two linearized plane waves multiply to
 \begin{equation*}
 \mdmath{
  e^{-i(b/2-a)\cdot Z_+}\,e^{-i(a+b/2)\cdot Z_-}
    =e^{ia\cdot(Z_+-Z_-)}e^{-ib\cdot(Z_++Z_-)/2}.
 }
 \end{equation*}
-Fourier inversion in $a$ yields $\delta^3(Z_+-Z_-)$. On its support the remaining phase is $e^{i\xi_0\cdot\overline{Y}}$, exactly the linearization of the common phase in (L1). Choosing one anchor on each line and then taking their difference gives the spatial $\delta$ factors in (L4) with unit Jacobian. On a compact Fourier piece the preceding support argument allows the $a$ integral to run over all of $\mathbb{R}^3$.
+Fourier inversion in $a$ yields $\delta^3(Z_+-Z_-)$. On its support the remaining phase is $e^{i\xi_0\cdot\overline{Y}}$, exactly the linearization of the common phase in \eqref{eq:L1}. Choosing one anchor on each line and then taking their difference gives the spatial $\delta$ factors in \eqref{eq:L4} with unit Jacobian. On a compact Fourier piece the preceding support argument allows the $a$ integral to run over all of $\mathbb{R}^3$.
 
 For clarity, the inversion is absolutely convergent after application to the joint test. Use the intercept difference and the independent time differences of all pairs as integration coordinates, completed by the unused times and a common intercept. Expand each internal symmetric contraction into its two shell terms, keeping the actual orientation on crossing photons. If the signs of the shell phases are $\sigma_i$, the Fourier decay of the test bounds each term, up to polynomial factors in external parameters, by
 \begin{equation*}
@@ -186,7 +186,7 @@ For clarity, the inversion is absolutely convergent after application to the joi
 \end{equation*}
 Translate $a$ first, then use $w\cdot k_i\gtrsim_m\langle P\rangle^{-2}|\vec{k}_i|$. Taking $N$ sufficiently large also absorbs the polynomial factors in the integration variables produced by the prescribed parameter derivatives. This proves absolute integrability and allows the complete Fourier partition to be summed back to the original test on the causal region.
 
-Only after this recombination do we replace the crossing contraction by its symmetric part. On a single Fourier piece such a replacement could lose a contact term. On the original region, once the intercepts agree, each crossing pair consists of distinct points on the same timelike line. The strict order of the separating timelike projection implies the same strict order of their times. At these nonzero separations $W$ agrees with $W_{\mathrm{sym}}$. Every perfect matching decomposes uniquely into the two internal matchings and the set of crossing pairs. The spin matrices compose to the identity, each vertex contributes $iq$, and each photon pair contributes the metric factor $-w^2$. This gives (L4) with the asserted multiplicities and proves the lemma.
+Only after this recombination do we replace the crossing contraction by its symmetric part. On a single Fourier piece such a replacement could lose a contact term. On the original region, once the intercepts agree, each crossing pair consists of distinct points on the same timelike line. The strict order of the separating timelike projection implies the same strict order of their times. At these nonzero separations $W$ agrees with $W_{\mathrm{sym}}$. Every perfect matching decomposes uniquely into the two internal matchings and the set of crossing pairs. The spin matrices compose to the identity, each vertex contributes $iq$, and each photon pair contributes the metric factor $-w^2$. This gives \eqref{eq:L4} with the asserted multiplicities and proves the lemma.
 \end{proof}
 
 \subsection[The local ambiguity]{The local ambiguity}\label{sec:line:the-local-ambiguity}
@@ -195,9 +195,9 @@ Work at fixed $n\ge 2$ and write $D^t=F^t_{n,h}-F^0_{n,h}$. Our relative coordin
 \mdmath{
  \langle D^t(P,b),\varphi(\cdot/\ell)\rangle
  =\ell^{h-1}\langle D^{t/\ell}(P,\ell b),\varphi\rangle .
-}\tag{L6}
+}\tag{L6}\label{eq:L6}
 \end{equation*}
-Indeed, (L2) gives the identity for $F^t$, while the degree of homogeneity of (L4) in $y$ is $-3(n-1)-(n-h)=h-1-d$. Each $b$ derivative on the right gains a factor $\ell$. For the innermost ball of radius $O(t)$ take $\ell=t$ in the same identity and apply a fixed-scale tempered bound.
+Indeed, \eqref{eq:L2} gives the identity for $F^t$, while the degree of homogeneity of \eqref{eq:L4} in $y$ is $-3(n-1)-(n-h)=h-1-d$. Each $b$ derivative on the right gains a factor $\ell$. For the innermost ball of radius $O(t)$ take $\ell=t$ in the same identity and apply a fixed-scale tempered bound.
 
 To sum the dyadic annuli, let $\phi$ vanish to order $r$ at zero, meaning that all derivatives of order less than $r$ vanish there. The case $r=0$ imposes no condition. On $t\le\ell\le 1$, the localized test in unit coordinates contains $\phi(\ell\,\cdot)$ and costs $O(\ell^r)$ in every fixed seminorm by Taylor's formula. The contribution of this annulus to $\langle\partial_P^\gamma\partial_b^\delta D^t,\phi\rangle$ is at most
 \begin{equation*}
@@ -206,10 +206,10 @@ To sum the dyadic annuli, let $\phi$ vanish to order $r$ at zero, meaning that a
  t^{\alpha_n}\ell^{h-1+|\delta|+r-\alpha_n}.
 }
 \end{equation*}
-The same formula bounds the innermost ball with $\ell=t$. For $\ell\ge 1$, sufficiently many Schwartz weights absorb the polynomial in $\ell b$, the factors from derivatives and the scale power in (L6). For $h\ge 2$ take $r=0$, for $h=1$ take $r=1$ and for $h=0$ take $r=2$. The small-radius exponent is then at least $1-\alpha_n>0$. Consequently the sum retains exactly the exponent $\alpha_n$ for every prescribed derivative order. This proves (L3) for $h\ge 2$. For $h=1$ only the value of the test at zero remains to be treated, and for $h=0$ its value and its linear part remain.
+The same formula bounds the innermost ball with $\ell=t$. For $\ell\ge 1$, sufficiently many Schwartz weights absorb the polynomial in $\ell b$, the factors from derivatives and the scale power in \eqref{eq:L6}. For $h\ge 2$ take $r=0$, for $h=1$ take $r=1$ and for $h=0$ take $r=2$. The small-radius exponent is then at least $1-\alpha_n>0$. Consequently the sum retains exactly the exponent $\alpha_n$ for every prescribed derivative order. This proves \eqref{eq:L3} for $h\ge 2$. For $h=1$ only the value of the test at zero remains to be treated, and for $h=0$ its value and its linear part remain.
 
 \subsubsection[A current at the diagonal]{A current at the diagonal}\label{sec:line:a-current-at-the-diagonal}
-\begin{proof}[Proof of (L3) for $h=1$]
+\begin{proof}[Proof of \eqref{eq:L3} for $h=1$]
 Let $j$ be the marked label. The other arguments are neutral, so A.10 gives zero divergence in $Y_j$ for the exact on-shell matrix element. Each subtraction in the connected expansion obeys the same equation, whether the current belongs to a vacuum component or to the charged component. Denote the relative derivative induced by varying $Y_j$ alone by $\mathcal{D}_j$. For $j<n$ it is $\partial_{y_j}$, and for $j=n$ it is $-\sum_{i<n}\partial_{y_i}$. Removing the common phase gives
 \begin{equation*}
 \mdmath{
@@ -218,7 +218,7 @@ Let $j$ be the marked label. The other arguments are neutral, so A.10 gives zero
  \left(\mathcal{D}_{j\mu}+\frac{i}{n}\xi_{0,\mu}\right)F^{0,\mu}_{n,1}=0 .
 }
 \end{equation*}
-The second equation follows from (L4). The marked point is integrated independently along the line with tangent $w$, and $\xi_0\cdot w=0$. The difference $\xi_t-\xi_0$ is $O(t)$ with polynomial bounds for every fixed parameter derivative.
+The second equation follows from \eqref{eq:L4}. The marked point is integrated independently along the line with tangent $w$, and $\xi_0\cdot w=0$. The difference $\xi_t-\xi_0$ is $O(t)$ with polynomial bounds for every fixed parameter derivative.
 
 For any covector $v$ choose $i\ne j$ and take $\phi(y)=v\cdot(Y_j-Y_i)\chi(y)$, with $\chi$ smooth, compactly supported and equal to one near zero. Then $\phi(0)=0$ and $\mathcal{D}_j\phi(0)=v$. Subtracting the two equations on this scalar test gives, with the indices $n,1$ suppressed,
 \begin{equation*}
@@ -238,13 +238,13 @@ For $h=0$ the mass normalization at order $n\ge 2$ is
 \mdmath{
  \lim_{L\longrightarrow\infty}
  \big\langle c_{n,0}(P,0;\cdot),\chi(\cdot/L)\big\rangle=0
-}\tag{L7}
+}\tag{L7}\label{eq:L7}
 \end{equation*}
-for every smooth compactly supported $\chi$ equal to one near zero. Under the hypotheses of the preceding lemma and the order-$n$ axioms, this limit exists before the mass adjustment. On restoring the external energy factors it is an imaginary scalar times the spin identity, independent of momentum and common to the two species. A single real mass constant therefore enforces (L7) in both cases.
+for every smooth compactly supported $\chi$ equal to one near zero. Under the hypotheses of the preceding lemma and the order-$n$ axioms, this limit exists before the mass adjustment. On restoring the external energy factors it is an imaginary scalar times the spin identity, independent of momentum and common to the two species. A single real mass constant therefore enforces \eqref{eq:L7} in both cases.
 \end{lemma}
 
 \begin{proof}
-For an annular test $\varphi$, (L2) with $t=1/L$ gives
+For an annular test $\varphi$, \eqref{eq:L2} with $t=1/L$ gives
 \begin{equation*}
 \mdmath{
  \langle c_{n,0}(P,0;\cdot),\varphi(\cdot/L)\rangle
@@ -253,7 +253,7 @@ For an annular test $\varphi$, (L2) with $t=1/L$ gives
 \end{equation*}
 The last estimate is the annular bound before the order-$n$ adjustment. Differences of successive dyadic cutoffs are supported in fixed rescaled annuli, so their contributions are summable. Comparing two different cutoffs or radii of bounded ratio in the same way proves existence of the full limit and independence of the cutoff shape. The estimates include all fixed $P$ derivatives.
 
-Multiply this limit by $2E_P$ to undo the normalization in (L1). The resulting spin matrix transforms covariantly by A.2, since a Lorentz transformation of the exhausting cutoff does not change the limit. At rest it commutes with the irreducible spin-$1/2$ rotation representation and hence is scalar. At equal momenta the two Wigner rotations on this scalar cancel, so the same scalar holds for every $P$. Charge conjugation gives the identical scalar on the positron shell.
+Multiply this limit by $2E_P$ to undo the normalization in \eqref{eq:L1}. The resulting spin matrix transforms covariantly by A.2, since a Lorentz transformation of the exhausting cutoff does not change the limit. At rest it commutes with the irreducible spin-$1/2$ rotation representation and hence is scalar. At equal momenta the two Wigner rotations on this scalar cancel, so the same scalar holds for every $P$. Charge conjugation gives the identical scalar on the positron shell.
 
 Its Hermitian part vanishes. Polarize A.7 with independent label sources in $(S^T)^*S^T=1$. At order $n$ the two unmixed terms are the symmetrically labelled $i^nT(\mathcal{L},\ldots,\mathcal{L})$ and its adjoint. To isolate the connected single line, insert free completeness in the product, expand both factors into components, divide the one-particle generating functional by the vacuum expectation of the product and remove the spectator identity. This cancels precisely the components disconnected from the two external half-edges. If there is no cross contraction on their component, it is the connected single line of one of the two unmixed terms. All other terms are products on proper cuts, including any neutral components connected through a cut.
 
@@ -265,7 +265,7 @@ At the next Ward step the opposite charges of the paired numerical endpoint slot
 \end{proof}
 
 \begin{proof}[Completion of the proof of the theorem]
-Impose (L7). For $h=0$, homogeneity implies that the integral of $F^0_{n,0}$ against $\chi(\cdot/L)$ is its pairing with $\chi$ multiplied by $L^{-1}$. For fixed $t>0$ the corresponding integral of $F^t_{n,0}(P,0)$ also tends to zero by (L2) and (L7). Thus $\langle D^t(P,0),1\rangle=0$, where the constant is understood by exhaustion. We must still exclude a finite scalar or spin term at nonzero scaled transfer.
+Impose \eqref{eq:L7}. For $h=0$, homogeneity implies that the integral of $F^0_{n,0}$ against $\chi(\cdot/L)$ is its pairing with $\chi$ multiplied by $L^{-1}$. For fixed $t>0$ the corresponding integral of $F^t_{n,0}(P,0)$ also tends to zero by \eqref{eq:L2} and \eqref{eq:L7}. Thus $\langle D^t(P,0),1\rangle=0$, where the constant is understood by exhaustion. We must still exclude a finite scalar or spin term at nonzero scaled transfer.
 
 Since all labels now carry $\mathcal{L}$, average the relative test over all permutations. Its first derivative at zero vanishes, since a permutation-invariant linear functional of the $Y_i$ depends only on their sum and hence vanishes on centered configurations. Let $\Lambda_P$ be the canonical boost taking $p(P)$ to rest. Choose a smooth compactly supported real function $\chi_*$ equal to one in a neighborhood of zero and set
 \begin{equation*}
@@ -274,7 +274,7 @@ Since all labels now carry $\mathcal{L}$, average the relative test over all per
        \left|\Lambda_P(Y_i-\overline{Y})\right|_{\mathrm{Euc}}^2\right).
 }
 \end{equation*}
-This test is symmetric and even under spatial inversion in the rest frame. Choose an inner radius $r_P\le 1$ on which $\chi_P$ equals one. Its reciprocal, the outer support radius and every fixed derivative in $y,P$ are bounded by polynomials in $P$. This follows from the corresponding bounds on $\Lambda_P$ and its inverse. Subtracting the value of the averaged test at zero times $\chi_P$ gives a test vanishing to order two, already covered by (L6). For the remaining term use
+This test is symmetric and even under spatial inversion in the rest frame. Choose an inner radius $r_P\le 1$ on which $\chi_P$ equals one. Its reciprocal, the outer support radius and every fixed derivative in $y,P$ are bounded by polynomials in $P$. This follows from the corresponding bounds on $\Lambda_P$ and its inverse. Subtracting the value of the averaged test at zero times $\chi_P$ gives a test vanishing to order two, already covered by \eqref{eq:L6}. For the remaining term use
 \begin{equation*}
 \mdmath{
 \begin{aligned}
@@ -282,11 +282,11 @@ This test is symmetric and even under spatial inversion in the rest frame. Choos
    ={}&-\langle D^t(P,0),1-\chi_P\rangle\\
       &+\langle D^t(P,b)-D^t(P,0),\chi_P\rangle .
 \end{aligned}
-}\tag{L8}
+}\tag{L8}\label{eq:L8}
 \end{equation*}
-The first term is $O(t^{\alpha_n})$ with polynomial losses in $P$. At $b=0$ the estimate from (L6) on exterior annuli has the summable factor $t^{\alpha_n}\ell^{-1-\alpha_n}$. Lowering the inner radius to $r_P$ costs at most a polynomial. If $r_P$ is smaller than the radius of the innermost ball, then $t^{-1}\lesssim r_P^{-1}$ there, so even its fixed-scale loss $t^{-1}$ is bounded by a polynomial times $t^{\alpha_n}$. These estimates persist under $P$ derivatives, including those on the cutoff, which vanish near zero.
+The first term is $O(t^{\alpha_n})$ with polynomial losses in $P$. At $b=0$ the estimate from \eqref{eq:L6} on exterior annuli has the summable factor $t^{\alpha_n}\ell^{-1-\alpha_n}$. Lowering the inner radius to $r_P$ costs at most a polynomial. If $r_P$ is smaller than the radius of the innermost ball, then $t^{-1}\lesssim r_P^{-1}$ there, so even its fixed-scale loss $t^{-1}$ is bounded by a polynomial times $t^{\alpha_n}$. These estimates persist under $P$ derivatives, including those on the cutoff, which vanish near zero.
 
-For the second term in (L8) every derivative of order at least two in $b$ is $O(t^{\alpha_n})$ up to polynomials, since two derivatives supply $\ell^2$ in (L6). To treat a first derivative at $b=0$, vary $b$ while holding the boost $\Lambda_P$ fixed. For a direction $v\in\mathbb{R}^3$ we have
+For the second term in \eqref{eq:L8} every derivative of order at least two in $b$ is $O(t^{\alpha_n})$ up to polynomials, since two derivatives supply $\ell^2$ in \eqref{eq:L6}. To treat a first derivative at $b=0$, vary $b$ while holding the boost $\Lambda_P$ fixed. For a direction $v\in\mathbb{R}^3$ we have
 \begin{equation*}
 \mdmath{
  \left.\partial_{b,v}(\Lambda_P p_\pm)\right|_{b=0}
@@ -295,15 +295,15 @@ For the second term in (L8) every derivative of order at least two in $b$ is $O(
 \end{equation*}
 The vector on the right has zero time component because $(\beta\cdot v,v)$ is orthogonal to $p(P)$. Thus at the common rest momentum the first variations are opposite spatial displacements and the mean has zero first variation. For fixed $v$ their size is $O(t)$ times a polynomial in $P$.
 
-In the rest frame, pair the kernel with the chosen cutoff before division by the external energy factors. By A.8 this matrix is even under reversal of the opposite spatial displacements. All $n$ vertices are scalars. Parity preserves the spin axes of the canonical spinors and its intrinsic phases cancel between the bra and ket. The same holds after a constant unitary change of rest spin basis. The directional derivative of this rest-frame pairing is therefore zero. The common phase in (L1) introduces no further transformation factor, since its exponent is Lorentz invariant.
+In the rest frame, pair the kernel with the chosen cutoff before division by the external energy factors. By A.8 this matrix is even under reversal of the opposite spatial displacements. All $n$ vertices are scalars. Parity preserves the spin axes of the canonical spinors and its intrinsic phases cancel between the bra and ket. The same holds after a constant unitary change of rest spin basis. The directional derivative of this rest-frame pairing is therefore zero. The common phase in \eqref{eq:L1} introduces no further transformation factor, since its exponent is Lorentz invariant.
 
-On returning to the original frame the derivatives of the two Wigner rotations and the external normalization factors multiply the zero-transfer pairing by $O(t)$ up to polynomials in $P$. The explicit spinors, or the canonical boost formula, give these bounds also for every fixed $P$ derivative of the coefficients. By (L8) at $b=0$ and (L4), the pairing of $F^t_{n,0}$ at zero transfer is polynomially bounded with the same derivatives. The identity for the first variation holds at each $P$, so we may differentiate that identity in $P$. Since $F^0_{n,0}$ is independent of $b$, this gives the required bound for the first derivative of $D^t$ at $b=0$.
+On returning to the original frame the derivatives of the two Wigner rotations and the external normalization factors multiply the zero-transfer pairing by $O(t)$ up to polynomials in $P$. The explicit spinors, or the canonical boost formula, give these bounds also for every fixed $P$ derivative of the coefficients. By \eqref{eq:L8} at $b=0$ and \eqref{eq:L4}, the pairing of $F^t_{n,0}$ at zero transfer is polynomially bounded with the same derivatives. The identity for the first variation holds at each $P$, so we may differentiate that identity in $P$. Since $F^0_{n,0}$ is independent of $b$, this gives the required bound for the first derivative of $D^t$ at $b=0$.
 
-Taylor's formula along the segment from $0$ to $b$ now controls the second term of (L8) and its first derivatives by the estimates at zero and the second-derivative estimate along the segment. The additional powers of $|b|$ are permitted. Higher derivatives were already bounded by (L6). This proves (L3) at order $n$ and completes the induction.
+Taylor's formula along the segment from $0$ to $b$ now controls the second term of \eqref{eq:L8} and its first derivatives by the estimates at zero and the second-derivative estimate along the segment. The additional powers of $|b|$ are permitted. Higher derivatives were already bounded by \eqref{eq:L6}. This proves \eqref{eq:L3} at order $n$ and completes the induction.
 \end{proof}
 
 \subsection[Interpretation for a cut at inverse scale]{Interpretation for a cut at radius $1/t$}\label{sec:line:interpretation-for-a-cut-at-radius-1t}
-To use (L3) inside a momentum integral we need decay in the scaled transfer. Let $\Phi(\overline{Y},y)$ be the full scaled spacetime test, including any additional fixed frequencies in its seminorms. The relative test passed to (L3) is
+To use \eqref{eq:L3} inside a momentum integral we need decay in the scaled transfer. Let $\Phi(\overline{Y},y)$ be the full scaled spacetime test, including any additional fixed frequencies in its seminorms. The relative test passed to \eqref{eq:L3} is
 \begin{equation*}
 \mdmath{
  \Phi_t(y)=\int d^4\overline{Y}\,
@@ -340,9 +340,9 @@ Apply the parameter derivatives first. They produce fixed powers of the center c
 The energy difference and its fixed derivatives retain a factor $t$ by the mass-shell difference quotient. Every interpolating plane wave has spatial frequency exactly $b$. Integrating by parts with $1-\Delta_{\vec{\overline{Y}}}$ a total of $N$ times therefore yields $\langle b\rangle^{-2N}$, with the derivatives falling on the test and the fixed center polynomials. Only the joint test order and constant need increase with $N$. This proves the claim also for bounded families of normalized tests.
 \end{proof}
 
-In particular the polynomial losses in (L3) are integrable in $b$ for a bounded family of full tests. If further frequencies are integrated, their joint decay must be established separately. The preceding lemma by itself gives no uniform control of a family whose additional oscillations make those test seminorms large.
+In particular the polynomial losses in \eqref{eq:L3} are integrable in $b$ for a bounded family of full tests. If further frequencies are integrated, their joint decay must be established separately. The preceding lemma by itself gives no uniform control of a family whose additional oscillations make those test seminorms large.
 
-For example, fix the incoming spatial momentum $P_0$ and integrate the outgoing one $P'=P_0+tb$, so that $P=P_0+tb/2$ in (L1). The Jacobian $d^3P'=t^3d^3b$ cancels the factor $t^{-3}$ in the full scaling, and
+For example, fix the incoming spatial momentum $P_0$ and integrate the outgoing one $P'=P_0+tb$, so that $P=P_0+tb/2$ in \eqref{eq:L1}. The Jacobian $d^3P'=t^3d^3b$ cancels the factor $t^{-3}$ in the full scaling, and
 \begin{equation*}
 \mdmath{
  \sqrt{2E_+\,2E_-}\,d\mu_m(p_+)
@@ -352,5 +352,5 @@ For example, fix the incoming spatial momentum $P_0$ and integrate the outgoing 
 At equal momenta the square root is one. Thus each soft current costs $t^{-1}$ and the number of unmarked vertices introduces no further loss. Suppose the spacetime test is independent of $b$ and the external packet is smooth with polynomially bounded derivatives. By the preceding decay estimate, freezing the packet and the smooth parameters of the leading term at $P_0$ costs $O(t)$ in the normalized integral. On the common line the remaining plane wave is $e^{-ib\cdot Z}$, so the $b$ integral evaluates the intercept $Z$ at zero. An internal momentum integral in a longer chain instead identifies adjacent intercepts, as in the cut calculation.
 
 \begin{remark}
-The only extra datum on the charged line is the on-shell zeroth moment (L7). Neither a kinetic normalization at an external endpoint nor a finite endpoint phase is prescribed. The profile modifiers and the sector conjugation have yet to be included. In particular, the symmetric self-contraction in (L4) leaves open the possibility of a nonzero finite one-particle phase in the modified series.
+The only extra datum on the charged line is the on-shell zeroth moment \eqref{eq:L7}. Neither a kinetic normalization at an external endpoint nor a finite endpoint phase is prescribed. The profile modifiers and the sector conjugation have yet to be included. In particular, the symmetric self-contraction in \eqref{eq:L4} leaves open the possibility of a nonzero finite one-particle phase in the modified series.
 \end{remark}

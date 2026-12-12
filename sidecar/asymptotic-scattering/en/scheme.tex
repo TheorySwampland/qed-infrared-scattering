@@ -7,7 +7,7 @@ The neutral estimate of Section~\ref{sec:neutral} and the estimate for a single 
 For each $m>0$ there is a family of time-ordered products on the full symbolic algebra $\mathcal{F}$ satisfying A.1--A.10 and global charge conservation. The following conditions hold simultaneously at every order.
 \begin{enumerate}
 \item Take the connected vacuum coefficient with $h$ currents and all other arguments equal to $\mathcal{L}$. After removal of the overall momentum conservation $\delta$ distribution, its isotropic expansion at joint zero has vanishing polynomial part through degree $4-h$ for $h=0,2,4$.
-\item At each order $n\ge2$, the connected one-charge coefficient without a marked current satisfies (L7) of Section~\ref{sec:line} on both the electron and the positron mass shells. A single real mass constant at each order suffices. There is no condition on an off-shell derivative at the mass shell or on the charged self-energy at zero momentum.
+\item At each order $n\ge2$, the connected one-charge coefficient without a marked current satisfies \eqref{eq:L7} of Section~\ref{sec:line} on both the electron and the positron mass shells. A single real mass constant at each order suffices. There is no condition on an off-shell derivative at the mass shell or on the charged self-energy at zero momentum.
 \end{enumerate}
 The family can be chosen independently of the sector measures, the profile, the switching function and the test vectors.
 \end{theorem}
@@ -27,7 +27,7 @@ In A.5 the complementary free fields carry the Koszul sign determined by ordinar
 \begin{equation*}
 \mdmath{
  \omega T_n\big(B_1(\phi+z),\ldots,B_n(\phi+z)\big)
-}\tag{S1}
+}\tag{S1}\label{eq:S1}
 \end{equation*}
 by graded multilinearity, moving the $z$'s to the left and applying $t_n$ to the residual symbols in $\phi$. Replace every monomial in $z$ by its normal product at the indicated points. This recovers both the signs and the multiplicities of the Wick expansion. When convenient we multiply each odd insertion by its own odd coefficient in an auxiliary exterior algebra so that each source is even. Comparing coefficients recovers the graded formulas. All symbol derivatives below are left graded derivatives.
 
@@ -44,12 +44,12 @@ with the derivatives evaluated separately at each argument is
  \,t_n\big(B_1^{(s_1)},\ldots,B_n^{(s_n)}\big).
 }
 \end{equation*}
-The first sum accounts for reversing the order of the odd derivatives within each argument when the extracted monomial is placed on the left. The second moves each extracted monomial past all preceding residual arguments. Expanding ordered monomials proves equivalence with (S1). With the opposite written order of the derivatives, the derivatives themselves absorb the first sum. With our order, if every whole argument is even, then $r_j=m_j\bmod 2$ and the exponent reduces modulo two to $\binom{\sum_j m_j}{2}$.
+The first sum accounts for reversing the order of the odd derivatives within each argument when the extracted monomial is placed on the left. The second moves each extracted monomial past all preceding residual arguments. Expanding ordered monomials proves equivalence with \eqref{eq:S1}. With the opposite written order of the derivatives, the derivatives themselves absorb the first sum. With our order, if every whole argument is even, then $r_j=m_j\bmod 2$ and the exponent reduces modulo two to $\binom{\sum_j m_j}{2}$.
 
-In interpreting the shorthand for even arguments after (2.3) of \cite{weak}, one must distinguish permutation of whole arguments from extraction. Interchanging two even arguments gives a plus sign. Moving odd complementary fields past odd residual fields still gives a minus sign for each interchange. For example, $\partial_{\bar{\psi}}\mathcal{L}=F$ and $\partial_{\psi}\mathcal{L}=-\bar{F}$. At two distinct vertices (now numbered by subscripts) the terms $\bar{z}_1 F_1$ and $\bar{F}_2 z_2$ in (S1) give the coefficient $+t_2(F_1,\bar{F}_2)$ of the normal product with $\bar{\psi}_1,\psi_2$ left outside the expectation. Omitting the extraction sign after separate differentiation would give the opposite coefficient already off the diagonal. Section~\ref{sec:scheme:check-on-the-extraction-convention} tests this distinction on a matrix element.
+In interpreting the shorthand for even arguments after (2.3) of \cite{weak}, one must distinguish permutation of whole arguments from extraction. Interchanging two even arguments gives a plus sign. Moving odd complementary fields past odd residual fields still gives a minus sign for each interchange. For example, $\partial_{\bar{\psi}}\mathcal{L}=F$ and $\partial_{\psi}\mathcal{L}=-\bar{F}$. At two distinct vertices (now numbered by subscripts) the terms $\bar{z}_1 F_1$ and $\bar{F}_2 z_2$ in \eqref{eq:S1} give the coefficient $+t_2(F_1,\bar{F}_2)$ of the normal product with $\bar{\psi}_1,\psi_2$ left outside the expectation. Omitting the extraction sign after separate differentiation would give the opposite coefficient already off the diagonal. Section~\ref{sec:scheme:check-on-the-extraction-convention} tests this distinction on a matrix element.
 
 \subsection[Causal extension on the full algebra]{Causal extension on the full algebra}\label{sec:scheme:relative-extension-on-the-full-algebra}
-Induct on the number of arguments. A.1 fixes the empty product and the one-point products. Wick ordering gives zero for the one-point neutral vacuum kernels and for the one-charge matrix element of $\mathcal{L}$. The free current is conserved and its one-charge matrix element gives the initial case of (L3). At order $n\ge2$ assume all the stated conditions at smaller orders, together with their consequences (U7) of Section~\ref{sec:neutral} and (L3) of Section~\ref{sec:line}. We make every correction at the level of the numerical vacuum coefficients and propagate it to the operators by (S1).
+Induct on the number of arguments. A.1 fixes the empty product and the one-point products. Wick ordering gives zero for the one-point neutral vacuum kernels and for the one-charge matrix element of $\mathcal{L}$. The free current is conserved and its one-charge matrix element gives the initial case of \eqref{eq:L3}. At order $n\ge2$ assume all the stated conditions at smaller orders, together with their consequences \eqref{eq:U7} of Section~\ref{sec:neutral} and \eqref{eq:L3} of Section~\ref{sec:line}. We make every correction at the level of the numerical vacuum coefficients and propagate it to the operators by \eqref{eq:S1}.
 
 \begin{lemma}[Local freedom in the extension]
 The lower products determine the order-$n$ products off the total diagonal. They admit extensions satisfying A.1--A.6, global charge conservation, charge conjugation and parity. At the numerical level the possible local differences, subject to these symmetries and deletion of the unit, have the form
@@ -58,7 +58,7 @@ The lower products determine the order-$n$ products off the total diagonal. They
  P(\partial)\Delta_n,\qquad
  \Delta_n=\prod_{i=1}^{n-1}\delta^4(x_i-x_n),\qquad
  \deg P\le \omega_B=\sum_{i=1}^n\dim{B_i}-4(n-1).
-}\tag{S2}
+}\tag{S2}\label{eq:S2}
 \end{equation*}
 The freedom for arguments in the spaces spanned by $\mathcal{L},J,F,\bar{F}$ can be realized independently of the prescription for a basic field.
 \end{lemma}
@@ -66,7 +66,7 @@ The freedom for arguments in the spaces spanned by $\mathcal{L},J,F,\bar{F}$ can
 \begin{proof}
 Drop unit arguments. For the other tuples, three steps suffice.
 
-\emph{Causal factorization.} Away from the total diagonal cover the configurations by open sets on each of which A.4 orders the labels in two nonempty groups. For instance, choose a future timelike covector whose values on distinct points are distinct. Separate the labels at its maximum from the rest. The resulting order persists on an open neighborhood. On this neighborhood use the product of the corresponding lower time-ordered products. To compare two such splittings refine both by the intersections of the two pairs of groups. By A.4 at lower orders the two expressions differ only by interchanging the middle groups, which are mutually spacelike. The lower Wick expansions and graded free-field locality give precisely the required interchange law. Thus the prescriptions agree on overlaps. Wick expansion of each causal product gives (S1), with positive-frequency two-point functions for contractions between the groups.
+\emph{Causal factorization.} Away from the total diagonal cover the configurations by open sets on each of which A.4 orders the labels in two nonempty groups. For instance, choose a future timelike covector whose values on distinct points are distinct. Separate the labels at its maximum from the rest. The resulting order persists on an open neighborhood. On this neighborhood use the product of the corresponding lower time-ordered products. To compare two such splittings refine both by the intersections of the two pairs of groups. By A.4 at lower orders the two expressions differ only by interchanging the middle groups, which are mutually spacelike. The lower Wick expansions and graded free-field locality give precisely the required interchange law. Thus the prescriptions agree on overlaps. Wick expansion of each causal product gives \eqref{eq:S1}, with positive-frequency two-point functions for contractions between the groups.
 
 \emph{Scaling degree and extension.} Work in the $4(n-1)$ relative coordinates. On a fixed compact relative annulus take a finite smooth partition subordinate to the causal cover. For each term with contractions between the two groups use the internal relative coordinates of each group and the displacement of their centers as independent variables. Under $x\mapsto\ell x$, $0<\ell\le1$, each lower distribution on these coordinates is bounded in test seminorms after multiplication by $\ell$ raised to the sum of its residual field dimensions plus any positive number. This follows from the induction hypothesis on scaling degree and uniform boundedness on tests with fixed compact support.
 
@@ -78,11 +78,11 @@ In a cross contraction change the shell variable to $\ell k$. The shell measure 
 \end{equation*}
 Finitely many derivatives on the internal test variables cost only polynomial powers of the rescaled momenta. Fourier decay in the displacement absorbs all these powers because all cross energies have the same sign and their sum controls each individual momentum. This gives the bound $\sum_i\dim{B_i}$ on the scaling degree, even when points coincide within either group. The same positive-energy argument at fixed scale gives tempered causal products. Smooth angular partitions homogeneous of degree zero outside a ball preserve temperedness there.
 
-Apply the extension theorem of Brunetti and Fredenhagen \cite[Theorems 5.2 and 5.3]{extension} at the origin of the relative coordinates. Explicitly one can subtract the Taylor polynomial of each test at zero through integer orders $0\le j\le\omega_B$, multiplied by a compactly supported smooth function equal to one near zero. Summing the remainder over shrinking dyadic annuli converges because its order of vanishing is strictly greater than $\omega_B$. For $\omega_B<0$ no subtraction is needed. This leaves the distribution unchanged at infinity. Translation invariance and the scaling bound restrict the ambiguity at the total diagonal to (S2), with no freedom for a negative bound. By the Wick multiplication theorem of Epstein and Glaser \cite{eg}, in the form of \cite[Theorem 2.1]{weak}, the translation-invariant numerical distributions in (S1) give operator-valued tempered distributions on $\mathcal{D}_0$. The ghost factors are spectators.
+Apply the extension theorem of Brunetti and Fredenhagen \cite[Theorems 5.2 and 5.3]{extension} at the origin of the relative coordinates. Explicitly one can subtract the Taylor polynomial of each test at zero through integer orders $0\le j\le\omega_B$, multiplied by a compactly supported smooth function equal to one near zero. Summing the remainder over shrinking dyadic annuli converges because its order of vanishing is strictly greater than $\omega_B$. For $\omega_B<0$ no subtraction is needed. This leaves the distribution unchanged at infinity. Translation invariance and the scaling bound restrict the ambiguity at the total diagonal to \eqref{eq:S2}, with no freedom for a negative bound. By the Wick multiplication theorem of Epstein and Glaser \cite{eg}, in the form of \cite[Theorem 2.1]{weak}, the translation-invariant numerical distributions in \eqref{eq:S1} give operator-valued tempered distributions on $\mathcal{D}_0$. The ghost factors are spectators.
 
-\emph{Covariance and independent choices.} Work first at fixed canonical dimension in each argument, keeping all tensor components. Each space is finite dimensional because only finitely many field monomials with derivatives have bounded dimension. Average over graded permutations and global charge rotations. The latter require the vacuum coefficient to vanish unless the total charge is zero. To impose covariance under the connected Lorentz cover, take the span of the orbit of any lift of the covariant off-diagonal tensor, including its tensor indices. The orbit lies in the affine space of this lift plus (S2), so its linear span is finite dimensional. The class of the lift modulo the ambiguity is invariant. Complete reducibility for the real semisimple Lie algebra of $SL(2,\mathbb{C})$ gives an invariant complement to the intersection of the span with (S2). The representative in this complement is invariant under the Lie algebra and hence under the connected group. The lift can be taken in the already averaged space, since the previous actions commute with the connected covariance condition. Finite averaging imposes charge conjugation and parity while preserving that covariance and global charge conservation.
+\emph{Covariance and independent choices.} Work first at fixed canonical dimension in each argument, keeping all tensor components. Each space is finite dimensional because only finitely many field monomials with derivatives have bounded dimension. Average over graded permutations and global charge rotations. The latter require the vacuum coefficient to vanish unless the total charge is zero. To impose covariance under the connected Lorentz cover, take the span of the orbit of any lift of the covariant off-diagonal tensor, including its tensor indices. The orbit lies in the affine space of this lift plus \eqref{eq:S2}, so its linear span is finite dimensional. The class of the lift modulo the ambiguity is invariant. Complete reducibility for the real semisimple Lie algebra of $SL(2,\mathbb{C})$ gives an invariant complement to the intersection of the span with \eqref{eq:S2}. The representative in this complement is invariant under the Lie algebra and hence under the connected group. The lift can be taken in the already averaged space, since the previous actions commute with the connected covariance condition. Finite averaging imposes charge conjugation and parity while preserving that covariance and global charge conservation.
 
-Use the same argument to take equivariant complements at each argument, separating the unit and the basic generators from the subspaces spanned by $\mathcal{L},J,F,\bar{F}$. These subspaces are stable under the indicated symmetries when conjugates are included. Thus a local choice on a distinguished tuple respecting its stabilizer can be extended by zero on complementary spaces and transported by graded permutations to all permuted tuples. The unit rule and the prescription for basic fields below are themselves covariant. Multilinearity extends the construction to every polynomial. In (S1) the numerical arguments are always sub-polynomials of the original arguments, so a correction involving more fields than are present at a given argument cannot affect its expansion. Agreement with the causal product off the diagonal follows from the first step.
+Use the same argument to take equivariant complements at each argument, separating the unit and the basic generators from the subspaces spanned by $\mathcal{L},J,F,\bar{F}$. These subspaces are stable under the indicated symmetries when conjugates are included. Thus a local choice on a distinguished tuple respecting its stabilizer can be extended by zero on complementary spaces and transported by graded permutations to all permuted tuples. The unit rule and the prescription for basic fields below are themselves covariant. Multilinearity extends the construction to every polynomial. In \eqref{eq:S1} the numerical arguments are always sub-polynomials of the original arguments, so a correction involving more fields than are present at a given argument cannot affect its expansion. Agreement with the causal product off the diagonal follows from the first step.
 \end{proof}
 
 At fixed lower orders the remaining constraints are affine over the reals. In the Ward identity the right side is already fixed. In the inverse series only one term contains the new coefficient, linearly. All other terms are ordered products of lower coefficients and obey the same scaling bound as above. For several factors, take successive center differences as coordinates. Their conjugate energies are sums across successive cuts. Since each crossing has positive energy in the same direction, these sums control every internal momentum crossing between factors. This gives the Fourier decay needed for the same seminorm argument. Thus the entire symbolic algebra is treated at each step of the induction.
@@ -98,17 +98,17 @@ One can impose A.9 by setting
  =\sum_{j,C}(-1)^{|C|\sum_{i<j}|B_i|}
  P_{aC}(x-x_j)\,
  t_{n-1}(B_1,\ldots,\partial_C B_j,\ldots,B_{n-1}).
-}\tag{S3}
+}\tag{S3}\label{eq:S3}
 \end{equation*}
 Here $B_j$ stands at $x_j$ and the sum includes only the matching generator components. No further restriction is imposed on a new numerical coefficient without a basic argument.
 \end{lemma}
 
 \begin{proof}
-For two generator arguments (S3) gives the prescribed free contraction. In each summand $x-x_j$ and the relative coordinates of the remaining labels are independent, so the two distributions form a tensor product in those coordinates. The propagator contributes at most $\dim{a}+\dim{C}$ to the scaling degree, while $\partial_C$ has reduced the dimension of $B_j$ by $\dim{C}$. This gives A.6.
+For two generator arguments \eqref{eq:S3} gives the prescribed free contraction. In each summand $x-x_j$ and the relative coordinates of the remaining labels are independent, so the two distributions form a tensor product in those coordinates. The propagator contributes at most $\dim{a}+\dim{C}$ to the scaling degree, while $\partial_C$ has reduced the dimension of $B_j$ by $\dim{C}$. This gives A.6.
 
-If several generators can be deleted, any two deletion orders agree. Two such generators either contract with one another or contract into the other arguments. In the former case use the graded interchange law of the propagator. In the latter, interchanging the two graded derivatives on one argument has exactly the sign of interchanging the deleted generators. On distinct arguments the same sign is supplied by the exponent in (S3). Deletion of a unit commutes with this prescription since its symbol derivatives vanish.
+If several generators can be deleted, any two deletion orders agree. Two such generators either contract with one another or contract into the other arguments. In the former case use the graded interchange law of the propagator. In the latter, interchanging the two graded derivatives on one argument has exactly the sign of interchanging the deleted generators. On distinct arguments the same sign is supplied by the exponent in \eqref{eq:S3}. Deletion of a unit commutes with this prescription since its symbol derivatives vanish.
 
-On a causal patch the basic field can contract inside its own factor or across the cut. The first case uses the lower deletion formula. In the second, the cross propagator agrees with the free contraction in the prescribed order on that patch, also for derivatives. Together these are precisely (S3) off the total diagonal. By (S1) the operator formula also contains the uncontracted basic field in the normal product. Every term in (S3) uses a product with one fewer argument.
+On a causal patch the basic field can contract inside its own factor or across the cut. The first case uses the lower deletion formula. In the second, the cross propagator agrees with the free contraction in the prescribed order on that patch, also for derivatives. Together these are precisely \eqref{eq:S3} off the total diagonal. By \eqref{eq:S1} the operator formula also contains the uncontracted basic field in the normal product. Every term in \eqref{eq:S3} uses a product with one fewer argument.
 \end{proof}
 
 \subsection[Neutral normalization]{Neutral normalization before the charged correction}\label{sec:scheme:neutral-jet-before-the-charged-normalization}
@@ -117,22 +117,22 @@ At order $n$ the connected neutral coefficients admit the subtractions in the fi
 \end{lemma}
 
 \begin{proof}
-Consider the connected vacuum kernels with $h$ currents and $n-h$ interactions. Odd $h$ gives zero by charge conjugation. For even $h$, (S2) gives the allowed local degree $4-h$. Before imposing any order-$n$ neutral normalization, use the causal representation (U6) of Section~\ref{sec:neutral}. All proper cuts in it involve strictly lower time-ordered and anti-time-ordered products. Near joint zero the total energy across a cut is small, so a cut containing a massive particle has empty support. In a connected cut with $c\ge2$ lower components and $r\ge c-1$ cross photons every component has an even number $h_j\ge2$ of current ports. Under isotropic scaling by $s$ each cross shell contributes $s^2$ and the $c-1$ remaining component deltas contribute $s^{-4(c-1)}$. Testing on the independent relative injections in the components therefore gives degree at least
+Consider the connected vacuum kernels with $h$ currents and $n-h$ interactions. Odd $h$ gives zero by charge conjugation. For even $h$, \eqref{eq:S2} gives the allowed local degree $4-h$. Before imposing any order-$n$ neutral normalization, use the causal representation \eqref{eq:U6} of Section~\ref{sec:neutral}. All proper cuts in it involve strictly lower time-ordered and anti-time-ordered products. Near joint zero the total energy across a cut is small, so a cut containing a massive particle has empty support. In a connected cut with $c\ge2$ lower components and $r\ge c-1$ cross photons every component has an even number $h_j\ge2$ of current ports. Under isotropic scaling by $s$ each cross shell contributes $s^2$ and the $c-1$ remaining component deltas contribute $s^{-4(c-1)}$. Testing on the independent relative injections in the components therefore gives degree at least
 \begin{equation*}
 \mdmath{
  \sum_j d_{h_j}+2r-4(c-1)\ \ge\ 6,\qquad
  d_2=4,\quad d_a=a\quad(a=4,6,\ldots).
-}\tag{S4}
+}\tag{S4}\label{eq:S4}
 \end{equation*}
-Indeed $d_{h_j}\ge4$ and $r\ge1$. These estimates hold up to powers of logarithms. The connected reduction, the count and the splitting argument with $W=sI$ are given in (U5)--(U8) of Section~\ref{sec:neutral}. In particular splitting the lower causal difference and adding the smooth term gives a polynomial of degree below six with a tested remainder of order $s^6$ up to logarithms. This step uses neither unitarity nor transversality at the new order.
+Indeed $d_{h_j}\ge4$ and $r\ge1$. These estimates hold up to powers of logarithms. The connected reduction, the count and the splitting argument with $W=sI$ are given in \eqref{eq:U5}--\eqref{eq:U8} of Section~\ref{sec:neutral}. In particular splitting the lower causal difference and adding the smooth term gives a polynomial of degree below six with a tested remainder of order $s^6$ up to logarithms. This step uses neither unitarity nor transversality at the new order.
 
-For $h=0,2,4$, the part of degree at most $4-h$ is unique by isotropic testing. It is therefore covariant and symmetric under the appropriate label permutations. Subtract it for each $h$ using precisely the freedom (S2). Changing the full $n$-point vacuum coefficient changes its connected part by the same amount, since all subtracted partitions have strictly smaller blocks. This prescription leaves the charged mass value free.
+For $h=0,2,4$, the part of degree at most $4-h$ is unique by isotropic testing. It is therefore covariant and symmetric under the appropriate label permutations. Subtract it for each $h$ using precisely the freedom \eqref{eq:S2}. Changing the full $n$-point vacuum coefficient changes its connected part by the same amount, since all subtracted partitions have strictly smaller blocks. This prescription leaves the charged mass value free.
 
 Distinguish any one of the currents. By A.4 and the lower operator Ward identities, a possible violation of the numerical Ward identity is supported on the total diagonal. Its polynomial degree is at most $5-h$ by A.6. Every disconnected subtraction has zero divergence in that current by the lower identities. For $h=2,4$ the subtraction gives $o(s^{4-h})$ on isotropic tests, so multiplication by the current momentum gives divergence $o(s^{5-h})$. A polynomial of degree at most $5-h$ with this bound vanishes. For even $h\ge6$ the degree bound is already negative, and for odd $h$ the kernel vanishes. Thus the same symmetric subtraction treats all identical currents at once.
 \end{proof}
 
 \subsection[The Ward identity]{The Ward identity with the neutral coefficients fixed}\label{sec:scheme:relative-ward-argument}
-The Ward identity must hold on every sub-polynomial of $\mathcal{L}$. We first treat the numerical coefficients without a basic argument, then use (S3) for basic fields, and finally reconstruct the operator identity.
+The Ward identity must hold on every sub-polynomial of $\mathcal{L}$. We first treat the numerical coefficients without a basic argument, then use \eqref{eq:S3} for basic fields, and finally reconstruct the operator identity.
 
 \subsubsection[Charged composite argument]{Charged composite argument}\label{sec:scheme:primitive-charged-entry}
 \begin{lemma}[Local Ward correction]
@@ -146,11 +146,11 @@ Let $x$ denote the distinguished current point and write $\mathbf{B}=(B_1(x_1),\
  a(x;\mathbf{x})=
  \partial_\mu^x t_n(J^\mu(x),\mathbf{B})
  -\sum_j\mathbf{q}(B_j)\delta^4(x-x_j)t_{n-1}(\mathbf{B}).
-}\tag{S5}
+}\tag{S5}\label{eq:S5}
 \end{equation*}
-It vanishes off the total diagonal. In each causal patch the divergence acts on the factor containing $x$. Its contacts follow from the lower operator Ward identity, and contacts between the separated factors have empty support there. The degree of the differential polynomial acting on the total $\delta$ distribution in (S5) is at most $1+\omega_{(J,\mathbf{B})}$. The contact term has the same bound because its $\delta$ distribution adds four to the scaling degree, equal to the dimension of the current plus one.
+It vanishes off the total diagonal. In each causal patch the divergence acts on the factor containing $x$. Its contacts follow from the lower operator Ward identity, and contacts between the separated factors have empty support there. The degree of the differential polynomial acting on the total $\delta$ distribution in \eqref{eq:S5} is at most $1+\omega_{(J,\mathbf{B})}$. The contact term has the same bound because its $\delta$ distribution adds four to the scaling degree, equal to the dimension of the current plus one.
 
-We claim that the polynomial vanishes when the distinguished momentum is zero, with the other independent momenta arbitrary. Test the remaining variables against a compactly supported smooth function, with all its point projections in a compact set $K$. Choose a compactly supported temporal function $f$ equal to one on a slab containing $K$ in its interior. Choose a compactly supported spatial function $b$ equal to one on a neighborhood of the spatial projection of the causal past and future of $K$ within the time range of $\operatorname{supp}{f}$. Test (S5) in $x$ against $f(x^0)b(\vec{x})$. In the divergence term subtract the identically conserved distribution
+We claim that the polynomial vanishes when the distinguished momentum is zero, with the other independent momenta arbitrary. Test the remaining variables against a compactly supported smooth function, with all its point projections in a compact set $K$. Choose a compactly supported temporal function $f$ equal to one on a slab containing $K$ in its interior. Choose a compactly supported spatial function $b$ equal to one on a neighborhood of the spatial projection of the causal past and future of $K$ within the time range of $\operatorname{supp}{f}$. Test \eqref{eq:S5} in $x$ against $f(x^0)b(\vec{x})$. In the divergence term subtract the identically conserved distribution
 \begin{equation*}
 \mdmath{
  \omega\big(J^\mu(x)T_{n-1}(\mathbf{B})\big).
@@ -170,11 +170,11 @@ and conservation of the free current gives the same charge commutator at every t
 \end{equation*}
 as a distribution in the remaining points. Fourier transformation gives the claimed vanishing on the hyperplane of zero distinguished momentum.
 
-Now omit unit and basic arguments. Global charge conservation leaves equal numbers $r$ of $F$ and $\bar{F}$ arguments. Let $h$ count all currents, including the distinguished one. The remaining arguments are $\mathcal{L}$. As $\dim{F}=\dim{\bar{F}}=5/2$, the degree bound for (S5) is
+Now omit unit and basic arguments. Global charge conservation leaves equal numbers $r$ of $F$ and $\bar{F}$ arguments. Let $h$ count all currents, including the distinguished one. The remaining arguments are $\mathcal{L}$. As $\dim{F}=\dim{\bar{F}}=5/2$, the degree bound for \eqref{eq:S5} is
 \begin{equation*}
 \mdmath{
  5-h-3r .
-}\tag{S6}
+}\tag{S6}\label{eq:S6}
 \end{equation*}
 The neutral argument settled $r=0$. For $r\ge2$ the bound is negative. For $r=1$ and $h\ge2$ it is at most zero, and the integrated identity excludes a constant. Only $r=h=1$ remains. The polynomial is then of degree at most one and vanishes when the distinguished momentum is zero. It must be linear in that momentum with constant tensor coefficients, so
 \begin{equation*}
@@ -187,7 +187,7 @@ Subtract $C^\mu\Delta_n$ in $t_n(J^\mu,F,\bar{F},\mathcal{L},\ldots,\mathcal{L})
 
 \subsubsection[Ward identity with a basic argument]{Ward identity with a basic argument}\label{sec:scheme:ward-equation-with-a-basic-argument}
 \begin{lemma}
-The deletion rule (S3) implies the numerical Ward identity at order $n$ whenever one of the other arguments is a basic field, provided the lower Ward identities hold.
+The deletion rule \eqref{eq:S3} implies the numerical Ward identity at order $n$ whenever one of the other arguments is a basic field, provided the lower Ward identities hold.
 \end{lemma}
 
 \begin{proof}
@@ -214,7 +214,7 @@ Suppress the arity of $t$ and use $t(\mathbf{B};\partial_C B_j)$ to denote repla
  U(x)=t(\psi(x),\mathbf{B}),\qquad V(x)=t(\bar{\psi}(x),\mathbf{B}).
 }
 \end{equation*}
-By (S3),
+By \eqref{eq:S3},
 \begin{equation*}
 \mdmath{
  \begin{aligned}
@@ -223,11 +223,11 @@ By (S3),
  (\partial_\mu V(x))\gamma^\mu-imV(x)
  &=\sum_j\delta^4(x-x_j)t(\mathbf{B};\partial_{\psi} B_j).
  \end{aligned}
-}\tag{S7}
+}\tag{S7}\label{eq:S7}
 \end{equation*}
 The sign in the second equation uses $t_2(\bar{\psi}_a(x),\psi_b(y))=-S_{ba}(y-x)$. Only sub-polynomials without spacetime derivatives occur here.
 
-For $A_\mu(y)$, deletion produces no contraction with the current, and differentiation of any $B_j$ with respect to $A_\mu$ preserves its charge. The lower Ward identities then give the result. For $\psi(y)$, in addition to the contractions with the $B_j$, deletion gives the contraction $S(y-x)\gamma^\mu U(x)$ with $J^\mu(x)$. By the two propagator identities and (S7) its divergence is
+For $A_\mu(y)$, deletion produces no contraction with the current, and differentiation of any $B_j$ with respect to $A_\mu$ preserves its charge. The lower Ward identities then give the result. For $\psi(y)$, in addition to the contractions with the $B_j$, deletion gives the contraction $S(y-x)\gamma^\mu U(x)$ with $J^\mu(x)$. By the two propagator identities and \eqref{eq:S7} its divergence is
 \begin{equation*}
 \mdmath{
  -\delta^4(x-y)U(x)
@@ -244,16 +244,16 @@ For $\bar{\psi}(y)$ the contraction with the current is $V(x)\gamma^\mu S(x-y)$.
  +\sum_j\delta^4(x-x_j)t(\mathbf{B};\partial_{\psi} B_j)S(x_j-y).
 }
 \end{equation*}
-The other contractions have coefficient $-t(\mathbf{B};\partial_{\psi} B_j)S(x_j-y)$ and use $\mathbf{q}(\partial_{\psi} B_j)=\mathbf{q}(B_j)+1$ at the differentiated argument. Thus the displayed sum cancels their extra charge, leaving the original charge at each $x_j$ and contact $+1$ at $y$. All products with $\delta$ distributions here are tensor products in independent differences as in (S3). The unit gives no contact.
+The other contractions have coefficient $-t(\mathbf{B};\partial_{\psi} B_j)S(x_j-y)$ and use $\mathbf{q}(\partial_{\psi} B_j)=\mathbf{q}(B_j)+1$ at the differentiated argument. Thus the displayed sum cancels their extra charge, leaving the original charge at each $x_j$ and contact $+1$ at $y$. All products with $\delta$ distributions here are tensor products in independent differences as in \eqref{eq:S3}. The unit gives no contact.
 \end{proof}
 
 \subsubsection[From numerical to operator Ward identities]{From numerical to operator Ward identities}\label{sec:scheme:from-numerical-to-operator-ward-identities}
 \begin{lemma}
-The numerical Ward identities and the deletion rule imply A.10 for the products reconstructed by (S1).
+The numerical Ward identities and the deletion rule imply A.10 for the products reconstructed by \eqref{eq:S1}.
 \end{lemma}
 
 \begin{proof}
-Write $B_j^z=B_j(\phi+z)$ in (S1) for every argument other than the current, with $z$ now denoting the free fields in the normal symbol. Keep the even-source convention for $\mathbf{B}^z$. The translated current consists of four terms. The unshifted current uses the numerical Ward identity on each residual sub-polynomial. The divergence of $\bar{z}\gamma^\mu z$ vanishes by the free equations. For the two mixed terms use (S7), with $U,V$ now evaluated on $\mathbf{B}^z$. The free equations for $z,\bar{z}$ cancel the mass terms and give
+Write $B_j^z=B_j(\phi+z)$ in \eqref{eq:S1} for every argument other than the current, with $z$ now denoting the free fields in the normal symbol. Keep the even-source convention for $\mathbf{B}^z$. The translated current consists of four terms. The unshifted current uses the numerical Ward identity on each residual sub-polynomial. The divergence of $\bar{z}\gamma^\mu z$ vanishes by the free equations. For the two mixed terms use \eqref{eq:S7}, with $U,V$ now evaluated on $\mathbf{B}^z$. The free equations for $z,\bar{z}$ cancel the mass terms and give
 \begin{equation*}
 \mdmath{
  \begin{aligned}
@@ -261,9 +261,9 @@ Write $B_j^z=B_j(\phi+z)$ in (S1) for every argument other than the current, wit
  &\qquad=\sum_j\delta^4(x-x_j)\,
  t\big(\mathbf{B}^z\,;\,(\bar{z}\partial_{\bar{\psi}}-z\partial_{\psi})B_j^z\big).
  \end{aligned}
-}\tag{S8}
+}\tag{S8}\label{eq:S8}
 \end{equation*}
-Spinor indices are contracted. In the term from $V$, moving $z$ to the left of the odd differentiated expression produces the minus sign. At $x=x_j$ the residual charge and the complementary charge in (S8) together act on $B_j^z$ as
+Spinor indices are contracted. In the term from $V$, moving $z$ to the left of the odd differentiated expression produces the minus sign. At $x=x_j$ the residual charge and the complementary charge in \eqref{eq:S8} together act on $B_j^z$ as
 \begin{equation*}
 \mdmath{
  \big((\bar{\psi}+\bar{z})\partial_{\bar{\psi}}-(\psi+z)\partial_\psi\big)B_j^z
@@ -286,7 +286,7 @@ Inverting the time-ordered exponential gives the anti-time-ordered product
  \sum_{j=1}^n(-1)^{n+j}
  \sum_{(I_1,\ldots,I_j)}
  T(B_{I_1})\cdots T(B_{I_j}),
-}\tag{S9}
+}\tag{S9}\label{eq:S9}
 \end{equation*}
 where the inner sum runs over ordered partitions into nonempty blocks with the Koszul sign of the corresponding permutation. Equivalently, take every source even. This product obeys reversed causal order and a second inversion gives back $T$. We check the effect of inversion on the constraints already imposed.
 
@@ -296,7 +296,7 @@ where the inner sum runs over ordered partitions into nonempty blocks with the K
  \bar{P}=W+W^{\mathrm{op}}-P ,
 }
 \end{equation*}
-where $W,W^{\mathrm{op}}$ are the two orderings of the free contraction, with the graded interchange sign included in the second. To see this, fix an ordered partition of the remaining labels into $j$ blocks and a contraction target in block $l$. Inserting the basic field in block $l$ gives $-P$ relative to the weight for the remaining labels in (S9). Inserting it into any other existing block gives minus the corresponding cross contraction. Inserting it as a singleton in a gap gives plus that contraction. Before the target there are $l$ gaps and $l-1$ other blocks, and after the target there are $j-l+1$ gaps and $j-l$ other blocks. This leaves one copy of each Wightman ordering. By the graded product rule, the remaining factors reconstruct the lower $\bar{T}$ with the target differentiated. The same count applies after differentiating the propagators. Free adjunction with reversal, or time reflection, carries these anti-time-ordered propagators back to the chronological ones.
+where $W,W^{\mathrm{op}}$ are the two orderings of the free contraction, with the graded interchange sign included in the second. To see this, fix an ordered partition of the remaining labels into $j$ blocks and a contraction target in block $l$. Inserting the basic field in block $l$ gives $-P$ relative to the weight for the remaining labels in \eqref{eq:S9}. Inserting it into any other existing block gives minus the corresponding cross contraction. Inserting it as a singleton in a gap gives plus that contraction. Before the target there are $l$ gaps and $l-1$ other blocks, and after the target there are $j-l+1$ gaps and $j-l$ other blocks. This leaves one copy of each Wightman ordering. By the graded product rule, the remaining factors reconstruct the lower $\bar{T}$ with the target differentiated. The same count applies after differentiating the propagators. Free adjunction with reversal, or time reflection, carries these anti-time-ordered propagators back to the chronological ones.
 
 \emph{Ward identity.} Its right side acquires a minus sign for $\bar{T}$, as in \cite[after (3.12)]{ward}. To check it, write $S_{\mathrm{src}}$ for the formal time-ordered exponential with independent sources, $\partial_{J^\mu(x)}$ for insertion by source differentiation and $\mathfrak{q}_x$ for the source derivation multiplying each insertion at $x_j$ by $\mathbf{q}(B_j)\delta^4(x-x_j)$ and summing over $j$. For either derivation the inverse rule is $\delta S_{\mathrm{src}}^{-1}=-S_{\mathrm{src}}^{-1}(\delta S_{\mathrm{src}})S_{\mathrm{src}}^{-1}$. Thus A.10 gives
 \begin{equation*}
@@ -309,34 +309,34 @@ where $W,W^{\mathrm{op}}$ are the two orderings of the free contraction, with th
 \end{equation*}
 The insertion coefficient is $i$ for $S_{\mathrm{src}}$ and $-i$ for $S_{\mathrm{src}}^{-1}$, which proves the sign change. Reversal with adjunction changes the charges to their negatives, restoring A.10. Under time reversal $J^0$ is even and $\vec{J}$ odd, so the divergence changes sign while the electric charge is unchanged. This also restores A.10.
 
-\emph{Neutral normalization.} The connected anti-time-ordered vacuum coefficient equals $(-1)^{n+1}$ times its chronological counterpart plus proper connected cuts. Indeed, in the coefficient of $S_{\mathrm{src}}S_{\mathrm{src}}^{-1}=1$ the two unmixed terms carry factors $i^n$ and $(-i)^n$. Resolve both sides of each cut into cumulants and retain the component of one distinguished label. Summing the components on its complement gives the corresponding vacuum coefficient of $S_{\mathrm{src}}S_{\mathrm{src}}^{-1}$, which vanishes for any nonempty complement. This leaves just the two connected unmixed terms and proper connected cuts. By (S4) none of the cuts can reintroduce a term of degree at most $4-h$. Adjunction and time reflection preserve the vanishing of these coefficients.
+\emph{Neutral normalization.} The connected anti-time-ordered vacuum coefficient equals $(-1)^{n+1}$ times its chronological counterpart plus proper connected cuts. Indeed, in the coefficient of $S_{\mathrm{src}}S_{\mathrm{src}}^{-1}=1$ the two unmixed terms carry factors $i^n$ and $(-i)^n$. Resolve both sides of each cut into cumulants and retain the component of one distinguished label. Summing the components on its complement gives the corresponding vacuum coefficient of $S_{\mathrm{src}}S_{\mathrm{src}}^{-1}$, which vanishes for any nonempty complement. This leaves just the two connected unmixed terms and proper connected cuts. By \eqref{eq:S4} none of the cuts can reintroduce a term of degree at most $4-h$. Adjunction and time reflection preserve the vanishing of these coefficients.
 
-Finally consider the map sending $T_n(\mathbf{B})$ to $\bar{T}_n(B_n^*,\ldots,B_1^*)^*$, with each point attached to its argument. This is a real-affine involution at fixed lower orders. Average the family with its image to impose A.7. For time reversal apply the antiunitary free time reversal to $\bar{T}$ at the reflected points with the correspondingly transformed arguments. Average with this map to impose the remaining symmetry of A.8. It preserves A.7 since free time reversal commutes with adjunction and both operations commute with inversion of the family. For reversed adjunction the order of the blocks in (S9) is reversed as well, which permutes the ordered partitions. The coefficients in (S9) are real. The two maps square to the identity on the covariant family, since any central fermion-parity sign on spinors is absorbed by global charge covariance. Conjugation by time reversal preserves the other covariance conditions. Products obey (S1) and free transformations preserve normal ordering, so both averages retain the Wick expansion on the full algebra. The preceding checks show that all previously imposed conditions survive.
+Finally consider the map sending $T_n(\mathbf{B})$ to $\bar{T}_n(B_n^*,\ldots,B_1^*)^*$, with each point attached to its argument. This is a real-affine involution at fixed lower orders. Average the family with its image to impose A.7. For time reversal apply the antiunitary free time reversal to $\bar{T}$ at the reflected points with the correspondingly transformed arguments. Average with this map to impose the remaining symmetry of A.8. It preserves A.7 since free time reversal commutes with adjunction and both operations commute with inversion of the family. For reversed adjunction the order of the blocks in \eqref{eq:S9} is reversed as well, which permutes the ordered partitions. The coefficients in \eqref{eq:S9} are real. The two maps square to the identity on the covariant family, since any central fermion-parity sign on spinors is absorbed by global charge covariance. Conjugation by time reversal preserves the other covariance conditions. Products obey \eqref{eq:S1} and free transformations preserve normal ordering, so both averages retain the Wick expansion on the full algebra. The preceding checks show that all previously imposed conditions survive.
 \end{proof}
 
 \subsection[Real mass counterterm]{The real mass counterterm}\label{sec:scheme:the-real-mass-slot}
 \begin{proof}[Completion of the simultaneous normalization theorem]
-At order $n$ we now have all ten axioms and the neutral normalization, together with the mass conditions at the lower orders. Apply the annular argument of Section~\ref{sec:line} through the discussion of (L7). Away from the total diagonal it uses only the fixed lower products. At zero transfer the unscaled one-charge coefficient without a marked current is $O(L^{-1})$ on relative annuli of radius $L$. Its tails are therefore summable on dyadic annuli, and the exhaustion in (L7) has a finite limit independent of the cutoff shape.
+At order $n$ we now have all ten axioms and the neutral normalization, together with the mass conditions at the lower orders. Apply the annular argument of Section~\ref{sec:line} through the discussion of \eqref{eq:L7}. Away from the total diagonal it uses only the fixed lower products. At zero transfer the unscaled one-charge coefficient without a marked current is $O(L^{-1})$ on relative annuli of radius $L$. Its tails are therefore summable on dyadic annuli, and the exhaustion in \eqref{eq:L7} has a finite limit independent of the cutoff shape.
 
-Before dividing by the two external energy factors of (L1), this limit is an imaginary scalar times the spin identity, independent of $P$ and equal for electrons and positrons. Indeed a boost may be absorbed into the choice of cutoff shape. Rotations at rest give a scalar and charge conjugation identifies the two species. Its Hermitian part vanishes by A.7 at this order and the $O(L^{-1})$ bound on proper cuts of lower products. This is the reason for imposing unitarity before the final mass choice.
+Before dividing by the two external energy factors of \eqref{eq:L1}, this limit is an imaginary scalar times the spin identity, independent of $P$ and equal for electrons and positrons. Indeed a boost may be absorbed into the choice of cutoff shape. Rotations at rest give a scalar and charge conjugation identifies the two species. Its Hermitian part vanishes by A.7 at this order and the $O(L^{-1})$ bound on proper cuts of lower products. This is the reason for imposing unitarity before the final mass choice.
 
 For $n\ge2$ change the numerical coefficient in the indicated argument order by
 \begin{equation*}
 \mdmath{
  \delta t_n(F_a,\bar{F}_b,\mathcal{L},\ldots,\mathcal{L})
  =\frac{i^{1-n}c}{n(n-1)}\,\delta_{ab}\,\Delta_n,\qquad c\in\mathbb{R}.
-}\tag{S10}
+}\tag{S10}\label{eq:S10}
 \end{equation*}
-Extend by graded permutation and the equivariant complements constructed above. The allowed degree in (S2) is one. The constant matrix in (S10) is the invariant pairing between the spinor and its dual. For $n$ interaction arguments, each of the $n(n-1)$ ordered choices of distinct arguments in (S1) supplies the pair of terms $\bar{z}_a F_a$ and $\bar{F}_b z_b$. All have the same sign since the whole arguments are even and the extraction sign has been included. Thus
+Extend by graded permutation and the equivariant complements constructed above. The allowed degree in \eqref{eq:S2} is one. The constant matrix in \eqref{eq:S10} is the invariant pairing between the spinor and its dual. For $n$ interaction arguments, each of the $n(n-1)$ ordered choices of distinct arguments in \eqref{eq:S1} supplies the pair of terms $\bar{z}_a F_a$ and $\bar{F}_b z_b$. All have the same sign since the whole arguments are even and the extraction sign has been included. Thus
 \begin{equation*}
 \mdmath{
  \delta\big(i^n T_n(\mathcal{L},\ldots,\mathcal{L})\big)
  =ic\,{:}\bar{\psi}\psi{:}\,\Delta_n .
-}\tag{S11}
+}\tag{S11}\label{eq:S11}
 \end{equation*}
-The scalar field on the right is evaluated at the common point. No subtraction of disconnected parts contains the new coefficient. Its contribution to the undivided matrix element in (L1) is $2imc\,\mathbf{1}$ on both shells, by $\bar{u}u=2m$ for the electron and $-\bar{v}v=2m$ for the positron. Hence if the unadjusted scalar is $i\kappa$ with $\kappa\in\mathbb{R}$, the single choice $c=-\kappa/(2m)$ imposes (L7) independently of momentum and spin.
+The scalar field on the right is evaluated at the common point. No subtraction of disconnected parts contains the new coefficient. Its contribution to the undivided matrix element in \eqref{eq:L1} is $2imc\,\mathbf{1}$ on both shells, by $\bar{u}u=2m$ for the electron and $-\bar{v}v=2m$ for the positron. Hence if the unadjusted scalar is $i\kappa$ with $\kappa\in\mathbb{R}$, the single choice $c=-\kappa/(2m)$ imposes \eqref{eq:L7} independently of momentum and spin.
 
-The change preserves all lower products, (S3) at order $n$ and every numerical coefficient formed from $J$ and $\mathcal{L}$ alone. In A.10 at this order the distinguished current has no sub-polynomial equal to $F,\bar{F}$ or $\mathcal{L}$, so the left side cannot contain (S10). The right side uses only lower products. For arbitrary arguments we may apply the homogeneous symmetry projections to the difference. On the tuple of $n$ interactions put $D=i^n\delta T_n$. Since the coefficient of the single block in (S9) is $(-1)^{n+1}$, the two reflected changes are $-D^*$ and $-\Theta D\Theta^{-1}$ at the correspondingly reflected points, with $\Theta$ the free antiunitary time reversal. Both fix (S11), whose coefficient is imaginary and whose scalar is Hermitian and even under time reversal. Charge conjugation and parity also fix that scalar. Thus these projections give an admissible correction on the whole algebra with (S11) unchanged.
+The change preserves all lower products, \eqref{eq:S3} at order $n$ and every numerical coefficient formed from $J$ and $\mathcal{L}$ alone. In A.10 at this order the distinguished current has no sub-polynomial equal to $F,\bar{F}$ or $\mathcal{L}$, so the left side cannot contain \eqref{eq:S10}. The right side uses only lower products. For arbitrary arguments we may apply the homogeneous symmetry projections to the difference. On the tuple of $n$ interactions put $D=i^n\delta T_n$. Since the coefficient of the single block in \eqref{eq:S9} is $(-1)^{n+1}$, the two reflected changes are $-D^*$ and $-\Theta D\Theta^{-1}$ at the correspondingly reflected points, with $\Theta$ the free antiunitary time reversal. Both fix \eqref{eq:S11}, whose coefficient is imaginary and whose scalar is Hermitian and even under time reversal. Charge conjugation and parity also fix that scalar. Thus these projections give an admissible correction on the whole algebra with \eqref{eq:S11} unchanged.
 
 We now track the change in the Ward identity at order $n+1$. Write $\lambda=i^{1-n}c/[n(n-1)]$. For the numerical pair $F,\bar{F}$ the change in the Ward contact is proportional to
 \begin{equation*}
@@ -344,34 +344,34 @@ We now track the change in the Ward identity at order $n+1$. Write $\lambda=i^{1
  \big(-\delta^4(x-x_F)+\delta^4(x-x_{\bar{F}})\big)\Delta_n=0.
 }
 \end{equation*}
-This cancellation is specific to the paired numerical arguments. To see what happens for the operator identity, take $F_a(x_1)$ and $n-1$ interaction arguments. The extraction of a single $\psi$ from an interaction in (S1) moves it past the odd residual $F_a$. The resulting sign cancels the minus sign in $\partial_\psi\mathcal{L}=-\bar{F}$. Each of the $n-1$ choices therefore contributes the same term, and
+This cancellation is specific to the paired numerical arguments. To see what happens for the operator identity, take $F_a(x_1)$ and $n-1$ interaction arguments. The extraction of a single $\psi$ from an interaction in \eqref{eq:S1} moves it past the odd residual $F_a$. The resulting sign cancels the minus sign in $\partial_\psi\mathcal{L}=-\bar{F}$. Each of the $n-1$ choices therefore contributes the same term, and
 \begin{equation*}
 \mdmath{
  \delta T_n\big(F_a(x_1),\mathcal{L}(x_2),\ldots,\mathcal{L}(x_n)\big)
  =(n-1)\lambda\,{:}\psi_a(x_1){:}\,\Delta_n .
 }
 \end{equation*}
-These coefficients persist under the symmetry projections. In fact $\bar{F}=F^*\gamma^0$, so reversed adjunction returns the same spinor pairing by $(\gamma^0)^2=\mathbf{1}$. Under parity and time reversal the spinor and its dual carry mutually inverse matrices in the pairing. Charge conjugation exchanges them, with its relative minus sign canceled by the graded interchange. Thus both antilinear involutions act on the coefficient in (S10) by $\lambda\mapsto(-1)^{n+1}\overline{\lambda}=\lambda$. At order $n+1$ the change on the right side of the full operator Ward identity for this example is in general nonzero. It equals
+These coefficients persist under the symmetry projections. In fact $\bar{F}=F^*\gamma^0$, so reversed adjunction returns the same spinor pairing by $(\gamma^0)^2=\mathbf{1}$. Under parity and time reversal the spinor and its dual carry mutually inverse matrices in the pairing. Charge conjugation exchanges them, with its relative minus sign canceled by the graded interchange. Thus both antilinear involutions act on the coefficient in \eqref{eq:S10} by $\lambda\mapsto(-1)^{n+1}\overline{\lambda}=\lambda$. At order $n+1$ the change on the right side of the full operator Ward identity for this example is in general nonzero. It equals
 \begin{equation*}
 \mdmath{
  -(n-1)\lambda\,\delta^4(x-x_1)\,{:}\psi_a(x_1){:}\,\Delta_n .
 }
 \end{equation*}
-To see the same term on the left, use an auxiliary odd constant $\xi$ and take $\mathbf{B}=(\xi F_a(x_1),\mathcal{L}(x_2),\ldots,\mathcal{L}(x_n))$ in (S7). In the variation of $V_b(x)$ induced by (S10), deletion of $\bar{\psi}_b(x)$ in (S3) pairs it with a $\psi$ in one of the $n-1$ interactions. Pairing with the first argument would leave a basic photon argument, whose order-$n$ coefficient is unchanged. The two minus signs in $-S_{db}(x_j-x)$ and $\partial_{\psi_d}\mathcal{L}=-\bar{F}_d$ cancel, giving
+To see the same term on the left, use an auxiliary odd constant $\xi$ and take $\mathbf{B}=(\xi F_a(x_1),\mathcal{L}(x_2),\ldots,\mathcal{L}(x_n))$ in \eqref{eq:S7}. In the variation of $V_b(x)$ induced by \eqref{eq:S10}, deletion of $\bar{\psi}_b(x)$ in \eqref{eq:S3} pairs it with a $\psi$ in one of the $n-1$ interactions. Pairing with the first argument would leave a basic photon argument, whose order-$n$ coefficient is unchanged. The two minus signs in $-S_{db}(x_j-x)$ and $\partial_{\psi_d}\mathcal{L}=-\bar{F}_d$ cancel, giving
 \begin{equation*}
 \mdmath{
  \delta V_b(x)=\xi\lambda\sum_{j=2}^n S_{ab}(x_j-x)\Delta_n
  =(n-1)\xi\lambda S_{ab}(x_1-x)\Delta_n .
 }
 \end{equation*}
-Here $U$ vanishes by charge conservation. Taking the divergence of $\delta V(x)\gamma^\mu z(x)$ in (S8) gives the charge $-1$ of the complementary $\psi$ at $x_j$, with $x_j=x_1$ on $\Delta_n$. Indeed the derivative of the propagator contributes the negative $\delta$ distribution in the second propagator identity, and the free Dirac equation for $z$ cancels the mass term. Comparing the coefficient of $\xi$ and taking the normal product reproduces the displayed contact even though the two residual charges cancel. The next Ward step, including the local current correction, uses this updated lower coefficient.
+Here $U$ vanishes by charge conservation. Taking the divergence of $\delta V(x)\gamma^\mu z(x)$ in \eqref{eq:S8} gives the charge $-1$ of the complementary $\psi$ at $x_j$, with $x_j=x_1$ on $\Delta_n$. Indeed the derivative of the propagator contributes the negative $\delta$ distribution in the second propagator identity, and the free Dirac equation for $z$ cancels the mass term. Comparing the coefficient of $\xi$ and taking the normal product reproduces the displayed contact even though the two residual charges cancel. The next Ward step, including the local current correction, uses this updated lower coefficient.
 
-Finish the order-$n$ proof of (L3) using (L8) in Section~\ref{sec:line}, and apply the isotropic argument for (U7) in Section~\ref{sec:neutral}. The induction hypotheses for order $n+1$ now hold. This constructs a single compatible family at all orders.
+Finish the order-$n$ proof of \eqref{eq:L3} using \eqref{eq:L8} in Section~\ref{sec:line}, and apply the isotropic argument for \eqref{eq:U7} in Section~\ref{sec:neutral}. The induction hypotheses for order $n+1$ now hold. This constructs a single compatible family at all orders.
 \end{proof}
 
 \subsection[Extraction at separated points]{A check of the extraction sign at separated points}\label{sec:scheme:check-on-the-extraction-convention}
 \begin{remark}[Two even bilinears]
-The sentence on even arguments after (2.3) in \cite[p.~10]{weak} cannot be used to suppress all extraction signs when left derivatives are evaluated separately in each argument. A test of A.1 and A.4 at spacelike separation already distinguishes that prescription from (S1).
+The sentence on even arguments after (2.3) in \cite[p.~10]{weak} cannot be used to suppress all extraction signs when left derivatives are evaluated separately in each argument. A test of A.1 and A.4 at spacelike separation already distinguishes that prescription from \eqref{eq:S1}.
 
 In the standard Dirac basis take $B_1=\bar{\psi}_1\psi_2$ and $B_2=\bar{\psi}_2\psi_1$, with subscripts now denoting spinor components. At spacelike separated points $x,y$, A.1 and A.4 prescribe the ordinary product of the two normal products. Contracting the adjacent pair $\psi_2(x),\bar{\psi}_2(y)$ gives
 \begin{equation*}

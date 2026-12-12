@@ -38,7 +38,7 @@ For $j=2$, in the rest frame, the spatial $\delta$ distribution sets the two thr
 =\frac{(P^2)^{j-2}}{4}\int_0^1 z(1-z)^{j-3}\,dz .
 }
 \end{equation*}
-Below, $\delta$ notation for fibers refers to this disintegration or to the explicit coarea calculation in the proof of (F13).
+Below, $\delta$ notation for fibers refers to this disintegration or to the explicit coarea calculation in the proof of \eqref{eq:F13}.
 
 Define the weights
 \begin{equation*}
@@ -49,13 +49,13 @@ s^4 & j=0,\\
 s(P^0+s) & j=1,\\
 1 & j\ge2.
 \end{cases}
-}\tag{F1}
+}\tag{F1}\label{eq:F1}
 \end{equation*}
 The shell estimate $\mu\{|k-p|\le Cs\}\lesssim s^3/(|p|+s)$ holds for any four-vector $p$, including when the intersection is empty. On this ball $k^0+s\lesssim |p|+s$. Consequently the $j=1$ weight, the atom for $j=0$, and four-dimensional volume for $j\ge2$ all give the same window estimate
 \begin{equation*}
 \mdmath{
 \int \mathbf{1}_{s}(P-Q)D_j(Q;s)\,d\nu_j(Q)\lesssim s^4.
-}\tag{F2}
+}\tag{F2}\label{eq:F2}
 \end{equation*}
 
 \subsection[Kernel and induction hypothesis]{Kernel and induction hypothesis}\label{sec:photon-norm:kernel-and-induction-hypothesis}
@@ -64,7 +64,7 @@ For a block $a\to b$ with $h=a+b$ physical photon ends let $M_s$ be a nonnegativ
 \mdmath{
 K_s=s^{-4}\mathbf{1}_{s}(Q-P)M_s,\qquad
 P=\sum_{\mathrm{in}} k_i,\quad Q=\sum_{\mathrm{out}} k_i .
-}\tag{F3}
+}\tag{F3}\label{eq:F3}
 \end{equation*}
 Here $M_s$ bounds the numerical distribution tested at width $s$ in all independent relative momentum arguments. Thus a normalized test in $d$ such real coordinates has the form $s^{-d}\phi((q-z)/s)$, where $\phi$ has fixed compact support in the rescaled variables and $\|\phi\|_{C^J}\le1$ for a sufficiently large finite $J$. The centers at all but one vertex are the signed momenta of their photon legs or zero. Conservation fixes the remaining argument within $O(s)$ of its physical center. One can take a supremum over the test ball and sum over the finitely many components in a basis adapted to the contraction below. A countable dense set of tests on a slightly larger compact set suffices for measurability.
 
@@ -75,18 +75,18 @@ For lower-order factors with $a,b\ge2$ assume the uniform estimate on these posi
 \mdmath{
 \big\|K_s(Q,P)\big\|_{\mathcal{H}_{a}(P)\to\mathcal{H}_{b}(Q)}
 \lesssim s^{-4}\mathbf{1}_{s}(Q-P).
-}\tag{F4}
+}\tag{F4}\label{eq:F4}
 \end{equation*}
 The notation $K_s(Q,P)$ keeps all internal fiber variables implicit. The enlargement and the supremum over tests precede the operator norm. For a joint test on independent groups of variables one increases the finite derivative order at the parent. Indeed, apply one functional, passing derivatives in the remaining variables to the test, and only then bound the resulting seminorm before applying the next functional. This yields the product of the individual bounds times a single joint seminorm. No derivative acts on an envelope, an external packet or a crossing momentum.
 
-For the remaining channels with $a+b\ge2$ and $a+b$ even, we will prove the following extension of (F4)
+For the remaining channels with $a+b\ge2$ and $a+b$ even, we will prove the following extension of \eqref{eq:F4}
 \begin{equation*}
 \mdmath{
 \big\|K_s(Q,P)\big\|_{\mathcal{H}_{a}(P)\to\mathcal{H}_{b}(Q)}
 \lesssim s^{-4}\mathbf{1}_{s}(Q-P)\sqrt{D_a(P;s)D_b(Q;s)} .
-}\tag{F5}
+}\tag{F5}\label{eq:F5}
 \end{equation*}
-For $a,b\ge2$ this is (F4). To pass to the ordinary product-$L^2$ operator, let $L(Q,P)$ be the norm on the left and put $W_j(P)=\sqrt{D_j(P;s)}$. By (F2),
+For $a,b\ge2$ this is \eqref{eq:F4}. To pass to the ordinary product-$L^2$ operator, let $L(Q,P)$ be the norm on the left and put $W_j(P)=\sqrt{D_j(P;s)}$. By \eqref{eq:F2},
 \begin{equation*}
 \mdmath{
 \int L(Q,P)W_a(P)\,d\nu_a(P)\lesssim W_b(Q),\qquad
@@ -97,34 +97,34 @@ Applying the weighted Schur test to the fiber norms gives the ordinary $L^2$ bou
 
 Consider two time-ordered layers. Each active factor meets at least one of the $r\ge1$ crossing photons. An early factor receives exterior inputs and emits exterior outputs and crossing photons. A late factor receives crossing photons and possibly exterior inputs and emits exterior outputs. All crossing momenta are future directed. Transmit unchanged the photons that are spectators of one layer. We require the assembled term to be connected and the cut to contain only photons. Write $m_1,m_2$ for the exterior input and output counts, with $m_1+m_2\ge4$. Odd port counts vanish by charge conjugation.
 
-For $c$ connected factors use their internal relative momenta and $c-1$ of their totals as independent coordinates, as in the \hyperref[sec:neutral:causal-representation-of-the-connected-kernel]{cut representation}. Evaluating the $c-1$ remaining component $\delta$ distributions on a normalized test at width $s$ costs $s^{-4(c-1)}$ and confines every component discrepancy to $O(s)$. Including the one common $s^{-4}$ in (F3) gives exactly $\prod_{i=1}^{c}s^{-4}$. This explains why the cut can be bounded by composing kernels of the form (F3) after the metric and Ward contractions below.
+For $c$ connected factors use their internal relative momenta and $c-1$ of their totals as independent coordinates, as in the \hyperref[sec:neutral:causal-representation-of-the-connected-kernel]{cut representation}. Evaluating the $c-1$ remaining component $\delta$ distributions on a normalized test at width $s$ costs $s^{-4(c-1)}$ and confines every component discrepancy to $O(s)$. Including the one common $s^{-4}$ in \eqref{eq:F3} gives exactly $\prod_{i=1}^{c}s^{-4}$. This explains why the cut can be bounded by composing kernels of the form \eqref{eq:F3} after the metric and Ward contractions below.
 
 On an annulus of relative positions away from coincidence the cuts can be obtained by a finite smooth partition on the unit sphere of those positions, followed by causal factorization into two time-ordered products. Expand each side into cumulants and keep the connected Wick graphs. The rescaled partitions and the derivatives of the normalized tests enter only through finite seminorms.
 
 \begin{lemma}[Photon cut at two widths]
-Assume (F4) for the enlarged envelopes of all strictly lower factors in this cut with at least two photons on each side. Use the complete neutral kernels for the contractions and the estimates of \hyperref[sec:neutral:main-estimate]{the neutral scaling argument} at the terminal steps. Then the contracted cut admits a nonnegative kernel $\mathcal{K}_s$ with the common normalization of (F3) such that
+Assume \eqref{eq:F4} for the enlarged envelopes of all strictly lower factors in this cut with at least two photons on each side. Use the complete neutral kernels for the contractions and the estimates of \hyperref[sec:neutral:main-estimate]{the neutral scaling argument} at the terminal steps. Then the contracted cut admits a nonnegative kernel $\mathcal{K}_s$ with the common normalization of \eqref{eq:F3} such that
 \begin{equation*}
 \mdmath{
 \boxed{
 \left\|(s/t)^4\mathbf{1}_{t}(Q-P)\mathcal{K}_s(Q,P)\right\|_{\mathcal{H}_{m_1}(P)\to\mathcal{H}_{m_2}(Q)}
 \lesssim t^{-4}\mathbf{1}_{t}(Q-P)\sqrt{D_{m_1}(P;t)D_{m_2}(Q;t)} .
 }
-}\tag{F6}
+}\tag{F6}\label{eq:F6}
 \end{equation*}
 Near the light cone the bound may instead be applied to the complete neutral coefficient with its relative test. In a recursive expansion the assertion applies to the branches controlled by the stated lower bounds. Branches containing a massive cut are retained separately.
 \end{lemma}
-For $m_1,m_2\ge2$ both weights equal one, so it suffices to prove (F4) at width $s$ for the assembled kernel. We first establish the estimates for an individual transition and for one entire layer. No bound on a charged factor is used.
+For $m_1,m_2\ge2$ both weights equal one, so it suffices to prove \eqref{eq:F4} at width $s$ for the assembled kernel. We first establish the estimates for an individual transition and for one entire layer. No bound on a charged factor is used.
 
 \subsection[Single-photon and soft transitions]{Single-photon and soft transitions}\label{sec:photon-norm:singleton-and-soft-transition}
 \begin{lemma}[Gain at one end of a cut photon]
-Suppose one side of a transition is empty or consists of one photon. The positive scalar bounds below satisfy (F5). If the side is empty there is an additional factor $\sqrt{s}$. In a single-photon transition the same gain holds when the scalar bound includes the factor $g_s(w)$ defined below on one selected leg $w$.
+Suppose one side of a transition is empty or consists of one photon. The positive scalar bounds below satisfy \eqref{eq:F5}. If the side is empty there is an additional factor $\sqrt{s}$. In a single-photon transition the same gain holds when the scalar bound includes the factor $g_s(w)$ defined below on one selected leg $w$.
 \end{lemma}
 \begin{proof}
 Let one side consist of a single photon $p$ and the other of $l$ photons. Put $E=p^0+s$ and $h=l+1$. Every energy is $O(E)$. When $p^0\gg s$, choose the axis along $\vec{p}$. Positivity and the total window bound each $k^-=(k^0-k^\parallel)/\sqrt{2}$ on the other side by $O(s)$. The shell equation gives $|k^\perp|\lesssim\sqrt{Es}$. With $R\asymp E$, \hyperref[sec:neutral:main-estimate]{the neutral estimate (U2)} bounds the reduced coefficient by
 \begin{equation*}
 \mdmath{
 H_h(E,s)=E^{\,2+h/2}s^{\,2-h/2}.
-}\tag{F7}
+}\tag{F7}\label{eq:F7}
 \end{equation*}
 Indeed the boosted bound is $(Es)^2$ and the inverse boost costs at most $\sqrt{E/s}$ per index. For $p^0\lesssim s$ the \hyperref[sec:neutral:isotropic-induction]{isotropic estimate (U7)} gives at least the same bound. For $E>1$ we retain the allowed polynomial losses.
 
@@ -138,7 +138,7 @@ For $w^0\gg s$, the bound $w^-\lesssim s$ places the direction of $w$ within ang
 \begin{equation*}
 \mdmath{
 H_h,\qquad H_h g_s(w),\qquad H_h g_s(w)^2.
-}\tag{F8}
+}\tag{F8}\label{eq:F8}
 \end{equation*}
 For $w^0\lesssim s$ this follows from the worst bound since $g_s(w)$ is bounded below.
 
@@ -149,24 +149,24 @@ Suppose the selected edge $w$ meets an arbitrary complete neutral block at its o
 =\mp\frac{s}{w^0}Z^\mu T_{\mu\ldots}.
 }
 \end{equation*}
-On the normalized test support $Z$ and its required derivatives are uniformly bounded, even for the dependent momentum. Move $Z^\mu$ to the test. Thus the leading direction in (F8) pairs with a component bounded by $C g_s(w)^2$ times the scalar envelope of the other block. Apply this identity to the full lower kernel before further localization in the relative variables. The transverse and opposite null terms already carry at least one $g_s(w)$. The contraction therefore supplies one $g_s(w)$ to the single-photon transition. At $w^0\lesssim s$ no division by $w^0$ is needed.
+On the normalized test support $Z$ and its required derivatives are uniformly bounded, even for the dependent momentum. Move $Z^\mu$ to the test. Thus the leading direction in \eqref{eq:F8} pairs with a component bounded by $C g_s(w)^2$ times the scalar envelope of the other block. Apply this identity to the full lower kernel before further localization in the relative variables. The transverse and opposite null terms already carry at least one $g_s(w)$. The contraction therefore supplies one $g_s(w)$ to the single-photon transition. At $w^0\lesssim s$ no division by $w^0$ is needed.
 
-When both ends are single-photon transitions, the metric pairs opposite null directions or two transverse directions. Equation (F8) at both ends gives $g_s(w)^2$ directly, so we can assign one factor to each end without invoking Ward. For a joint test, form the indicated linear combinations first and then apply the tensor product seminorm estimate. We will need at most one crossing edge per cut for this purpose.
+When both ends are single-photon transitions, the metric pairs opposite null directions or two transverse directions. Equation \eqref{eq:F8} at both ends gives $g_s(w)^2$ directly, so we can assign one factor to each end without invoking Ward. For a joint test, form the indicated linear combinations first and then apply the tensor product seminorm estimate. We will need at most one crossing edge per cut for this purpose.
 
 It remains to pass from the scalar bounds to the fiber norm. For $l\ge3$ the many-photon total $Z$ differs from $p$ by $O(s)$, so $Z^2\lesssim Es$ and the fiber volume is $O((Es)^{l-2})$. By Cauchy--Schwarz the reduced norm is bounded by the scalar estimate times the square root of this volume. We obtain
 \begin{equation*}
 \mdmath{
 H_{l+1}(E,s)(Es)^{(l-2)/2}=E^{l+1}\sqrt{sE}.
-}\tag{F9}
+}\tag{F9}\label{eq:F9}
 \end{equation*}
-This proves (F5) since $\sqrt{D_1(p;s)}=\sqrt{sE}$. When $l=1$ both energies plus $s$ are comparable to $E$. Dividing $H_2=E^3s$ by the product of the two square-root weights leaves $O(E^2)$.
+This proves \eqref{eq:F5} since $\sqrt{D_1(p;s)}=\sqrt{sE}$. When $l=1$ both energies plus $s$ are comparable to $E$. Dividing $H_2=E^3s$ by the product of the two square-root weights leaves $O(E^2)$.
 
 If $w$ is on a single-photon side then $g_s(w)\lesssim\sqrt{s/E}$. If $w$ is one of the $l\ge3$ photons, the squared norm involves the estimate
 \begin{equation*}
 \mdmath{
 \int g_s(w)^2\,d\Phi_l(Z)
 \lesssim_{l}\frac{s}{s+Z^0}\big(1+\log(1+Z^0/s)\big)\int d\Phi_l(Z).
-}\tag{F10}
+}\tag{F10}\label{eq:F10}
 \end{equation*}
 Indeed, in the rest frame of $Z$ put $z=2Z\cdot w/Z^2$. Integrating out the other $l-1$ photons as in the volume calculation gives a probability density proportional to $z(1-z)^{l-3}\,dz\,d\omega$ for $0<z<1$. In the original frame $w^0=(Z^0/2)z(1+v\cos\theta)$ with $0\le v<1$. Put $A=Z^0 z/2$. For $v\le1/2$ the angular average of $g_s(w)^2$ is $O(s/(s+A))$. For $v>1/2$ it is
 \begin{equation*}
@@ -175,9 +175,9 @@ Indeed, in the rest frame of $Z$ put $z=2Z\cdot w/Z^2$. Integrating out the othe
 \lesssim\frac{s}{s+A}\big(1+\log(1+Z^0/s)\big).
 }
 \end{equation*}
-The factor $z$ in the probability density makes the remaining estimate uniform down to zero longitudinal fraction since $z/(s+A)\le2/(s+Z^0)$. This proves (F10). On taking square roots, $s+Z^0\asymp E$ gives the factor $\sqrt{s/E}$ up to logarithms. In (F9) the power $E^{l+1}$ absorbs $E^{-1/2}$, as does $E^2$ when $l=1$. Both powers in this cancellation use the energy of the same transition. Substituting the larger parent energy in the denominator of (F10) could underestimate the angular average for a soft child. We obtain the extra $\sqrt{s}$ in (F5) uniformly in the division of energy among the blocks.
+The factor $z$ in the probability density makes the remaining estimate uniform down to zero longitudinal fraction since $z/(s+A)\le2/(s+Z^0)$. This proves \eqref{eq:F10}. On taking square roots, $s+Z^0\asymp E$ gives the factor $\sqrt{s/E}$ up to logarithms. In \eqref{eq:F9} the power $E^{l+1}$ absorbs $E^{-1/2}$, as does $E^2$ when $l=1$. Both powers in this cancellation use the energy of the same transition. Substituting the larger parent energy in the denominator of \eqref{eq:F10} could underestimate the angular average for a soft child. We obtain the extra $\sqrt{s}$ in \eqref{eq:F5} uniformly in the division of energy among the blocks.
 
-Finally, if one side is empty, the other has even size $l\ge2$ and total energy $O(s)$. By the \hyperref[sec:neutral:isotropic-induction]{isotropic degree $d_l$}, the reduced fiber norm is $O_{\log}(s^{d_l+l-2})$, hence $O_{\log}(s^4)$. Here $O_{\log}$ permits powers of $1+|\log s|$. The weight in (F5) is $s^2$, leaving more than the required gain. Any incident $w$ has $w^0\lesssim s$ so $g_s(w)$ is bounded below. This also treats a soft transition opposite a single-photon transition.
+Finally, if one side is empty, the other has even size $l\ge2$ and total energy $O(s)$. By the \hyperref[sec:neutral:isotropic-induction]{isotropic degree $d_l$}, the reduced fiber norm is $O_{\log}(s^{d_l+l-2})$, hence $O_{\log}(s^4)$. Here $O_{\log}$ permits powers of $1+|\log s|$. The weight in \eqref{eq:F5} is $s^2$, leaving more than the required gain. Any incident $w$ has $w^0\lesssim s$ so $g_s(w)$ is bounded below. This also treats a soft transition opposite a single-photon transition.
 \end{proof}
 
 \subsection[Tensor product at fixed totals]{Tensor product at fixed totals}\label{sec:photon-norm:a-tensor-product-estimate}
@@ -187,25 +187,25 @@ We now estimate a layer with incoming and outgoing total energies bounded by $C(
 P^2,\ Q^2\ge c\sigma,\qquad
 \sigma\ge C_0 E_*s,\qquad
 E_*=\max(P^0,Q^0,s).
-}\tag{F11}
+}\tag{F11}\label{eq:F11}
 \end{equation*}
 Here $c>0$ is fixed, and $C_0$ is sufficiently large compared with the constants in the windows. The discrepancies of the individual totals are $O(s)$. In the application $P^2$ and $Q^2$ will be comparable.
 
 \begin{lemma}[One layer]
-Consider $N$ independent transitions $a_i\to b_i$ with positive kernels $K_{s,i}$ satisfying (F5), allowing a multiplier $c_i$ on its right-hand side, uniform in the individual totals. Each spectator may count as a $1\to1$ kernel satisfying (F3) and (F5), as justified below. Suppose $\sum_i a_i,\sum_i b_i\ge2$ and write
+Consider $N$ independent transitions $a_i\to b_i$ with positive kernels $K_{s,i}$ satisfying \eqref{eq:F5}, allowing a multiplier $c_i$ on its right-hand side, uniform in the individual totals. Each spectator may count as a $1\to1$ kernel satisfying \eqref{eq:F3} and \eqref{eq:F5}, as justified below. Suppose $\sum_i a_i,\sum_i b_i\ge2$ and write
 \begin{equation*}
 \mdmath{
 \delta_a=\mathbf{1}_{\{\max_i a_i\le1\}},\qquad
 \delta_b=\mathbf{1}_{\{\max_i b_i\le1\}} .
 }
 \end{equation*}
-Under (F11), disintegration of the tensor product at the two global totals gives
+Under \eqref{eq:F11}, disintegration of the tensor product at the two global totals gives
 \begin{equation*}
 \mdmath{
 \left\|\left(\bigotimes_{i=1}^{N}K_{s,i}\right)(Q,P)\right\|
 \lesssim s^{-4}\mathbf{1}_{s}(Q-P)
 \left(1+\frac{E_*}{\sqrt{\sigma}}\right)^{(\delta_a+\delta_b)/2}\prod_{i=1}^{N}c_i .
-}\tag{F12}
+}\tag{F12}\label{eq:F12}
 \end{equation*}
 The individual block totals are still integrated on the left. The same bound holds for any kernel dominated in absolute value by this product of positive kernels.
 \end{lemma}
@@ -220,7 +220,7 @@ W_{\mathbf{a}}(\mathbf{P})=\prod_i\sqrt{D_{a_i}(P_i;s)} .
 \end{equation*}
 Use the corresponding notation for $\mathbf{b},\mathbf{Q},Q$. Disintegrate the unrestricted product of labelled shell measures first by the block totals and then by their sum. Comparing with disintegration by the sum alone gives, at fixed $P$, the direct integral of $\bigotimes_i\mathcal{H}_{a_i}(P_i)$ against $d\Pi_{\mathbf{a}}^{P}$. The output has the analogous decomposition. The volumes of the internal fibers are already included in their Hilbert norms.
 
-At fixed $\mathbf{P},\mathbf{Q}$ the internal operator is the tensor product of the individual fiber operators. Its norm is the product of their norms. For a kernel dominated by the product, first bound its action on $f$ pointwise by the action of the positive product on $|f|$. Thus (F5) reduces the norm estimate on the two direct integrals to the scalar kernel
+At fixed $\mathbf{P},\mathbf{Q}$ the internal operator is the tensor product of the individual fiber operators. Its norm is the product of their norms. For a kernel dominated by the product, first bound its action on $f$ pointwise by the action of the positive product on $|f|$. Thus \eqref{eq:F5} reduces the norm estimate on the two direct integrals to the scalar kernel
 \begin{equation*}
 \mdmath{
 s^{-4N}\left(\prod_i c_i\right)
@@ -234,9 +234,9 @@ Its support implies the enlarged total window $\mathbf{1}_{s}(Q-P)$. Apply the S
 \int \left(\prod_i\mathbf{1}_{s}(Q_i-P_i)D_{b_i}(Q_i;s)\right)
 d\Pi_{\mathbf{b}}^{Q}(\mathbf{Q})
 \lesssim s^{4(N-1)}\left(1+\frac{E_*}{\sqrt{\sigma}}\right)^{\delta_b}.
-}\tag{F13}
+}\tag{F13}\label{eq:F13}
 \end{equation*}
-If some $b_i\ge2$, its base measure is four-dimensional volume on the future timelike cone and its weight is one. Eliminate that $Q_i$ and apply (F2) to the other $N-1$ variables.
+If some $b_i\ge2$, its base measure is four-dimensional volume on the future timelike cone and its weight is one. Eliminate that $Q_i$ and apply \eqref{eq:F2} to the other $N-1$ variables.
 
 Suppose every $b_i\le1$. There are at least two single photons. Since $Q^2=2\sum_{i<j}Q_i\cdot Q_j\ge c\sigma$, some pair satisfies $Q_i\cdot Q_j\ge c'\sigma$. Sum over the finitely many possible pairs. On the part for this pair both energies are at least $c''\sigma/E_*\gtrsim s$. Fix all other momenta and let $Z$ be the total left for the pair. After eliminating the three spatial constraints put $x=\vec{Q}_i$. The remaining constraint and its gradient are
 \begin{equation*}
@@ -248,10 +248,10 @@ Suppose every $b_i\le1$. There are at least two single photons. Since $Q^2=2\sum
 \end{equation*}
 Indeed $|\omega_i-\omega_j|^2=2Q_i\cdot Q_j/(Q_i^0 Q_j^0)$. Cover this region by the three choices of a coordinate derivative satisfying the same lower bound up to a constant. At fixed values of the other two coordinates, convexity gives at most two roots with nonzero derivative. The projection of the window for $x$ has area $O(s^2)$. Each weighted shell measure $D_1\,d\mu$ has spatial density $O(s)$ on these momenta, since that density is proportional to $s(Q_i^0+s)/Q_i^0$ for the first photon and likewise for the second. The constrained pair therefore contributes at most $C s^4 E_*/\sqrt{\sigma}$.
 
-Apply (F2) to the remaining $N-2$ groups, including empty groups. This proves (F13). Interchanging input and output gives the bound with exponent $\delta_a$. The geometric mean of the two Schur bounds carries the common factor $s^{-4N}s^{4(N-1)}=s^{-4}$ and gives (F12).
+Apply \eqref{eq:F2} to the remaining $N-2$ groups, including empty groups. This proves \eqref{eq:F13}. Interchanging input and output gives the bound with exponent $\delta_a$. The geometric mean of the two Schur bounds carries the common factor $s^{-4N}s^{4(N-1)}=s^{-4}$ and gives \eqref{eq:F12}.
 \end{proof}
 
-The largest extra factor in (F12) occurs when both sides consist only of single-photon or empty groups. By (F11) it is at most $C(1+K)^{1/2}s^{-1/2}$ up to aperture factors. Thus a single $\sqrt{s}$ gain within that layer suffices. This is why we retain the metric until we can apply (F8).
+The largest extra factor in \eqref{eq:F12} occurs when both sides consist only of single-photon or empty groups. By \eqref{eq:F11} it is at most $C(1+K)^{1/2}s^{-1/2}$ up to aperture factors. Thus a single $\sqrt{s}$ gain within that layer suffices. This is why we retain the metric until we can apply \eqref{eq:F8}.
 
 \subsection[Spectator and common intermediate space]{Spectator and common intermediate space}\label{sec:photon-norm:spectator-and-common-intermediate-space}
 \begin{lemma}[Spectator transmission]
@@ -259,12 +259,12 @@ To bound the assembled positive kernel we may enlarge the envelopes of active fa
 \begin{equation*}
 \mdmath{
 I_s(k',k)=C_1(k^0+s)s^{-3}\mathbf{1}_{\{|k'-k|\le c_1s\}},
-}\tag{F14}
+}\tag{F14}\label{eq:F14}
 \end{equation*}
-where $c_1>0$ is fixed and $C_1$ is sufficiently large. This kernel satisfies (F5) for $1\to1$.
+where $c_1>0$ is fixed and $C_1$ is sufficiently large. This kernel satisfies \eqref{eq:F5} for $1\to1$.
 \end{lemma}
 \begin{proof}
-The intersection of the ball in (F14) with the shell projects onto a set containing and contained in three-balls of radii comparable with $s$ about $\vec{k}$. This follows from $|(k')^0-k^0|\le|\vec{k}'-\vec{k}|$. Its shell measure is comparable to $s^3/(k^0+s)$ by the shell estimate used for (F2) and the lower bound obtained from $(k')^0\le k^0+c_1s$. On the ball $(k')^0+s\asymp k^0+s$. Hence the integrals of $I_s$ with respect to either $d\mu(k')$ or $d\mu(k)$ are bounded above and, on choosing $C_1$, bounded below by one. The same comparability gives (F5).
+The intersection of the ball in \eqref{eq:F14} with the shell projects onto a set containing and contained in three-balls of radii comparable with $s$ about $\vec{k}$. This follows from $|(k')^0-k^0|\le|\vec{k}'-\vec{k}|$. Its shell measure is comparable to $s^3/(k^0+s)$ by the shell estimate used for \eqref{eq:F2} and the lower bound obtained from $(k')^0\le k^0+c_1s$. On the ball $(k')^0+s\asymp k^0+s$. Hence the integrals of $I_s$ with respect to either $d\mu(k')$ or $d\mu(k)$ are bounded above and, on choosing $C_1$, bounded below by one. The same comparability gives \eqref{eq:F5}.
 
 Connectedness ensures that a spectator in either layer is active in the other. Hold all exterior momenta fixed. Suppose a photon with exterior momentum $k$ passes through the first layer unchanged. Write $F(k)$ for the positive bound in the second layer, suppressing its other arguments. For every $k'$ in the ball, the enlarged bound $F^+(k')$ dominates $F(k)$. Consequently
 \begin{equation*}
@@ -272,21 +272,21 @@ Connectedness ensures that a spectator in either layer is active in the other. H
 F(k)\le\int I_s(k',k)F^+(k')\,d\mu(k').
 }
 \end{equation*}
-For a spectator in the second layer use $I_s(k,k')$ in the same inequality. Repeat for each spectator, allowing the combined enlargement of all affected supports. This is a pointwise estimate in the physical momenta before disintegration. It changes no exterior argument of either $L^2$ test function and requires no packet regularity. The selected crossing photon is held fixed. In (F7) the displaced energies plus $s$ remain comparable to their original values and the factor $g_s(w)$ is unchanged.
+For a spectator in the second layer use $I_s(k,k')$ in the same inequality. Repeat for each spectator, allowing the combined enlargement of all affected supports. This is a pointwise estimate in the physical momenta before disintegration. It changes no exterior argument of either $L^2$ test function and requires no packet regularity. The selected crossing photon is held fixed. In \eqref{eq:F7} the displaced energies plus $s$ remain comparable to their original values and the factor $g_s(w)$ is unchanged.
 \end{proof}
 
 \subsection[Composition away from the light cone]{Composition away from the light cone}\label{sec:photon-norm:composition-away-from-null-total-momentum}
-\begin{proof}[Proof of (F6) away from the light cone]
-Let $m_1,m_2\ge2$ and take $P^2$ larger than a sufficiently large constant times $E_*s$. The final total $Q$ lies within $O(s)$ of $P$. The component windows and (F14) place the common intermediate total $S$ within $O(s)$ of $P$ as well. Since $|P^2-S^2|+|P^2-Q^2|\lesssim E_*s$, the invariant squares $P^2,S^2,Q^2$ are comparable. Both layers satisfy (F11) with $\sigma=P^2$, after adjusting the fixed constants for their energy bounds. A single intermediate photon would have $S^2=0$, so the intermediate space has at least two photons and the total measure is $d^4S$ on the future timelike cone.
+\begin{proof}[Proof of \eqref{eq:F6} away from the light cone]
+Let $m_1,m_2\ge2$ and take $P^2$ larger than a sufficiently large constant times $E_*s$. The final total $Q$ lies within $O(s)$ of $P$. The component windows and \eqref{eq:F14} place the common intermediate total $S$ within $O(s)$ of $P$ as well. Since $|P^2-S^2|+|P^2-Q^2|\lesssim E_*s$, the invariant squares $P^2,S^2,Q^2$ are comparable. Both layers satisfy \eqref{eq:F11} with $\sigma=P^2$, after adjusting the fixed constants for their energy bounds. A single intermediate photon would have $S^2=0$, so the intermediate space has at least two photons and the total measure is $d^4S$ on the future timelike cone.
 
 In a layer with $\delta_a+\delta_b>0$ every active transition has an empty or single-photon side. Select any one photon $w$ crossing the cut. Its endpoint in each such layer necessarily belongs to one of these transitions. Make the following choices before forming the positive envelopes.
 \begin{itemize}
-\item If just one layer needs a gain, use (F8) there and Ward on the complete opposite endpoint. For an empty side use the soft estimate directly.
-\item If both layers need a gain and both transitions have a single-photon side, use (F8) at both ends and allocate one $g_s(w)$ to each. If one transition has an empty side, it has its own soft gain and $w^0\lesssim s$. Hence $g_s(w)\asymp1$ can be inserted at a single-photon transition on the other end at bounded cost. Two empty-side transitions each have the soft gain.
+\item If just one layer needs a gain, use \eqref{eq:F8} there and Ward on the complete opposite endpoint. For an empty side use the soft estimate directly.
+\item If both layers need a gain and both transitions have a single-photon side, use \eqref{eq:F8} at both ends and allocate one $g_s(w)$ to each. If one transition has an empty side, it has its own soft gain and $w^0\lesssim s$. Hence $g_s(w)\asymp1$ can be inserted at a single-photon transition on the other end at bounded cost. Two empty-side transitions each have the soft gain.
 \item If neither layer needs the gain, use the ordinary component bounds.
 \end{itemize}
 
-By (F9)--(F10) and the empty-side estimate, one active factor in each layer needing a gain now has $c_i=\sqrt{s}$ up to the allowed losses. Thus (F12) bounds each layer between its total fibers by $s^{-4}$ times the respective window. Let $L_1(S,P)$ and $L_2(Q,S)$ denote the two positive layer operators. The intermediate spaces agree up to a permutation of photon labels, which acts unitarily on the positive fibers. There is a single remaining integration over an intermediate total. Its volume on the two windows is $O(s^4)$, so
+By \eqref{eq:F9}--\eqref{eq:F10} and the empty-side estimate, one active factor in each layer needing a gain now has $c_i=\sqrt{s}$ up to the allowed losses. Thus \eqref{eq:F12} bounds each layer between its total fibers by $s^{-4}$ times the respective window. Let $L_1(S,P)$ and $L_2(Q,S)$ denote the two positive layer operators. The intermediate spaces agree up to a permutation of photon labels, which acts unitarily on the positive fibers. There is a single remaining integration over an intermediate total. Its volume on the two windows is $O(s^4)$, so
 \begin{equation*}
 \mdmath{
 \begin{aligned}
@@ -297,11 +297,11 @@ By (F9)--(F10) and the empty-side estimate, one active factor in each layer need
 \end{aligned}
 }
 \end{equation*}
-This proves (F4) for the assembled cut, including the spectator factors. Multiplication by $(s/t)^4\mathbf{1}_{t}(Q-P)$ proves (F6). One selected crossing photon suffices whether $r=1$ or $r\ge2$, even with $1\to3$ and $3\to1$ transitions on opposite sides. The smearing in (F14) avoids multiplying two single-photon $\delta$ constraints on fixed spectator fibers, which would require a separate restriction argument.
+This proves \eqref{eq:F4} for the assembled cut, including the spectator factors. Multiplication by $(s/t)^4\mathbf{1}_{t}(Q-P)$ proves \eqref{eq:F6}. One selected crossing photon suffices whether $r=1$ or $r\ge2$, even with $1\to3$ and $3\to1$ transitions on opposite sides. The smearing in \eqref{eq:F14} avoids multiplying two single-photon $\delta$ constraints on fixed spectator fibers, which would require a separate restriction argument.
 \end{proof}
 
 \subsection[Near the light cone and at the single-photon boundary]{Near the light cone and at the single-photon boundary}\label{sec:photon-norm:near-null-total-and-the-parent-singleton-boundary}
-\begin{proof}[Completion of the proof of (F6)]
+\begin{proof}[Completion of the proof of \eqref{eq:F6}]
 For the following estimates take the comparable energy scale $E_*=P^0+Q^0+s$. If $P^2\lesssim E_*s$ and $Q-P=O(s)$, then $Q^2\lesssim E_*s$. When $P^0\gg s$, choose the axis along $\vec{P}$. Since
 \begin{equation*}
 \mdmath{
@@ -316,14 +316,14 @@ For $m_1,m_2\ge2$, write $h=m_1+m_2$. The product of the square roots of the two
 H_h(E_*,s)(E_*s)^{(h-4)/2}=E_*^h .
 }
 \end{equation*}
-This yields (F6). The positive envelope here can sum absolute values after metric contraction and estimation of the complete lower tensors in the common boosted frame. A sum of absolute values formed first in a fixed laboratory basis need not obey this estimate.
+This yields \eqref{eq:F6}. The positive envelope here can sum absolute values after metric contraction and estimation of the complete lower tensors in the common boosted frame. A sum of absolute values formed first in a fixed laboratory basis need not obey this estimate.
 
-For $m_1=1$ and $m_2=l\ge3$, impose the narrower total window now. With $E_t=P^0+Q^0+t\asymp P^0+t$, we have $Q^2\lesssim E_t t$. The square root of the output fiber volume is bounded by $C(E_t t)^{(l-2)/2}$. If $E_t\gtrsim s$, then $E_*\asymp E_t$ and $H_{l+1}(E_*,s)\lesssim H_{l+1}(E_t,t)$ because $l+1\ge4$. Equation (F9) at width $t$ gives (F6). If $E_t\lesssim s$, we have $H_{l+1}(E_*,s)\lesssim s^4$ and the square root of the fiber volume alone supplies a factor $\sqrt{tE_t}$. The borderline case $1\to3$ gives exactly that power. The argument reverses for $m_2=1,m_1\ge3$.
+For $m_1=1$ and $m_2=l\ge3$, impose the narrower total window now. With $E_t=P^0+Q^0+t\asymp P^0+t$, we have $Q^2\lesssim E_t t$. The square root of the output fiber volume is bounded by $C(E_t t)^{(l-2)/2}$. If $E_t\gtrsim s$, then $E_*\asymp E_t$ and $H_{l+1}(E_*,s)\lesssim H_{l+1}(E_t,t)$ because $l+1\ge4$. Equation \eqref{eq:F9} at width $t$ gives \eqref{eq:F6}. If $E_t\lesssim s$, we have $H_{l+1}(E_*,s)\lesssim s^4$ and the square root of the fiber volume alone supplies a factor $\sqrt{tE_t}$. The borderline case $1\to3$ gives exactly that power. The argument reverses for $m_2=1,m_1\ge3$.
 
-Finally $m_1=0,m_2\ge4$ forces $Q^0\lesssim t$. The reduced coefficient is bounded, and the square root of the output fiber volume is $O(t^{m_2-2})=O(t^2)$, sufficient for (F6). Reverse the argument for $m_2=0$. This proves (F6) in every stated channel. Weighted Schur at width $t$ gives the ordinary $L^2$ operator estimate.
+Finally $m_1=0,m_2\ge4$ forces $Q^0\lesssim t$. The reduced coefficient is bounded, and the square root of the output fiber volume is $O(t^{m_2-2})=O(t^2)$, sufficient for \eqref{eq:F6}. Reverse the argument for $m_2=0$. This proves \eqref{eq:F6} in every stated channel. Weighted Schur at width $t$ gives the ordinary $L^2$ operator estimate.
 \end{proof}
 
-The two-port and vacuum parent blocks lie outside (F6). Retain their full terms for the symmetric switching calculation of the two-port jet and the vacuum normalization in the \hyperref[sec:neutral:integral-over-the-full-common-collinear-tube]{neutral estimate}.
+The two-port and vacuum parent blocks lie outside \eqref{eq:F6}. Retain their full terms for the symmetric switching calculation of the two-port jet and the vacuum normalization in the \hyperref[sec:neutral:integral-over-the-full-common-collinear-tube]{neutral estimate}.
 
 \subsection[Smooth localization and tails]{Smooth localization and tails}\label{sec:photon-norm:smooth-shell-and-tail-estimates}
 At the top of the expansion take a compact normalized test at width $t$ in the independent relative injections. Multiply its inverse Fourier transform by a smooth factor supported on $|y|\asymp1/s$, uniformly smooth in $sy$. After removing the exponential from the central momenta, the rescaled position test has the form $\chi(Y)\check{\phi}((t/s)Y)$ with $Y=sy$. Since $t/s\le1$, its seminorms of any prescribed finite order are bounded by finitely many initial seminorms. Its Fourier transform in $y$ is a normalized Schwartz test at width $s$. The causal partition on this annulus has the same property. The global conservation $\delta$ distribution supplies a separate $t^{-4}$ and a total window at width $t$. In particular
@@ -332,19 +332,19 @@ At the top of the expansion take a compact normalized test at width $t$ in the i
 t^{-4}s^{-4(c-1)}=(s/t)^4\prod_{i=1}^{c}s^{-4},
 }
 \end{equation*}
-which recovers the normalization in (F6).
+which recovers the normalization in \eqref{eq:F6}.
 
 For the exterior $|y|\gtrsim1/t$ take $s=t$. Multiply the original rapidly decreasing position test by a smooth exterior cutoff and a causal partition homogeneous away from the origin. This still yields a Schwartz test. On the compact part $|y|\lesssim1$, temperedness gives a smooth function of the momentum centers with polynomial growth. For $m_1+m_2\ge4$ its fixed-total bound follows from the fiber volumes at bounded energy and, when one side has at most one photon, the narrower-window estimates in the preceding proof.
 
 For a Schwartz test at relative width $s$, partition its normalized argument into dyadic shells of radii $M\ge1$, the first shell including the origin. Rescaling to a fixed compact set gives width $u=Ms$. For $u\le1$ use the preceding estimates at $u$ with the same narrower total width $t$. The Jacobians, finitely many derivatives and fixed enlargements of the restored window cost only powers of $M$. Rapid decay absorbs these powers. When $u>1$, the normalized smoothing of the tempered numerical cut has polynomial growth in $u$ and the centers. Any fixed loss in $s^{-1}$ is absorbed since $M\ge s^{-1}$. The remaining $t$ dependence is handled by the fiber volumes on the total window, including the single-photon and empty-side cases.
 
-One can replace the compact total factor by $(s/t)^4\langle(Q-P)/t\rangle^{-N}$ for sufficiently large $N$, where $\langle x\rangle=(1+|x|^2)^{1/2}$. For an envelope already supported on $|Q-P|\le Cs$, take a second dyadic shell of radius $A\ge1$ in the normalized total discrepancy. Use the narrower width $At$ up to $s$ and thereafter use $s$. Restoring the normalization costs at most $A^4$ and the weights (F1) increase by at most fixed powers of $A$.
+One can replace the compact total factor by $(s/t)^4\langle(Q-P)/t\rangle^{-N}$ for sufficiently large $N$, where $\langle x\rangle=(1+|x|^2)^{1/2}$. For an envelope already supported on $|Q-P|\le Cs$, take a second dyadic shell of radius $A\ge1$ in the normalized total discrepancy. Use the narrower width $At$ up to $s$ and thereafter use $s$. Restoring the normalization costs at most $A^4$ and the weights \eqref{eq:F1} increase by at most fixed powers of $A$.
 
-For a joint Schwartz test partition first in the original normalized variables. In the absence of an initial total restriction, take $v=At$ and $u=\max(Ms,v)$ as total and relative widths. This also covers $At>Ms$, when the dependent momentum may be displaced by more than $Ms$. The additional change of relative width costs fixed powers since $u/s\le M+A$. For $u\le1$ apply (F6) at these widths. For $u>1$ use the polynomial bound just obtained with the total restriction at $v$ when $v\le1$. For $v>1$, even $t^{-1}$ is bounded by $A$. The second dyadic sum thus converges after increasing the initial seminorm order. This argument uses only finitely many seminorms at each fixed perturbative order.
+For a joint Schwartz test partition first in the original normalized variables. In the absence of an initial total restriction, take $v=At$ and $u=\max(Ms,v)$ as total and relative widths. This also covers $At>Ms$, when the dependent momentum may be displaced by more than $Ms$. The additional change of relative width costs fixed powers since $u/s\le M+A$. For $u\le1$ apply \eqref{eq:F6} at these widths. For $u>1$ use the polynomial bound just obtained with the total restriction at $v$ when $v\le1$. For $v>1$, even $t^{-1}$ is bounded by $A$. The second dyadic sum thus converges after increasing the initial seminorm order. This argument uses only finitely many seminorms at each fixed perturbative order.
 
 \subsection[Scope of the cut induction]{Scope of the cut induction}\label{sec:photon-norm:scope-of-a-cut-induction}
 \begin{remark}[Complete coefficients and the mass threshold]
-At a cut containing only photons, use the lower complete neutral coefficients. They obey A.10. The implication from (F4) at lower orders to (F6) at this cut uses no estimate on a charged connected factor. Near the light cone one may use the complete neutral coefficient at once. For bounded normalized injections, positivity bounds every boosted cut energy by $O(\sqrt{E_*s})$, excluding massive particles whenever this is below the mass gap.
+At a cut containing only photons, use the lower complete neutral coefficients. They obey A.10. The implication from \eqref{eq:F4} at lower orders to \eqref{eq:F6} at this cut uses no estimate on a charged connected factor. Near the light cone one may use the complete neutral coefficient at once. For bounded normalized injections, positivity bounds every boosted cut energy by $O(\sqrt{E_*s})$, excluding massive particles whenever this is below the mass gap.
 
 With a relative Schwartz test, reaching the mass threshold as $E_*s$ tends to zero requires a large normalized radius. Indeed the dyadic width $u$ must satisfy $(P^0+Q^0+u)u\gtrsim m^2$ up to fixed aperture factors, so
 \begin{equation*}
@@ -358,9 +358,9 @@ At bounded energies this tail is $O(s^N)$ for any prescribed $N$ by using suffic
 \begin{remark}[Order of contraction and subdivision]
 In an exact recursive expansion, make the algebraic Ward substitution on the complete opposite factor before subdividing it. Then expand the resulting tested coefficients. If a massive cross contraction occurs outside the gap regime above, retain the corresponding term as a separate remainder until it has been estimated. Only the branches with photon cuts and the stated terminal estimates enter the positive envelopes.
 
-To take the supremum over $O(s)$ changes of physical arguments, allow enlarged tests and windows as in (F3). In a cut integral keep the crossing momenta fixed and bound the supremum of the nonnegative integral by the integral of the enlarged envelopes. A shift of size $O(s)$ changes the total square by $O(E_*s)$. Use overlapping thresholds, placing the lower threshold for (F11) above the accumulated perturbations. On the overlap each of the two constructions gives the required fiber bound on its own branch. Equivalently include the threshold restrictions in the admissible sets of centers before choosing the branch. The finite choices of labels, selected edge and ordering change only constants.
+To take the supremum over $O(s)$ changes of physical arguments, allow enlarged tests and windows as in \eqref{eq:F3}. In a cut integral keep the crossing momenta fixed and bound the supremum of the nonnegative integral by the integral of the enlarged envelopes. A shift of size $O(s)$ changes the total square by $O(E_*s)$. Use overlapping thresholds, placing the lower threshold for \eqref{eq:F11} above the accumulated perturbations. On the overlap each of the two constructions gives the required fiber bound on its own branch. Equivalently include the threshold restrictions in the admissible sets of centers before choosing the branch. The finite choices of labels, selected edge and ordering change only constants.
 
-Deleting individual graphs with massive propagators, or otherwise discarding terms before the Ward operation, can invalidate A.10. A relative-position multiplier on the current variable contributes its own derivative by integration by parts. The cost is the inverse length of that multiplier and may exceed the narrower total width. The recursive order just described keeps the correct cost. Other terminal kernels would require their own metric or Ward estimates in addition to (F4).
+Deleting individual graphs with massive propagators, or otherwise discarding terms before the Ward operation, can invalidate A.10. A relative-position multiplier on the current variable contributes its own derivative by integration by parts. The cost is the inverse length of that multiplier and may exceed the narrower total width. The recursive order just described keeps the correct cost. Other terminal kernels would require their own metric or Ward estimates in addition to \eqref{eq:F4}.
 \end{remark}
 
 There are only finitely many cut levels at each order. A logarithm from each dyadic sum, together with the lower-order losses, therefore contributes at most a fixed power of a logarithm. The long-distance massive terms still require a separate estimate. Convergence of the shell sum requires additional decay, cancellation or a limiting argument beyond this $L^2$ bound.

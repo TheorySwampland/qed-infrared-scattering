@@ -1,6 +1,6 @@
 # Statement and evidence · 命题与证据
 
-The two full papers use the same numbers. Theorem 2.2 is the proposed answer to the [uniform-domain formulation](https://github.com/chimingchang/theoretical-physics-research-atlas/blob/a722fedb9ed234a86b93970e30ffcc32a6a0c9f5/research/problems/109-qed-modified-scattering-adiabatic-limit.md#conjecture). It uses (S1), including signs for the extraction of odd fields even when the original arguments are even. The paper supplies derivations of its local estimates and a separate implication from those estimates to the scattering result. No part of the paper is presented as independently certified.
+The two full papers use the same numbers. Theorem 2.2 is the proposed answer to the uniform-domain formulation of Theoretical Physics Research Atlas Problem 109 (revision of 16 November 2026, `a722fedb`), restated in [Section 2](en/setting.tex). It uses (S1), including signs for the extraction of odd fields even when the original arguments are even. The paper supplies derivations of its local estimates and a separate implication from those estimates to the scattering result. No part of the paper is presented as independently certified.
 
 两版论文的编号相同。定理 2.2 是所附候选证明的结论，取普通分次 Wick 展开的 (S1) 读法。各节给出局部结果的推导，第 11 节再明确列出自身所需的假设。因而可以先审查局部结果，再独立审查由它们到散射合取的推论。下表的「独立」指逻辑依赖关系，不表示已经通过外部认证。
 
