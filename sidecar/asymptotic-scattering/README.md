@@ -51,6 +51,6 @@ sh build.sh significance-en
 uv run --no-project --offline python -B check.py --rebuilt --logs
 ```
 
-每次只编译一份文档，辅助文件写入 `.aux/`。[构建脚本](build.sh) 检查日志后将成品放入 `output/pdf/`。在已配置共享编译锁的 macOS 环境中可用环境变量 `TEX_LOCK` 指定锁文件，由脚本对单份编译加锁并降优先级。独立机器无需设置此变量。本版用空的用户 TeX 树在独立目录重编，标准定理宏包生成的四份 PDF 均与交付文件逐字节相同。字体和引擎修订可能改变分页或二进制摘要。
+每次只编译一份文档，辅助文件写入 `.aux/`。[构建脚本](build.sh) 检查日志后将成品放入 `output/pdf/`。本版用空的用户 TeX 树在独立目录重编，标准定理宏包生成的四份 PDF 均与交付文件逐字节相同。字体和引擎修订可能改变分页或二进制摘要。
 
 The option `--rebuilt` omits comparison with the byte hashes of the supplied edition. The option `--logs` examines the current PDF files and their local compilation logs. The checker compares the 304 display environments exactly, including their equation labels, and matches the 3,414 inline formulas line by line up to reordering within each paired line. These counts include the two-page note in each language. With build logs it also compares all 170 label numbers, including the 80 displayed equation tags. These tests do not evaluate the proof, translate natural language or run Lean.
