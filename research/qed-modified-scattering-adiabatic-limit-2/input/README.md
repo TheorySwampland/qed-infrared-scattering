@@ -2,7 +2,7 @@
 
 | 输入 | 来源 | 权威性 |
 | --- | --- | --- |
-| [Physics Atlas #109](109-qed-modified-scattering-adiabatic-limit.md) | [theoretical-physics-research-atlas](https://github.com/yuriever/theoretical-physics-research-atlas/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/problems/109-qed-modified-scattering-adiabatic-limit.md)，提交 `8de03b0` | 本次研究目标的依据 |
+| [Physics Atlas #109](109-qed-modified-scattering-adiabatic-limit.md) | [theoretical-physics--problem-atlas--chimingchang](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/problems/109-qed-modified-scattering-adiabatic-limit.md)，提交 `8de03b0` | 本次研究目标的依据 |
 | [旧单元结果](https://github.com/ACACIA0047/qed-infrared-scattering/blob/96eb8b04d87b312e16e7a2338b322769b2453db2/research/qed-modified-scattering-adiabatic-limit/output/result.md) | `qed-infrared-scattering`，提交 `96eb8b0`；[题面复核记录](https://github.com/ACACIA0047/qed-infrared-scattering/blob/96eb8b04d87b312e16e7a2338b322769b2453db2/research/qed-modified-scattering-adiabatic-limit/work/statement-review/README.md) | 前序成果；旧单元否定的是修正前的字面题面，正是本次修正的依据，其反例不适用于修正后的命题；直接作为出发点，不必花大量资源复核 |
 | [*Infrared problem in perturbative quantum field theory*](arxiv-1906.00940v3/source/ir_problem.tex) | [arXiv:1906.00940v3](https://arxiv.org/abs/1906.00940v3) | 参考；题面所引文献 |
 | [*Weak adiabatic limit in quantum field theories with massless particles*](arxiv-1801.10147v2/source/weak_adiabatic.tex) | [arXiv:1801.10147v2](https://arxiv.org/abs/1801.10147v2) | 参考；题面所引文献 |

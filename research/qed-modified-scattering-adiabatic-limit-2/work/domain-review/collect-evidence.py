@@ -6,7 +6,7 @@ from pathlib import Path
 import subprocess
 
 ROOT = Path('/Users/Reiko/Project/Research/Topic/qed-infrared-scattering')
-ATLAS = Path('/Users/Reiko/Project/Research/TopicRef/theoretical-physics-research-atlas')
+ATLAS = Path('/Users/Reiko/Project/Research/TopicRef/theoretical-physics--problem-atlas--chimingchang')
 OUT = Path(__file__).resolve().parent
 UNIT = ROOT / 'research/qed-modified-scattering-adiabatic-limit-2'
 DOSSIER = 'research/problems/109-qed-modified-scattering-adiabatic-limit.md'
@@ -19,7 +19,7 @@ def git(*args, cwd=ATLAS):
 old = git('show', f'c239c9d:{DOSSIER}')
 rev = git('show', f'8de03b0:{DOSSIER}')
 inp = (UNIT / 'input/109-qed-modified-scattering-adiabatic-limit.md').read_text()
-prefix = 'https://github.com/yuriever/theoretical-physics-research-atlas/blob/' + git('rev-parse', '8de03b0').strip() + '/research/'
+prefix = 'https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/' + git('rev-parse', '8de03b0').strip() + '/research/'
 normalized = inp.replace(prefix + 'problems/', '').replace(prefix, '../')
 assert rev == normalized, 'Unexpected mathematical input delta'
 (OUT / 'atlas-c239c9d.md').write_text(old)

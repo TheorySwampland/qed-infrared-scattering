@@ -19,7 +19,7 @@ QCD2 #66 had the same kind of fault. Read its revision: commit 4d6e859, the curr
 
 ## Boundaries
 
-- Work only in /tmp/atlas-109-fix on branch fix/109-intertwiner-sign. Do not touch the main clone at /Users/Reiko/Project/Research/TopicRef/theoretical-physics-research-atlas: the designer reads its main HEAD. Do not push, do not open a PR; Owner reviews first.
+- Work only in /tmp/atlas-109-fix on branch fix/109-intertwiner-sign. Do not touch the main clone at /Users/Reiko/Project/Research/TopicRef/theoretical-physics--problem-atlas--chimingchang: the designer reads its main HEAD. Do not push, do not open a PR; Owner reviews first.
 - The research repositories under /Users/Reiko/Project/Research/Topic are read-only.
 - Do not start hc terminals or other agents.
 - Use the repository's git identity as configured (noreply address); do not put any personal email in files or commits.

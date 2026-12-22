@@ -6,7 +6,7 @@ A research session claims that the fixed proposition of Atlas #109 is false as w
 
 ## Material (read-only)
 
-- Atlas statement: /Users/Reiko/Project/Research/TopicRef/theoretical-physics-research-atlas/research/problems/109-qed-modified-scattering-adiabatic-limit.md
+- Atlas statement: /Users/Reiko/Project/Research/TopicRef/theoretical-physics--problem-atlas--chimingchang/research/problems/109-qed-modified-scattering-adiabatic-limit.md
 - Source TeX: /Users/Reiko/Project/Research/Topic/qed-infrared-scattering/research/qed-modified-scattering-adiabatic-limit/input/arxiv-1906.00940v3/source/ir_problem.tex (other cited sources are beside it in input/; the Duch-Dybalski review is input/arxiv-2307.06114v1)
 - Claim: .../qed-modified-scattering-adiabatic-limit/output/result.md, full derivation in work/obstruction.md (same unit directory)
 

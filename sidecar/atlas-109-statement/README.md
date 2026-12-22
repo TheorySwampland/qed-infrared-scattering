@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | 原 Atlas 题面 | `c239c9d`；[原文快照](../../research/qed-modified-scattering-adiabatic-limit-2/work/domain-review/atlas-c239c9d.md) | 通过规范性引用选定 Duch 的源文定义，包括测试域与 profile intertwiner。 |
 | 第一次研究及复核 | `4849d652`；[第一单元结果](../../research/qed-modified-scattering-adiabatic-limit/output/result.md)、[statement-review 入口](../../research/qed-modified-scattering-adiabatic-limit/work/statement-review/README.md) | 找到并复核了阶数为 \(e^2\) 的矛盾：源文 intertwiner 的相位符号与其 cutoff 构造不一致。 |
-| 第一次修订 | [Atlas `8de03b0`](https://github.com/yuriever/theoretical-physics-research-atlas/commit/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d)、PR #3；[重写说明](../../research/qed-modified-scattering-adiabatic-limit/work/statement-review/rewrite-notes.md) | Fable 修正相位符号，并把题面展开为自包含版本。该修订没有识别出后续的定义域缺陷。 |
+| 第一次修订 | [Atlas `8de03b0`](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/commit/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d)、PR #3；[重写说明](../../research/qed-modified-scattering-adiabatic-limit/work/statement-review/rewrite-notes.md) | Fable 修正相位符号，并把题面展开为自包含版本。该修订没有识别出后续的定义域缺陷。 |
 | 修正后的研究 | `6faebdb`；[第二单元结果](../../research/qed-modified-scattering-adiabatic-limit-2/output/result.md) | 在 `8de03b0` 的定义域上发现阶数为 \(e\) 的反例：光子湮灭后，波函数离开题面所声明的测试域。 |
 | 本次复核 | 研究归档 `fbf2c72`；[domain-review 入口](../../research/qed-modified-scattering-adiabatic-limit-2/work/domain-review/README.md) | Lacia 独立核对两个构造，确认反例及其来源归属；形成了本地 Atlas 候选修订 `9e3b44f`。 |
 | 最终处置 | Owner 的本次决定 | 不发布该本地 Atlas 修订；仅在本目录保留中文说明与建议题面，本批到此停止。 |

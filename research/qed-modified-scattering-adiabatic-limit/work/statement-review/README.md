@@ -6,7 +6,7 @@ Material from the independent review of this unit's [result](../../output/result
 
 * An independent Codex session (GPT-6-Astra, maximum reasoning effort) confirmed the order-\(e^2\) counterexample to the literal statement. It classified the fault as a sign slip in Duch, arXiv:1906.00940v3, Definition 5.9, inherited by the Atlas, and found a second sign error in the scalar Weyl phase (5.75).
 * A Claude Fable session (xhigh effort) rewrote #109 as a self-contained statement. Its intertwiners carry \(\pm\) (upper sign out) in the Coulomb factor of (5.74) and \(+e^2/2\) in the scalar Weyl phase of (5.75).
-* The revision is Atlas commit [8de03b0](https://github.com/yuriever/theoretical-physics-research-atlas/commit/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d), submitted upstream as [PR #3](https://github.com/chimingchang/theoretical-physics-research-atlas/pull/3). The Atlas keeps its own [review record](https://github.com/yuriever/theoretical-physics-research-atlas/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md).
+* The revision is Atlas commit [8de03b0](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/commit/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d), submitted upstream as [PR #3](https://github.com/chimingchang/theoretical-physics-research-atlas/pull/3). The Atlas keeps its own [review record](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md).
 
 ## Not independently reviewed
 
