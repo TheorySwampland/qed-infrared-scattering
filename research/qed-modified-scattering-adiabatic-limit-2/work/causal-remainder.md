@@ -2,7 +2,7 @@
 
 An exact smooth-switching identity expresses a variation of the modified series as a microscopic insertion minus incoming and outgoing ray insertions, together with explicit quadratic density terms. It supplies a causal recursion target without assuming that renormalized time-ordered products admit a sharp-time interaction Hamiltonian. A stationary-phase calculation then identifies a specific obstruction to a naive Cook induction: a late cluster with two active massive external legs has a matrix element of order \(t^{-3}\), independently of its number of vertices. Its spatially integrated contribution need not decay.
 
-These are exploratory derivations awaiting independent review. They do not prove the required all-order estimate. The definitions are those of the [revised proposition](../input/109-qed-modified-scattering-adiabatic-limit.md). The pinned [source](../input/arxiv-1906.00940v3/source/ir_problem.tex), Section 5.1 and label `sec:asymp_current_behavior`, gives the fixed-vector one-current asymptote used as the starting comparison.
+These are exploratory derivations awaiting independent review. They do not prove the required all-order estimate. The definitions are those of the [revised proposition](../input/109-qed-modified-scattering-adiabatic-limit.md). The pinned [source](../input/arxiv-1906.00940v3/README.md), Section 5.1 and label `sec:asymp_current_behavior`, gives the fixed-vector one-current asymptote used as the starting comparison.
 
 ## Smooth variation identity
 

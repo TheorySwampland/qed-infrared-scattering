@@ -123,6 +123,6 @@ There is no primitive local counterterm for a two-fermion/two-photon kernel, who
 
 ## Source comparison
 
-The authoritative modifier and mode definitions fix (1)–(4). The pinned [1906 source](../input/arxiv-1906.00940v3/source/ir_problem.tex), subsection “Compton scattering,” beginning with the label eq:F_Compton, contains the ordinary nontrivial two-order Compton process and distinguishes it from two-photon emission/absorption. The present check does not import its scalar-model overall phase or its unrelated isolated-self zero claim.
+The authoritative modifier and mode definitions fix (1)–(4). The pinned [1906 source](../input/arxiv-1906.00940v3/README.md), subsection “Compton scattering,” beginning with the label eq:F_Compton, contains the ordinary nontrivial two-order Compton process and distinguishes it from two-photon emission/absorption. The present check does not import its scalar-model overall phase or its unrelated isolated-self zero claim.
 
 No correction to the density arguments, literal placement, or explicit example in the proposed hard Compton term is needed.

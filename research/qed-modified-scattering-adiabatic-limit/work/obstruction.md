@@ -4,7 +4,7 @@ Status: candidate disproof of the literal pinned proposition, derived on 2026-11
 
 ## Source
 
-All references below are to [Duch, arXiv:1906.00940v3, local source](../input/arxiv-1906.00940v3/source/ir_problem.tex).
+All references below are to [Duch, arXiv:1906.00940v3, local source](../input/arxiv-1906.00940v3/README.md).
 
 * Lines 1416–1430, `eq:def_modifiers`: the QED Dollard modifier has Coulomb factor \(\exp(+i e^2 C_\alpha/2)\) for **both** \(\alpha=\mathrm{out},\mathrm{in}\).
 * Lines 1490–1497, `eq:mod_S_op`: \(S_\mathrm{mod}=R A_\mathrm{out} S A_\mathrm{in}R^{-1}\), where \(A_\alpha=S^\mathrm{as}_\alpha\).

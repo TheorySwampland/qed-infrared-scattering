@@ -12,7 +12,7 @@ Write \(Q_B=Q_{\mathrm{BRST}}\), reserving \(Q\) for the massive charge. The exp
 [Q_B,A_\mu(x)]=i\partial_\mu c(x).
 \]
 
-The last formula has an additional factor \(i\) relative to the formula printed in the [source](../input/arxiv-1906.00940v3/source/ir_problem.tex) at line 1916. The calculation below follows the revised explicit definitions. This changes a convention-dependent overall factor in a ghost-source identity; it does not obstruct BRST descent.
+The last formula has an additional factor \(i\) relative to the formula printed in the [source](../input/arxiv-1906.00940v3/README.md) at line 1916. The calculation below follows the revised explicit definitions. This changes a convention-dependent overall factor in a ghost-source identity; it does not obstruct BRST descent.
 
 All massive densities and currents commute with \(Q_B\). The half-line currents satisfy
 

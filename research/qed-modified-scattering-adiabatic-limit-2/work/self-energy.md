@@ -15,7 +15,7 @@ All fields and propagators in this note follow the explicit [revised proposition
 \qquad (\slashed p-m)u(p)=0.
 \]
 
-The source's [self-energy calculation](../input/arxiv-1906.00940v3/source/ir_problem.tex), at the label `eq:self_energy_qed`, supplies the near-shell mechanism but its printed numerical matrix cannot be transferred unchanged. Its earlier `eq:psi_field` uses the opposite creation/annihilation placement. In the explicit revised convention the one-loop numerator is
+The source's [self-energy calculation](../input/arxiv-1906.00940v3/README.md), at the label `eq:self_energy_qed`, supplies the near-shell mechanism but its printed numerical matrix cannot be transferred unchanged. Its earlier `eq:psi_field` uses the opposite creation/annihilation placement. In the explicit revised convention the one-loop numerator is
 
 \[
 \gamma^\mu(\slashed r+m)\gamma_\mu=-2\slashed r+4m.

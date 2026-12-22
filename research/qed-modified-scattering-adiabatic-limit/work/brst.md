@@ -4,7 +4,7 @@ Date: 2026-11-15. This note records a conditional reduction and a domain observa
 
 ## Source
 
-All line references refer to [the pinned Duch source](../input/arxiv-1906.00940v3/source/ir_problem.tex).
+All line references refer to [the pinned Duch source](../input/arxiv-1906.00940v3/README.md).
 
 * Lines 1382–1408 define the radial-angular Schwartz test domain and state its invariance under the free BRST charge.
 * Lines 1490–1496 define the cutoff modified scattering series.

@@ -2,7 +2,7 @@
 
 The two-dimensional forward Coulomb singularity defines a continuous operator on smooth angular wave packets once its diagonal value is subtracted. Every finite power of that operator is also defined. Its spherical-harmonic eigenvalues grow only logarithmically. These facts rule out a simple objection to forward higher-order forms based on multiplying two unextended \(1/|\kappa|^2\) kernels.
 
-This is a result about the angular subtraction operator and its smooth-coefficient variants, awaiting independent review. It does not identify the full fourth-order QED coefficient with its square. The actual switched second-Born/dispersive comparison is a separate task. The source's full second-order Møller calculation, label `eq:moller_limit` in the [pinned TeX](../input/arxiv-1906.00940v3/source/ir_problem.tex), motivates the subtraction: its exact shell term and its asymptotic diagonal term are not separately integrable, but their difference is.
+This is a result about the angular subtraction operator and its smooth-coefficient variants, awaiting independent review. It does not identify the full fourth-order QED coefficient with its square. The actual switched second-Born/dispersive comparison is a separate task. The source's full second-order Møller calculation, label `eq:moller_limit` in the [pinned TeX](../input/arxiv-1906.00940v3/README.md), motivates the subtraction: its exact shell term and its asymptotic diagonal term are not separately integrable, but their difference is.
 
 ## Angular operator
 

@@ -16,7 +16,7 @@ T(J^{\mu_1}(x_1),\ldots,J^{\mu_h}(x_h),
 \tag{1}
 \]
 
-Its overall translation delta is removed in momentum space. Thus all infrared indices below refer to its \(4(n-1)\) independent Fourier arguments, as in the definition of the underlined IR-index in the [pinned weak-adiabatic source](../input/arxiv-1801.10147v2/source/weak_adiabatic.tex), label `def:IR1`.
+Its overall translation delta is removed in momentum space. Thus all infrared indices below refer to its \(4(n-1)\) independent Fourier arguments, as in the definition of the underlined IR-index in the [pinned weak-adiabatic source](../input/arxiv-1801.10147v2/README.md), label `def:IR1`.
 
 Use a single scheme satisfying the Ward and discrete-symmetry axioms and the vacuum/two-photon central conditions used in [joint-normalization.md](joint-normalization.md). Specifically, the vacuum jet through degree four and the two-photon jet through degree two vanish at joint zero. No additional high-degree UV normalization is imposed here. Odd \(h\) vanishes by charge conjugation.
 

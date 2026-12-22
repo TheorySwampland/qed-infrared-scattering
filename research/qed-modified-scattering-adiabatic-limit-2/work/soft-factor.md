@@ -8,7 +8,7 @@ The derivation is internal to the present investigation and has not undergone in
 
 The authoritative target is the [revised proposition](../input/109-qed-modified-scattering-adiabatic-limit.md). The input explicitly excludes reuse of the old sign counterexample.
 
-The pinned [Duch source](../input/arxiv-1906.00940v3/source/ir_problem.tex) supplies the following ingredients.
+The pinned [Duch source](../input/arxiv-1906.00940v3/README.md) supplies the following ingredients.
 
 * Theorem 5.8(C), at source lines 1529–1533, writes every order as a symmetric tempered distribution in the switching momenta.
 * Comment (2) after Conjecture 5.12, at lines 1816–1824, relates the desired limit to infrared factorization and identifies the regulator mismatch with classical soft-factor arguments.

@@ -115,7 +115,7 @@ for one finite Schwartz seminorm \(P\). The local power and logarithmic loss are
 
 ## Application to scattering coefficients
 
-For fixed \(\Psi,\Phi\in\mathcal D_2\subset\mathcal D_1\), the finite-cutoff coefficient in the authoritative problem is a fixed scalar tempered distribution in its independent switching injections. The relevant finite-cutoff source statement is Theorem 5.8(C), label `eq:S_mod_sym_dist`, in [the pinned scattering source](../input/arxiv-1906.00940v3/source/ir_problem.tex). Polarization identifies the joint symmetric kernel before dilation, as in [soft-factor.md](soft-factor.md).
+For fixed \(\Psi,\Phi\in\mathcal D_2\subset\mathcal D_1\), the finite-cutoff coefficient in the authoritative problem is a fixed scalar tempered distribution in its independent switching injections. The relevant finite-cutoff source statement is Theorem 5.8(C), label `eq:S_mod_sym_dist`, in [the pinned scattering source](../input/arxiv-1906.00940v3/README.md). Polarization identifies the joint symmetric kernel before dilation, as in [soft-factor.md](soft-factor.md).
 
 Therefore, once that coefficient has a constant point value on **all compact independent switching tests**, the same point value holds on Schwartz tests. A separate estimate for arbitrary large normalized switching momentum is not an additional mathematical requirement for that fixed scalar coefficient. One still has to prove the local point value; this lemma supplies no soft cancellation.
 

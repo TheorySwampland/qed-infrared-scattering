@@ -6,7 +6,7 @@ This note records elementary derivations and a proposed sufficient estimate. The
 
 ## Source anchor
 
-All source line numbers below refer to the pinned local [Duch source](../input/arxiv-1906.00940v3/source/ir_problem.tex).
+All source line numbers below refer to the pinned local [Duch source](../input/arxiv-1906.00940v3/README.md).
 
 * Lines 1090–1114 define the asymptotic ray currents and their Fourier denominators.
 * Lines 1421–1439 define the Dollard factors and explain the terminating Magnus expansion. Their quadratic phase differs from the naive time-ordered exponential by normal ordering of the massive charge densities, which removes the self-energy term.
@@ -16,7 +16,7 @@ All source line numbers below refer to the pinned local [Duch source](../input/a
 * Lines 1871–1906 give the proposed vacuum, mass, and vertex normalization conditions and their relation to Ward identities. They do not state an all-order theorem for the modified scattering forms.
 * Lines 1963–1995 localize the adiabatic problem to an arbitrarily small neighborhood of zero switching momentum.
 
-The [weak adiabatic-limit paper](../input/arxiv-1801.10147v2/source/weak_adiabatic.tex), especially its main theorem beginning at line 1821 and central normalization discussion beginning at line 1940, provides distributional infrared estimates for vacuum correlation functions. The required new input is control after restricting external massive legs to their mass shells and subtracting the specified asymptotic currents.
+The [weak adiabatic-limit paper](../input/arxiv-1801.10147v2/README.md), especially its main theorem beginning at line 1821 and central normalization discussion beginning at line 1940, provides distributional infrared estimates for vacuum correlation functions. The required new input is control after restricting external massive legs to their mass shells and subtracting the specified asymptotic currents.
 
 ## Exact eikonal identity
 

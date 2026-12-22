@@ -6,7 +6,7 @@ A useful ordering closes the remaining unitarity issue: choose a unitary extensi
 
 ## Source and target
 
-The analytical input is [Blanchard–Seneor, 1975](https://www.numdam.org/article/AIHPA_1975__23_2_147_0.pdf), Sections II.2 and II.4. Its reduced-kernel convention, full spinor mass condition, and independent switching variables are recorded in [normalization-scheme.md](normalization-scheme.md). The pinned [weak-adiabatic source](../input/arxiv-1801.10147v2/source/weak_adiabatic.tex), labels `thm:product_F`, `thm:split`, `norm:one`, and `eq:proof_ward`, supplies the massive-gap argument, zero-momentum subtraction, and field-equation/Ward framework. [Dütsch–Fredenhagen, Appendix B](https://arxiv.org/abs/hep-th/9807078v2), especially (B.18)–(B.25), supplies the relative local anomaly construction.
+The analytical input is [Blanchard–Seneor, 1975](https://www.numdam.org/article/AIHPA_1975__23_2_147_0.pdf), Sections II.2 and II.4. Its reduced-kernel convention, full spinor mass condition, and independent switching variables are recorded in [normalization-scheme.md](normalization-scheme.md). The pinned [weak-adiabatic source](../input/arxiv-1801.10147v2/README.md), labels `thm:product_F`, `thm:split`, `norm:one`, and `eq:proof_ward`, supplies the massive-gap argument, zero-momentum subtraction, and field-equation/Ward framework. [Dütsch–Fredenhagen, Appendix B](https://arxiv.org/abs/hep-th/9807078v2), especially (B.18)–(B.25), supplies the relative local anomaly construction.
 
 Write \(s\) for the number of external photon fields removed from interaction vertices. In the charged sector exactly one \(\bar\psi\) and one \(\psi\) field are removed. For a two-endpoint reduced kernel the charged target is
 

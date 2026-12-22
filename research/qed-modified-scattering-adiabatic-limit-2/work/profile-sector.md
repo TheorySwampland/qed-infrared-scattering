@@ -4,7 +4,7 @@ Status: exploratory result, 2026-11-15. The revised proposition is not settled b
 
 ## Source and scope
 
-The normative input is [the revised proposition](../input/109-qed-modified-scattering-adiabatic-limit.md). The local reference is [Duch, 1906.00940v3](../input/arxiv-1906.00940v3/source/ir_problem.tex), especially the labels `thm:intertwiners`, `lem:intertwiners`, `thm:adiabatic_first_second`, and `lem:first_order_bounds`. The old unit's [BRST note](../../qed-modified-scattering-adiabatic-limit/work/brst.md) already records the failure of radial-angular Schwartz convergence for profile boundary layers; that observation is not a new result of this unit.
+The normative input is [the revised proposition](../input/109-qed-modified-scattering-adiabatic-limit.md). The local reference is [Duch, 1906.00940v3](../input/arxiv-1906.00940v3/README.md), especially the labels `thm:intertwiners`, `lem:intertwiners`, `thm:adiabatic_first_second`, and `lem:first_order_bounds`. The old unit's [BRST note](../../qed-modified-scattering-adiabatic-limit/work/brst.md) already records the failure of radial-angular Schwartz convergence for profile boundary layers; that observation is not a new result of this unit.
 
 The formulas here use the revised signs. The source's printed intertwiner signs are not substituted for them.
 

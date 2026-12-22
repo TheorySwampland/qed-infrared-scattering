@@ -39,7 +39,7 @@ This is a local bilinear estimate. It asserts no global bound for \(A_\epsilon^2
 
 ## Reduction to connected kernel
 
-The [local source](../input/arxiv-1906.00940v3/source/ir_problem.tex), label `eq:second_order_general`, reduces the second-order coefficient to the connected kernels by discarding terms containing one microscopic-minus-asymptotic first-order vertex. Its preceding lemma `lem:first_order_bounds` states, in the present compact setting,
+The [local source](../input/arxiv-1906.00940v3/README.md), label `eq:second_order_general`, reduces the second-order coefficient to the connected kernels by discarding terms containing one microscopic-minus-asymptotic first-order vertex. Its preceding lemma `lem:first_order_bounds` states, in the present compact setting,
 
 \[
 P_{\delta,M}(D_\epsilon\chi)

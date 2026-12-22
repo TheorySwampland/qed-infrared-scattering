@@ -41,7 +41,7 @@ Lacia 的结论是：研究会话正确读取了其权威输入；在联合空�
 
 | 位置 | 原有内容 | 归属判断 |
 | --- | --- | --- |
-| [源 TeX](../../research/qed-modified-scattering-adiabatic-limit-2/input/arxiv-1906.00940v3/source/ir_problem.tex) 第 1390–1403 行，§5.4、式 (5.55) | 先说质量动量充分接近时波函数消失，再用 “supported away from” 指向包含光子变量的联合重合集合。 | 没有明示一个独立于全部光子动量的质量零邻域。 |
+| [源 TeX](../../research/qed-modified-scattering-adiabatic-limit-2/input/arxiv-1906.00940v3/README.md) 第 1390–1403 行，§5.4、式 (5.55) | 先说质量动量充分接近时波函数消失，再用 “supported away from” 指向包含光子变量的联合重合集合。 | 没有明示一个独立于全部光子动量的质量零邻域。 |
 | 同一 TeX 第 1603、1623 行，Theorem 5.10 | 声称 intertwiner 作为形式级数属于 \(L(\mathcal D_2)\llbracket e\rrbracket\)。 | 域保持断言来自源文，并非 Fable 首次添加。 |
 | `c239c9d` | 直接引用上述域和 intertwiner 定义。 | 原 Atlas 继承了该定义问题。 |
 | `8de03b0` 及重写说明 | 将 “supported away from” 明确读作在联合集合的某个邻域上消失。 | Fable 选择并写明了较弱读法，没有补上统一性要求。 |

@@ -18,7 +18,7 @@ This removes the compact-Fourier-switching restriction from the Hermitian-part c
 
 ## Independent switching test and the fixed scalar distribution
 
-The finite-cutoff input is stronger than a collection of scalar matrix-element distributions. [Duch's pinned source](../input/arxiv-1906.00940v3/source/ir_problem.tex), Theorem 5.8(C), at the label `eq:S_mod_sym_dist`, states that the polarized coefficients are symmetric operator-valued Schwartz distributions
+The finite-cutoff input is stronger than a collection of scalar matrix-element distributions. [Duch's pinned source](../input/arxiv-1906.00940v3/README.md), Theorem 5.8(C), at the label `eq:S_mod_sym_dist`, states that the polarized coefficients are symmetric operator-valued Schwartz distributions
 
 \[
 A_n(\eta;\cdot)\in\mathcal S'(\mathbb R^{4n},L(\mathcal D_1)).

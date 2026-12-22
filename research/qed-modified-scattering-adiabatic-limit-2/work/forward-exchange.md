@@ -6,7 +6,7 @@ The complete forward fourth-order coefficient is not established here. Nested so
 
 ## What the second-order source actually subtracts
 
-The pinned [Duch source](../input/arxiv-1906.00940v3/source/ir_problem.tex), subsection Møller/Bhabha scattering, lines 2785–2845, retains two independent Fourier switching injections \(\epsilon Q_1,\epsilon Q_2\). The microscopic exchange term contains
+The pinned [Duch source](../input/arxiv-1906.00940v3/README.md), subsection Møller/Bhabha scattering, lines 2785–2845, retains two independent Fourier switching injections \(\epsilon Q_1,\epsilon Q_2\). The microscopic exchange term contains
 
 \[
 \operatorname{PV}\frac1{k^2}

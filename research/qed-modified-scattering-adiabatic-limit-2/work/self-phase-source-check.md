@@ -130,7 +130,7 @@ The QED covariance sign \(\kappa=-1\) gives \([O,I]=-i\kappa\pi C=i/(4\pi)\), ag
 
 ## What the source formula retains
 
-In the pinned [1906 source](../input/arxiv-1906.00940v3/source/ir_problem.tex), the two asymptotic groups inside the parentheses labelled eq:second_order_general are
+In the pinned [1906 source](../input/arxiv-1906.00940v3/README.md), the two asymptotic groups inside the parentheses labelled eq:second_order_general are
 
 \[
 \mathcal B
