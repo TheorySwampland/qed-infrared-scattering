@@ -1,6 +1,6 @@
 # 109. All-order modified scattering forms in massive-electron QED
 
-[Main comparison table](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/hep-th-open-problems-significance-2026-09-28.md#problem-109)
+[Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/hep-th-open-problems-significance-2026-09-28.md#problem-109)
 
 Stable problem ID: 109. Admitted 2026-10-26.
 
@@ -8,7 +8,7 @@ Research and assessment date: **2026-10-26**, Asia/Shanghai.
 
 **Well-posedness: Pass after clarification. Precision: A. Open status: Supported open.**
 
-[Admission audit](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/broad-expansion-third-admission-audit-2026-10-26.md) · [Initial screening, S03](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/hep-th-broad-expansion-screening-2026-10-23.md) · [Evaluation criteria](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/evaluation-criteria-v2-2026-09-28.md)
+[Admission audit](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/broad-expansion-third-admission-audit-2026-10-26.md) · [Initial screening, S03](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/records/hep-th-broad-expansion-screening-2026-10-23.md) · [Evaluation criteria](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/evaluation-criteria-v2-2026-09-28.md)
 
 ## Fixed proposition
 
@@ -86,4 +86,4 @@ The screening assessments are retained after audit. A negative answer should be 
 
 ## Relation to existing targets
 
-This target fixes an actual perturbative gauge-theory construction and its infrared limit. It differs from [#61's high-energy S-matrix axioms](https://github.com/ACACIA0047/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/61-froissart-growth-elastic-unitarity.md) and from bootstrap amplitude classification. No additional stable subproblem is assigned to the source's interacting-field clause or the inclusive-cross-section comparison in this admission.
+This target fixes an actual perturbative gauge-theory construction and its infrared limit. It differs from [#61's high-energy S-matrix axioms](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/c239c9dc470205da00724fa3d3b5600855714993/research/problems/61-froissart-growth-elastic-unitarity.md) and from bootstrap amplitude classification. No additional stable subproblem is assigned to the source's interacting-field clause or the inclusive-cross-section comparison in this admission.
