@@ -1,6 +1,6 @@
 # Problem 109: domain obstruction and test-domain revision
 
-Date: 2026-11-15. [Current dossier](../problems/109-qed-modified-scattering-adiabatic-limit.md) · [Main comparison table](../hep-th-open-problems-significance-2026-09-28.md#problem-109) · [Earlier sign review](109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md).
+Date: 2026-11-15. [Current dossier](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/problems/109-qed-modified-scattering-adiabatic-limit.md) · [Main comparison table](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/hep-th-open-problems-significance-2026-09-28.md#problem-109) · [Earlier sign review](https://github.com/CAMELLYA8000/theoretical-physics--problem-atlas--chimingchang/blob/8de03b0e1cfa5d3eea3c967a032385b5aec6e49d/research/records/109-qed-modified-scattering-adiabatic-limit-review-2026-11-15.md).
 
 The first self-contained #109 revision has a scheme-independent domain obstruction at order e. A photon annihilation coefficient can take an allowed packet outside its specified test domain. This review confirms that calculation directly. The source has the same problem under its joint-support reading; the rewrite made that reading explicit. The current dossier selects a stronger test domain and requires its analytic realization as part of the proposition. Neither this negative result nor the repair settles all-order modified QED scattering.
 
